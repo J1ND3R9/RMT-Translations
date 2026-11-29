@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "mod": "KitKatKln.Gluttony",
+  "name": "Gluttony",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "cooler": "Холодильник", // Cooler
+      "coolerdsc": "Сумка-холодильник." // A cold storage bag.
+    }
+  }
+}

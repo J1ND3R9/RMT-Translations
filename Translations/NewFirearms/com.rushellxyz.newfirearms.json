@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "mod": "com.rushellxyz.newfirearms",
+  "name": "New Firearms",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "boxof12gauge": "Коробка патронов 12-го калибра", // Box of 12gauge
+      "boxof12gaugedsc": "Коробка для хранения патронов 12-го калибра. Вмещает 16 патронов.", // A box for storing 12guage rounds. Holds 16 rounds
+      "makeshiftrifle": "Болтовая винтовка", // Bolt-action rifle
+      "makeshiftrifledsc": "Просто и удобно. Использует винтовочные патроны калибра 5,56 мм.", // Simple and convenient. Uses 5.56mm rifle rounds
+      "nf.12gaugebird": "Дробь для 12-го калибра", // 12-Gauge birdshot
+      "nf.12gaugebirddsc": "Разновидность патрона 12-го калибра с увеличенным количеством дробинок и более широким разлетом. Можно заряжать в дробовик обычным способом или вставлять непосредственно в патронник при открытом затворе.", // An variation of 12gauge with more pellets and higher spread. Can be loaded into shotguns, or directly into the chamber if the gun's bolt is open.
+      "nf.12gaugeslug": "Пулевой патрон 12-го калибра", // 12-Gauge slugshot
+      "nf.12gaugeslugdsc": "Разновидность патрона 12-го калибра, снаряжённая одной крупной пулей. Можно заряжать в дробовик обычным способом или вставлять непосредственно в патронник при открытом затворе.", // An variation of 12gauge with only one big pellet. Can be loaded into shotguns, or directly into the chamber if the gun's bolt is open
+      "nf.556piercing": "Бронебойный патрон калибра 5,56 мм", // 5.56 Armor piercing round
+      "nf.556piercingdsc": "Бронебойный вариант винтовочного патрона. Может быть заряжен в магазин винтовки или непосредственно в патронник, если затвор оружия открыт.", // Armor-piercing variant of rifle round. Can be loaded into a rifle magazine, or directly into the chamber if the gun's bolt is open.
+      "nf.9mmhollow": "9-мм экспансивный патрон", // 9mm hollow round
+      "nf.9mmhollowdsc": "Разновидность 9-мм патрона с экспансивной пулей: наносит больше урона живым целям, но обладает меньшей пробивной способностью. Может заряжаться в магазин или непосредственно в патронник, если затвор оружия открыт.", // An variation of 9mm round with hollow points, deals more damage against living targets, but not as penetrating. Can be loaded into magazines, or directly into the chamber if the gun's bolt is open.
+      "nf.9mmvenomus": "9-мм ядовитый патрон", // 9mm venomus round
+      "nf.9mmvenomusdsc": "Разновидность 9-мм патрона с ядовитым концом. Наносит токсический урон живым целям, но обладает меньшей проникающей способностью. Может заряжаться в магазин или непосредственно в патронник, если затвор оружия открыт.", // An variation of 9mm round with venomus points, deals toxicosis against living targets, but not as penetrating. Can be loaded into magazines, or directly into the chamber if the gun's bolt is open.
+      "nf.boxof556": "Коробка патронов 5,56 мм", // Box of 5.56
+      "nf.boxof556dsc": "Коробка для хранения патронов калибра 5,56 мм. Вмещает 24 патрона.", // A box for storing 5.56mm rounds. Holds 24 rounds
+      "nf.boxof9mm": "Коробка патронов 9 мм", // Box of 9mm
+      "nf.boxof9mmdsc": "Коробка, рассчитанная на хранение до тридцати двух патронов калибра 9 мм. Используется для извлечения патронов.", // An box made to hold up to thirty-two 9mm round. Use to remove round
+      "nf.famas": "FAMAS", // FAMAS
+      "nf.famasdsc": "", // A
+      "nf.glock18": "Glock 18", // Glock 18
+      "nf.glock18dsc": "9-мм пистолет с возможностью выбора режима стрельбы. По своим функциональным характеристикам он практически идентичен Glock 17, но оснащен функцией автоматического огня и лазерным целеуказателем. Совместим только с малыми магазинами.", // A select-fire 9mm handgun. Functionaly it's exaclty like glock 17 but with option for full-auto and a laser attachment. Can only fit small magazines
+      "nf.grenade": "Снаряд для гранатомёта", // Grenade launcher projectile
+      "nf.grenadedsc": "Боеприпас для использования в гранатомёте", // A projectile for use in grenade launcher TODO
+      "nf.grenadelauncher": "Гранатомёт", // Grenade launcher
+      "nf.grenadelauncherdsc": "", // TODO
+      "nf.hipoint": "Hi-Point", // Hi-Point
+      "nf.hipointdsc": "Старый компактный пистолет калибра 9 мм с магазинной подачей. Хорошо покажет себя в бою. Подходят только свои магазины и от M1911.", // An old, small, magazine-feed 9mm handgun. Would do well in combat. Can only fit m1911 magazines
+      "nf.hipointmag": "Магазин Hi-Point", // Hi-Point magazine
+      "nf.hipointmagdsc": "Магазин для пистолета. Вмещает до восьми патронов калибра 9 мм.", // A handgun magazine. Can hold up to eight 9mm rounds in it
+      "nf.m16": "M16", // M-16
+      "nf.m16dsc": "Довольно известная винтовка с другой планеты. Использует стандартные винтовочные патроны калибра 5,56 мм.", // Quite famous rifle from other planet. Uses standard 5.56mm rifle rounds
+      "nf.makeshiftpistol": "Самодельный пистолет", // Makeshift pistol
+      "nf.makeshiftpistoldsc": "Примитивный самодельный пистолет, рассчитанный на два патрона калибра 9 мм. Предохранитель отсутствует. Долго не прослужит. В случае боя рекомендуется сменить его на более надежное оружие.", // A crude basic handgun, holds two 9mm rounds in chambers. Doesn't have safety. Won't last for a long. Consider switching to more capable firearms in case of combat
+      "nf.mp5": "MP5", // MP5
+      "nf.mp5dsc": "Пистолет-пулемёт с прикладом и возможностью выбора режима стрельбы. Совместим с малыми магазинами или магазинами для пистолетов-пулемётов.", // A stocked select-fire submachine gun. Can fit small magazines or SMG magazines
+      "nf.p90": "P90", // P90
+      "nf.p90dsc": "Пистолет-пулемёт калибра 9 мм, выполненный по схеме \"булл-пап\" и использующий специализированные магазины от P90.", // A 9mm bullpup submachine gun, uses specialized P90 magazines.
+      "nf.p90mag": "Магазин P90", // P90 magazine
+      "nf.p90magdsc": "Магазин для P90. Вмещает 50 патронов калибра 9 мм.", // A magazine for P90. Holds 50 9mm rounds
+      "nf.saigamag": "Магазин для Сайги", // Saiga magazine
+      "nf.saigamagdsc": "Магазин для гладкоствольного ружья Сайга. Вмещает 10 патронов 12-го калибра любого типа.", // A magazine for a shotgun named Saiga. Holds 10 of any kind 12gauge rounds
+      "nf.sawedoff": "Обрез", // Sawed off
+      "nf.sawedoffdsc": "Дробовик со скобой Генри и укороченными стволами. Вмещает всего 2 патрона. Может заряжаться любыми патронами 12-го калибра.", // An level-action shotgun with cutoff barrels, only holds 2 rounds. Can be loaded with any 12-gauge round
+      "nf.semiautoshotgun": "Полуавтоматический дробовик", // Semi-auto shotgun
+      "nf.semiautoshotgundsc": "Полуавтоматический дробовик с трубчатым магазином. Очевидно, что оно изготовлено вручную. Может заряжаться любыми патронами 12-го калибра.", // A Semi-automatic tube-feed shotgun, it is clearly handmade. Can be loaded with any 12gauge shells
+      "nf.smgmag": "Магазин для ПП", // SMG magazine
+      "nf.smgmagdsc": "Магазин для пистолетов-пулемётов. Вмещает до тридцати патронов калибра 9 мм.", // An magazine for use in subamchine guns. Can hold up to thirty 9mm rounds
+      "nf.taizer": "Тайзер", // Taizer
+      "nf.taizerdsc": "", // TODO
+      "nf.taizermag": "Картридж для Тайзера", // Taizer magazine
+      "nf.taizermagdsc": "", // TODO
+      "nf.uzi": "UZI", // UZI
+      "nf.uzidsc": "Пистолет-пулемёт калибра 9 мм с возможностью ведения автоматического огня. Отдача довольно неприятная. Может использовать как малые магазины, так и магазины для пистолетов-пулемётов.", // A full-auto 9mm submachine gun. The recoil is rather, unplessant. Can fit small magazines or SMG magazines
+      "nf.vector": "KRISS Vector", // Vector
+      "nf.vectordsc": "9-мм пистолет-пулемёт с возможностью выбора режима стрельбы, оснащённый специальным механизмом снижения отдачи и отличающийся низкой скорострельностью. Совместим только с магазинами для пистолетов-пулемётов.", // An 9mm selct-fire submachine gun with a special recoil-reduction mechanism and a low fire rate. Can only fit smg magazines
+      "pistol": "Glock 17", // Glock 17
+      "pistoldsc": "Распространённый 9-мм полуавтоматический пистолет. Ты помнишь, как охранники халатов носили такой ещё на Земле. Вмещает только малые магазины.", // A common 9mm semi-auto handgun. You remember your capitors carrying it back on Earth. Can only fit small magazines.
+      "rifle": "Карабин", // Carbine
+      "rifledsc": "", // TODO
+      "riflemagazine": "Магазин винтовки", // Rifle magazine
+      "riflemagazinedsc": "Магазин для большинства винтовок. Его конструкция достаточно проста, чтобы его можно было изготовить как вручную, так и серийным способом. Вмещает до 25 винтовочных патронов калибра 5,56 мм.", // A magazine for most rifles, simple enough to be hand made or mass produced. Holds up to 25 5.56mm rifle rounds
+      "shotgun": "Помповое ружьё", // Pump-action shotgun
+      "shotgundsc": "Обычное помповое ружье без опознавательных знаков, с подствольным трубчатым магазином. Может заряжаться любыми патронами 12-го калибра.", // A generic unbranded tube-feed pump-action shotgun, can be loaded with any 12gauge shell.
+      "smallmagazine": "Малый магазин", // Small magazine
+      "smallmagazinedsc": "Магазин для пистолета. Вмещает до семнадцати патронов калибра 9 мм." // An handgun magazine. Can hold up to seventeen 9mm rounds in it
+    },
+    "other": {
+      "gamesetnewfirearms.fireboth": "Стрельба с двух рук", // Fire both guns
+      "gamesetnewfirearms.firebothdsc": "Удерживай для стрельбы с двух рук", // Hold to fire both guns
+      "newfirearms.action.chamber_load": "Дослать патрон", // chamber load
+      "newfirearms.action.clear_jam": "Устранить клин", // clear jam
+      "newfirearms.action.load_mag": "Вставить магазин", // load magazine
+      "newfirearms.action.load_round": "Вставить патрон", // load round
+      "newfirearms.action.rack": "Передёрнуть затвор", // rack
+      "newfirearms.action.remove_mag": "Извлечь магазин", // remove mag
+      "newfirearms.action.remove_round": "Извлечь патрон", // remove round
+      "newfirearms.action.shoot": "Стрелять", // shoot
+      "newfirearms.action.stop_shooting": "Прекратить стрельбу", // stop shooting
+      "newfirearms.action.toggle_fire_mode": "Переключить режим огня", // toggle fire mode
+      "newfirearms.action.toggle_flashlight": "Переключить фонарик", // toggle flashlight
+      "newfirearms.action.toggle_laser": "Переключить лазер", // toggle laser
+      "newfirearms.command.suicide.description": "У тебя должна быть заряженная пушка. Предотвращает последний шанс.", // You must have a loaded gun. Prevents last stand.
+      "newfirearms.command.suicide.noGun": "у тебя нет пушки. ты будешь страдать.", // you dont have a gun. you are gonna suffer.
+      "newfirearms.command.suicide.notReady": "Оружие не готово. Попробуй снять предохранитель, хз, лол)", // Gun is not ready. Try remove safety?
+      "newfirearms.course.dialogue.combat": "Практика в реальных условиях: три волны. Зачищай каждую волну, прежде чем переходить к следующей. Боеприпасы пополняются, но автоматического восстановления здоровья между волнами нет.", // Live practice: three waves. Clear each wave before the next. Ammo is replenished, but there is no automatic healing between waves.
+      "newfirearms.course.dialogue.eject": "Теперь извлеки магазин, воспользовавшись кнопкой (или рычагом) фиксатора магазина — либо хоткеем. После извлечения магазина патрон может остаться в патроннике.", // Now eject the magazine using the magazine-release area, or your configured eject control. A chambered round can remain after the magazine is removed.
+      "newfirearms.course.dialogue.insert": "Снаряженный магазин находится в переднем подсумке или рядом с вами. Перетащи его на оружие. Закрой затвор, чтобы дослать патрон в патронник. Россыпные патроны следует держать в патронташе, а запасные магазины — в переднем подсумке.", // A loaded magazine is in your front pouch or beside you. Drag it onto the weapon. Close the slide to chamber a round. Loose rounds belong in the bandolier; spare magazines belong in the front pouch.
+      "newfirearms.course.dialogue.intro": "Добро пожаловать на курс по обращению с огнестрельным оружием. Прежде всего, давай закрепим знания об оказании первой помощи.", // Welcome to firearm handling. First of all, lets pin first aid knowledge
+      "newfirearms.course.dialogue.looseRound": "В комплекте есть пустой запасной магазин и отдельные патроны калибра 9 мм. Перетащи патрон из патронташа на этот магазин или объедини их в инвентаре. Чтобы продолжить, заряди хотя бы один патрон.", // An empty spare magazine and loose 9mm rounds are supplied. Drag a round from the bandolier onto that magazine, or combine them in inventory. Load at least one round to continue.
+      "newfirearms.course.dialogue.medical": "Ты должен знать, как это лечить.", // You know how to treat it.
+      "newfirearms.course.dialogue.medicalComplete": "Отличная работа, эксперимент #{0}. Теперь перейдём к тому моменту, когда стрелять будешь ты.", // Good job Experiment #{0}, now, lets move on to when you are the one firing
+      "newfirearms.course.dialogue.rack": "Возьми M1911. Открой затвор, перетащив его рукоятку в окне просмотра оружия. Если мини-игра отключена, воспользуйся хоткеем для перемещения затвора. Открытый затвор означает, что патронник пуст.", // Pick up the M1911. Open the slide by dragging its handle in the gun window. With the minigame disabled, use the configured rack control. An open slide is not a loaded chamber.
+      "newfirearms.course.dialogue.range": "Переходим к стрельбищу. Боеприпасы для тренировок будут пополняться во время стрельбы по мишеням и боевых действий. Травмы сохраняются на протяжении всей тренировки. У тебя есть один полный период восстановления непосредственно перед тем, как начать действовать.", // Moving to the firing range. Training ammunition will be replenished during targets and live practice. Injuries carry through training; you receive one full recovery immediately before survival.
+      "newfirearms.course.dialogue.reinsert": "Вставь магазин. Если затвор зафиксирован в открытом положении, закрой его. Если затвор закрыт, а патронник пуст, передерни затвор. Проверь переключатель режимов огня: в положении \"предохранитель\" стрельба невозможна.", // Reinsert a magazine. If the slide is locked open, close it. If it is closed on an empty chamber, cycle it. Check the fire selector: safe will prevent firing.
+      "newfirearms.course.dialogue.survival": "Подготовка завершена. Ты будешь восстановлен, а также получишь ограниченный набор оружия и боеприпасов. В дальнейшем пополнение запасов, автоматическое восстановление здоровья или медицинские средства не предусмотрены. Враги будут прибывать непрерывно. Твой результат — это время, в течение которого тебе удалось продержаться. Паузы в расчет не идут. Ты можешь покинуть курс в любой момент.", // Training complete. You will receive one full recovery and a finite stock of guns and ammunition. No resupply, automatic healing, or medical equipment after that. Enemies keep arriving. Your score is active survival time; pauses do not count. Leave the course whenever you wish.
+      "newfirearms.course.dialogue.survivalStart": "Выживание начинается сейчас. Удачи.", // Survival begins now. Good luck.
+      "newfirearms.course.dialogue.targets": "Тренируйся с {0}. Заряди оружие, дошли патрон в патронник, выбери режим стрельбы, а затем уничтожь все три мишени справа от тебя. Использование другого оружия в этом упражнении не засчитывается. Перезаряжайся по мере необходимости.", // Practice with {0}. Load, chamber, select a firing mode, then destroy all three targets to your right. Other weapons do not count for this drill. Reload whenever necessary.
+      "newfirearms.course.dialogue.waveCleared": "Волна {0} зачищена. Перезаряжайся и готовься.", // Wave {0} cleared. Reload and prepare.
+      "newfirearms.course.result.died": "Умер", // Died
+      "newfirearms.course.result.leftCourse": "Покинул курс", // Left course
+      "newfirearms.course.ui.best": "Лучший результат: {0}", // Personal best: {0}
+      "newfirearms.course.ui.dismiss": "Отклонить", // Dismiss
+      "newfirearms.course.ui.result": "{0}\nПережил: {1}", // {0}\nSurvived: {1}
+      "newfirearms.course.ui.resultsTitle": "Обращение с огнестрельным оружием — результаты с точки зрения выживания", // Firearm handling — survival results
+      "newfirearms.course.ui.return": "Вернуться в меню", // Return to menu
+      "newfirearms.denied.gun.invalid": "Отклонено {0}\nЭто не оружие?!", // Denied {0}\nThis is not a gun?!
+      "newfirearms.denied.gun.invalidShotPosition": "Недопустимая позиция орудия в запросе на стрельбу", // Invalid gun position in shoot request.
+      "newfirearms.denied.gun.noBody": "Отклонено {0}\nУ тебя нет тела, чзх????", // Denied {0}\nYou dont have a body, whaaa??!!
+      "newfirearms.denied.gun.outOfReach": "Отклонено {0}\nТы не можешь дотянуться до этого оружия.", // Denied {0}\nYou can't reach that gun.
+      "newfirearms.denied.gun.roundOutOfReach": "Заряжание патронника отклонено\nТы не можешь достать до этого патрона.", // Denied chamber load\nYou can't reach that round.
+      "newfirearms.denied.gun.roundUnregistered": "Заряжание патронника отклонено\nПатрон не зарегистрирован!", // Denied chamber load\nRound is not registred!
+      "newfirearms.denied.gun.unknown": "Отклонено: неизвестный тип действия с оружием", // Denied unknown gun action
+      "newfirearms.denied.gun.unregistered": "Отклонено {0}\nОружие не зарегистрировано!", // Denied {0}\nGun is not registred!
+      "newfirearms.denied.mag.invalid": "Отклонено {0}\nЭто не магазин?!", // Denied {0}\nThis is not a mag?!
+      "newfirearms.denied.mag.noBody": "Отклонено {0}\nУ тебя нет тела, чзх????", // Denied {0}\nYou dont have a body, whaaa??!!
+      "newfirearms.denied.mag.outOfReach": "Отклонено {0}\nТы не можешь дотянуться до этого магазина.", // Denied {0}\nYou can't reach that mag.
+      "newfirearms.denied.mag.roundOutOfReach": "Отклонено {0}\nТы не можешь дотянуться до этого патрона.", // Denied load round\nYou can't reach that round.
+      "newfirearms.denied.mag.roundUnregistered": "Заряжание патрона отклонено\nПатрон не зарегистрирован!", // Denied load round\nRound is not registred!
+      "newfirearms.denied.mag.unknown": "Отклонено: неизвестное тип действия с магазином", // Denied unknown mag action
+      "newfirearms.denied.mag.unregistered": "Отклонено {0}\nМагазин не зарегистрирован!", // Denied {0}\nMag is not registred!
+      "newfirearms.denied.suicide": "Отклонен суицид с помощью огнестрела", // Denied gun suicide
+      "newfirearms.firearmhandlingcourse": "Курс по обращению с огнестрельным оружием", // Firearm handling course
+      "newfirearms.firearmhandlingcourselock": "Курс заблокирован.\nПройди \"Пустоши\", чтобы разблокировать.", // Reach layer 4 to unlock
+      "newfirearms.magazine.charge": "Заряд батареи: {0:0}%", // Battery charge: {0:0}%
+      "newfirearms.thornslinger.description": "Огнестрельное оружие, созданное из плоти и металла. Использует патроны 12-го калибра.", // A firearm made from combined flesh and metal. Accepts 12-gauge shells.
+      "runsetnewfirearms.gundmgmult": "Множитель урона огнестрела", // Gun damage multiplier
+      "runsetnewfirearms.gundmgmultdsc": "Сколько урона наносит огнестрельное оружие по плиткам и врагам?", // How much damage do guns deal to tiles and enemies?
+      "runsetnewfirearms.gundmgmultdsc.mp": "Какой урон наносит огнестрельное оружие по плиткам, врагам и другим игрокам? Урон в PvP дополнительно умножается в соответствии с правилом \"Множитель урона в PvP\".", // How much damage do guns deal to tiles, enemies, and other players? PVP damage is further multiplied by the PVPDamageMultiplier rule.
+      "runsetnewfirearms.gunejectcasing": "Оружие выбрасывает гильзы", // Gun eject casings
+      "runsetnewfirearms.gunejectcasingdsc": "Остаются ли после выстрела из огнестрельного оружия гильзы?", // Do guns create casings after fire?
+      "runsetnewfirearms.gunjamming": "Заедание оружия", // Gun jamming
+      "runsetnewfirearms.gunjammingdsc": "Заедает ли оружие?", // Do guns jam?
+      "runsetnewfirearms.stunhitbox": "Размер хитбокса оглушения", // Stun hitbox size
+      "runsetnewfirearms.stunhitboxdsc": "Выстрелы, проходящие чуть выше или ниже противника, всё равно могут его оглушить. Определяет размер зоны поражения, вызывающей оглушение." // Shots passing just above or below an enemy can still stun it. Sets the size of the stun hitbox.
+    }
+  }
+}

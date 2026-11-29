@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "mod": "com.cabelo.casualties.rosary",
+  "name": "Rosary mod",
+  "authors": "Nich",
+  "locale": {
+    "main": {
+      "rosary": "Чётки", // Rosary
+      "rosarydsc": "Нить небесно-голубых бусин с потёртой медалью Богоматери и крошечным распятием на конце. Кто-то молился с их помощью задолго до того, как они появились пещерах. Молитва по ним возвышает дух. \n\nГоворят, что тот, кто молится, не остаётся в одиночестве на самом краю. \n\nЧтобы вспомнить слова молитвы, потребуется достаточно высокий показатель интеллекта (INT)" // A string of sky-blue beads with a worn medal of Our Lady and a tiny crucifix at the end. Someone prayed on these long before the caves.\nPraying it lifts the spirit, and they say whoever prays is not left alone at the edge. You need enough INT to remember the words.
+    }
+  },
+  "talk": {
+    "...Feels a bit lighter. Just a bit.": "...Стало немного легче. Совсем чуть-чуть.", // из: Lines.Build
+    "A rosary. How curious that something so tactile outlived the civilization that made it.": "Эти чётки... Как любопытно, что вещь, которую можно подержать в руках, пережила цивилизацию, что её создала.", // из: Lines.Build
+    "A rosary... Let's see if I still know how to do this, like they taught me.": "Чётки... Посмотрим, помню ли я ещё, как ими пользоваться. Как меня учили.", // из: Lines.Build
+    "Ah, ritual rendered in physical form. Let us see whether the muscle memory survived my... modifications.": "Ах, ритуал, воплощённый в материальной форме. Посмотрим, сохранилась ли моя мышечная память после этих... \"тестов\".", // из: Lines.Build
+    "Ave Maria, gratia plena, Dominus tecum...": "Ave Maria, gratia plena, Dominus tecum...", // из: Lines.Build
+    "Beads on a string. Something from before, maybe.": "Бусины на нитке. Может, что-то из давних времён.", // из: Lines.Build
+    "Click click. Nothing happen.": "\"Щёлк-щёлк\". Ни-чего не прои-с-ходиит.", // из: Lines.Build
+    "Decade complete. Charges: ": "Десяток завершён. Заряды: ", // из: Plugin.Pray (итератор)
+    "Don't know who's listening. Doesn't hurt to ask.": "Не знаю, слушает ли меня там вообще хоть кто-то. Но ответа знать я не хочу.", // из: Lines.Build
+    "Done. Rational or not, I no longer feel alone in this place.": "Готово. Рационально это или нет, но я больше не чувствую себя одиноким.", // из: Lines.Build
+    "Dune did all the beads. Dune feel... somebody there.": "Дю-на перебрал все бус-сины. Дю-на чувств-ует... там кто-то ес-ть.", // из: Lines.Build
+    "Dune feel... good? Dune no know why.": "Дю-не... хор-о-шо? Дю-на не з-нает почему.", // из: Lines.Build
+    "Dune hold beads. Dune no know what do.": "Дю-на держать бу-с-ины. Дю-на не з-нать, что дел-ать.", // из: Lines.Build
+    "Dune like. Shiny rope.": "Дю-не нра-а-виться. Бле-с-cтя-щая верь-ёвка.", // из: Lines.Build
+    "Dune wait. Beads tired.": "Дю-на ж-дёт. Бусины ус-тали.", // из: Lines.Build
+    "Dune... not dead. Good.": "Дю-на... не мёрт-вый. Х-орошо.", // из: Lines.Build
+    "Extraordinary. I appear to have been granted an extension.": "Невероятно. Похоже, мне даровали отсрочку.", // из: Lines.Build
+    "Fear thou not; for I am with thee:\nbe not dismayed; for I am thy God:\nI will strengthen thee; yea, I will help thee;\nyea, I will uphold thee with the right hand of my righteousness.\n\n- Isaiah 41:10 -": "Не бойся, ибо Я с тобою;\nне смущайся, ибо Я Бог твой;\nЯ укреплю тебя и помогу тебе,\nи поддержу тебя десницею правды Моей.\n\n- Исаия 41:10 -", // из: Plugin.OnGUI
+    "Fifty-nine beads and a crucifix: a mnemonic device for a litany I recall perfectly well.": "Пятьдесят девять бусин и распятие: мнемоническое средство для молитвы, которую я прекрасно помню.", // из: Lines.Build
+    "Give it a moment. Prayer isn't a race.": "Стойт ещё немного подождать. Молитва это не гонка.", // из: Lines.Build
+    "Hail Mary, full of grace...": "Радуйся, Мария, благодати полная...", // из: Lines.Build
+    "Heh. They never wiped this part out of me.": "Хех. А эту часть из меня так и не смогли стереть.", // из: Lines.Build
+    "I cannot recall the sequence. How utterly vexing.": "Не могу вспомнить последовательность. Какая же досада.", // из: Lines.Build
+    "I'm still here... Somebody heard me.": "Я всё ещё здесь... Кто-то меня услышал.", // из: Lines.Build
+    "Mmm... mmm... words go away...": "М-м-м... м-м-м... сло-ва уходь-ят от Дю-ны...", // из: Lines.Build
+    "My head's too foggy for this right now.": "В голове сейчас слишком затуманенно.", // из: Lines.Build
+    "Not yet. Apparently, not yet.": "Ещё нет. Пока что... ещё нет.", // из: Lines.Build
+    "Not yet. Let the last one settle.": "Не сейчас. Пускай они ещё полежат.", // из: Lines.Build
+    "Okay. One bead at a time.": "Ладно. По одной молитве за раз.", // из: Lines.Build
+    "One decade at a time. Breathe.": "По одному десятку молитв за раз. Дыши.", // из: Lines.Build
+    "Our Father, who art in heaven...": "Отче наш, сущий на небесах...", // из: Lines.Build
+    "Pater noster, qui es in caelis...": "Pater noster, qui es in caelis...", // из: Lines.Build
+    "Patience. A decade should be savoured, not rushed.": "Терпение. С десяток молитв стоит прочувствовать не торопясь.", // из: Lines.Build
+    "Placebo or providence? The distinction seems immaterial at present.": "Эффект плацебо или божественное провидение? Сейчас это не имеет значения.", // из: Lines.Build
+    "Pretty. Little rocks on a string.": "Кра-с-иво. Ма-ленькие камешки на нь-итке.", // из: Lines.Build
+    "Quiet. For once, the cave is quiet.": "Тихо. В кои-то веки в пещерах тихо и спокойно.", // из: Lines.Build
+    "Remarkable. Against all probability, I remain conscious. I shan't question it.": "Удивительно. Вопреки всякой вероятности, я остаюсь в сознании. Не буду задаваться вопросом, почему.", // из: Lines.Build
+    "Statistically meaningless, and yet my pulse has steadied. Fascinating.": "Статистически бессмысленно, а пульс тем не менее выровнялся. Занятно.", // из: Lines.Build
+    "Ten recitations. The ritual is concluded; I suspect I am better protected for it.": "С десяток молитв... Ритуал окончен; кажется, теперь я под более надёжной защитой.", // из: Lines.Build
+    "Ten. Done. Whatever happens next, I said it.": "Десять. Готово. Что бы ни случилось дальше - я это произнёс.", // из: Lines.Build
+    "That's the whole decade. I feel... covered. Like I'm not alone down here.": "Вот и весь десяток. Чувствую... словно меня кто-то прикрывает. Будто я здесь не один.", // из: Lines.Build
+    "The decade is complete. I cannot quantify it, yet I feel... accompanied.": "Десяток завершён. Не могу выразить это в чувствах нормально, но я ощущаю... присутствие кого-то рядом.", // из: Lines.Build
+    "The last bead. Strange - it feels like someone's holding my shoulder.": "Это была последняя бусина. Странно... Такое чувство, будто кто-то держит меня за плечо.", // из: Lines.Build
+    "The words won't come. I can't remember them.": "Слова не приходят. Не могу их вспомнить.", // из: Lines.Build
+    "There. A modest equilibrium, restored through repetition and rhyme.": "Вот так. Хрупкое равновесие, восстановленное повторением и ритмом.", // из: Lines.Build
+    "Too many words. Head hurt.": "С-лишком много с-слов. Голова бо-бо.", // из: Lines.Build
+    "Too soon. Even devotion benefits from a pause.": "Не нужно не спешить. Даже молитвам требуется пауза", // из: Lines.Build
+    "What this? Beads. Dune keep.": "Ч-что это? Бус-сины. Дю-на оставить." // из: Lines.Build
+  },
+  "moodle": {
+    "You are not alone": "Ты не одинок", // из: Plugin.Moodles_Post
+    "You are not alone x{0}": "Ты не одинок x{0}", // из: Plugin.Moodles_Post
+    "You are praying a decade. Keep going (one prayer every {0} seconds, or more).": "Ты должен помолиться c десяток раз. Продолжай (по одной молитве раз в {0} сек. или больше)", // из: Plugin.Moodles_Post
+    "You prayed, with the bottom of your heart, even when everything was taken away from you and sent to this strange place. You did not lose your faith.\nGuaranteed Last Stand: {0} chance, the oldest fades in about {1} min.": "Ты молился от всего сердца, даже когда у тебя отняли всё и отправили в это ужасное место. Ты не утратил веру. \nГарантированный \"последний шанс\" кол. шансов - {0}, самый старый исчезает примерно через {1} мин.", // из: Plugin.Moodles_Post
+        "You prayed, with the bottom of your heart, even when everything was taken away from you and sent to this strange place. You did not lose your faith.\nGuaranteed Last Stand: {0} chances, the oldest fades in about {1} min.": "Ты молился от всего сердца, даже когда у тебя отняли всё и отправили в это ужасное место. Ты не утратил веру. \nГарантированный \"последний шанс\" кол. шансов - {0}, самый старый исчезает примерно через {1} мин.", // из: Plugin.Moodles_Post
+    "Rosary {0}": "Молитва {0}" // из: Plugin.Moodles_Post
+  }
+}

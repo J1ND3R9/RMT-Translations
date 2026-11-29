@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "mod": "com.Elysian.MakeExpieHappyAgain",
+  "name": "Gravity Metal",
+  "authors": "Nich",
+  "hardcoded": {
+    "A tiny piece of scrap bobs in the air all alone. It looks like it might float away the moment it's let go.": "Крошечный кусочек металлолома одиноко покачивается в воздухе. Кажется, стоит его отпустить, и он тут же уплывёт.",
+    "Gravity Metal T1": "Гравитационный металл T1",
+    "Gravity Metal T2": "Гравитационный металл T2",
+    "Gravity Metal T3": "Гравитационный металл T3",
+    "Gravity Metal T4": "Гравитационный металл T4",
+    "The last piece has joined them, filling the little gap. Leaning against one another, they float peacefully like a tiny cloud.": "Последний осколок присоединился к остальным, заполнив пустое место. Прислонившись друг к другу, они мирно парят, словно крошечное облачко.",
+    "Three little pieces huddle together, turning slowly in the air. They leave a little space open, as though waiting for someone.": "Три маленьких осколка жмутся друг к другу, медленно вращаясь в воздухе. Вокруг них осталось немного места, ждущее пока кто-то заполнит его.",
+    "Two little pieces bob excitedly side by side, happy to have found a friend. Their steps feel lighter now.": "Два маленьких осколка радостно покачиваются бок о бок, счастливо паря друг у друга и радуясь свой встерче. Теперь твоё шаги кажутся легче."
+  }
+}

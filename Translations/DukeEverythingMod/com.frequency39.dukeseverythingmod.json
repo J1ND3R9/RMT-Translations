@@ -1,0 +1,288 @@
+{
+  "format": 1,
+  "mod": "com.frequency39.dukeseverythingmod",
+  "name": "Duke's Everything Mod",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "308winround": "Патрон .308 Winchester", // .308 Winchester round
+      "308winrounddsc": "Длинный винтовочный патрон. Можно зарядить в магазин или напрямую в патронник, если затвор оружия открыт.", // A long rifle round. Can be loaded into a magazine or directly into the chamber if the gun's bolt is open.
+      "45acp": "Патрон .45 ACP", // 45 ACP
+      "45acpdsc": "Стандартный пистолетный патрон. Отдача немного сильнее, чем у 9 мм. Можно зарядить в магазин или напрямую в патронник, если затвор оружия открыт.", // Standard pistol cartridge. Has a bit more kick to it compared to 9mm. Can be loaded into a magazine or directly into the chamber if the gun's bolt is open.
+      "762round": "Патрон 7.62", // 7.62 round
+      "762rounddsc": "Винтовочный патрон. Немного мощнее благодаря большему калибру. Можно зарядить в магазин или напрямую в патронник, если затвор оружия открыт.", // A rifle round. Has slightly more power to it due to higher caliber. Can be loaded into a magazine or directly into the chamber if the gun's bolt is open.
+      "ak47": "АК-47", // AK-47
+      "ak47dsc": "Бессмертная советская винтовка, до сих пор состоящая на службе. Бьёт сильнее стандартного винтовочного патрона, к которому привыкли твои похитители. Деревянная фурнитура выглядит удобной и делает её немного легче. Использует специальные магазины, снаряжённые патронами 7.62. Может заклинить при намокании или низком состоянии. Держите в основной руке, чтобы использовать и увидеть управление.", // Timeless soviet rifle still in service to this day. Hits harder than the standard rifle cartridge your captors are used to. The wooden furniture looks comfy and makes it a bit more lightweight. Uses specialized magazines loaded with 7.62 ammunition. Might jam when wet or low condition. Hold in your main hand to use and see controls.
+      "ak47mag": "Магазин АК-47", // AK-47 magazine
+      "ak47magdsc": "Универсальный магазин для платформы АК. Принимает патроны 7.62.", // A universal magazine for the AK platform. Accepts 7.62 ammunition.
+      "akriderm": "Акридерм", // Akriderm
+      "akridermdsc": "Тюбик на 80 мл, обычно содержит российское средство для ухода за кожей. Наносит 20 мл жидкости за использование.", // 80ml tube usually containing a Russian skin care product. Applies 20ml of liquid per use.
+      "aluminumbat": "Алюминиевая бита", // Aluminum bat
+      "aluminumbatdsc": "Бейсбольная бита из алюминия. Ты не видел, чтобы твои похитители играли такими в бейсбол, так что не уверен, в чём смысл. Кстати, отличное оружие: хоть её и нельзя улучшить, она определённо прослужит дольше деревянных.", // A baseball bat made out of aluminum, you haven't seen your captors play baseball with these so you're not sure what's the big idea. Incidentally a great weapon, though you can't refine it it'll definetly last longer than the wooden ones.
+      "ammobox": "Ящик для боеприпасов", // Ammo box
+      "ammoboxdsc": "Крепкий металлический ящик для боеприпасов, обычно встречается рядом со станковыми пулемётами. Очень тяжёлый и непрактичный для переноски. Краска на нём облупливается...", // A sturdy metal box made to hold ammunition, usually seen near mounted machine guns. Very heavy and impractical to carry around in practice. The paint on it is peeling off...
+      "axe": "Топор", // Axe
+      "axedsc": "Инструмент, специально созданный для рубки деревьев. Пахнет кленовым сиропом и заставляет чувствовать себя лесорубом.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A tool specially crafted to chop down trees. Reeks of maple syrup and makes you feel like a lumberjack.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "bagofdogtreats": "Пакет собачьих лакомств", // Bag of dog treats
+      "bagofdogtreatsdsc": "Небольшой пластиковый пакет с собачьими лакомствами, тебя так и тянет его открыть. Используйте в инвентаре, чтобы достать лакомство. Содержит 10 шт.", // A small plastic bag containing dog treats, you're tempted to open it. Use in inventory to get a dog treat. Contains 10.
+      "ballisticgoggles": "Баллистические очки", // Ballistic goggles
+      "ballisticgogglesdsc": "Прочные пластиковые очки для защиты глаз от осколков. Дают небольшую защиту головы.", // Sturdy plastic eyewear designed to protect your eyes from debris. Offers minor head protection.
+      "baseballbat": "Бейсбольная бита", // Baseball bat
+      "baseballbatdsc": "Очень длинная деревянная палка, вырезанная в странной для тебя форме. Возможно, когда-то использовалась для игры в бейсбол, на ней есть следы износа. Кстати, отличное оружие — может, получится как-то улучшить её боевые качества?", // A really long wooden stick carved out in a peculiar to you shape. Was probably used to play baseball at some point in the past, has some wear and tear on it. Incidentally a great weapon, perhaps you could improve its combat abilities somehow?
+      "baton": "Дубинка", // Baton
+      "batondsc": "Пластиковая палка с полимерной рукоятью, которую обычно носят охранники. Вызывает ужасные воспоминания о лабораториях. Довольно лёгкая, позволяет быстро бить.", // Plastic stick with a polymer handle commonly carried around by security personnel. Brings back some horrible memories from the labs. Fairly light and lets you swing it quickly.
+      "batteringram": "Таран", // Battering ram
+      "batteringramdsc": "Военное осадное устройство для сноса всего тяжёлого на пути. Очень тяжёлое. Похоже, уже использовалось — всё в вмятинах и пулевых отверстиях. Разрушает несколько клеток за раз.", // A military siege device used to bash down anything heavy in your path. Very heavy. It seems to have seen some use, as it is riddled with dents and bullet holes. Destroys multiple tiles at a time.
+      "bleedingsolution": "Кровоостанавливающее средство", // Bleeding solution
+      "bleedingsolutiondsc": "Рулон специально синтезированного прочного материала, пропитанного клеем для ран. Чрезвычайно эффективен для запечатывания ран и дезинфекции, но при чрезмерном использовании может вызвать проблемы с кровообращением.", // A roll of specially synthesized tough material drenched in wound glue, extremely effective at sealing wounds along with disinfecting the wound but might cause circulation problems if overused.
+      "boxof308win": "Коробка патронов .308 Winchester", // Box of .308 Winchester
+      "boxof308windsc": "Коробка на шестнадцать патронов .308 Winchester. Используй, чтобы достать патрон и вставить в оружие, или на магазине, чтобы зарядить его прямо из коробки.", // A box that can store sixteen .308 Winchester rounds. Use to unload a round to insert into a firearm, or use on a magazine to load it directly from the box.
+      "boxof45acp": "Коробка патронов .45 ACP", // Box of 45 ACP
+      "boxof45acpdsc": "Коробка на шестьдесят патронов .45 ACP. Используйт чтобы достать патрон и вставить в оружие, или на магазине, чтобы зарядить его прямо из коробки.", // A box that can store sixty 45 ACP rounds. Use to unload a round to insert into a firearm, or use on a magazine to load it directly from the box.
+      "boxof556": "Коробка патронов 5.56", // Box of 5.56
+      "boxof556dsc": "Коробка на пятьдесят патронов 5.56. Используйте, чтобы достать патрон и вставить в оружие, или на магазине, чтобы зарядить его прямо из коробки", // A box that can store fifty 5.56 rounds. Use to unload a round to insert into a firearm, or use on a magazine to load it directly from the box.
+      "boxof762": "Коробка патронов 7.62", // Box of 7.62
+      "boxof762dsc": "Коробка на сорок патронов 7.62. Используйте, чтобы достать патрон и вставить в оружие, или на магазине, чтобы зарядить его прямо из коробки.", // A box that can store forty 7.62 rounds. Use to unload a round to insert into a firearm, or use on a magazine to load it directly from the box.
+      "boxof9mm": "Коробка патронов 9 мм", // Box of 9mm
+      "boxof9mmdsc": "Коробка на восемьдесят патронов 9 мм. Используйте, чтобы достать патрон и вставить в оружие, или на магазине, чтобы зарядить его прямо из коробки.", // A box that can store eighty 9mm rounds. Use to unload a round to insert into a firearm, or use on a magazine to load it directly from the box.
+      "boxofnoodles": "Коробка лапши", // Box of noodles
+      "boxofnoodlesdsc": "Небольшая коробка тёплой лапши, довольно приятная на вкус и сытная.", // Little box of warm noodles, fairly pleasant to eat and filling.
+      "briefcase": "Портфель", // Briefcase
+      "briefcasedsc": "Гладкий тонкий чёрный кейс с ручкой для переноски мелких предметов и документов.", // A slick, thin black box with a handle, made to carry small items and documents.
+      "carbonatedwatterbottle": "Бутылка газированной воды", // Carbonated water bottle
+      "carbonatedwatterbottledsc": "Бутылка объёмом 0.5L. Идёт с газированной водой.", // A 0.5L plastic bottle. Comes with fizzy water.
+      "catfood": "Корм для кошек", // Cat food
+      "catfooddsc": "Не совсем соблазнительный, учитывая, что ты пёс; но как разовое лакомство - не ядовито.", // Not exactly inviting, considering you're canine; but as a singular treat, not poisonous.
+      "chainsaw": "Бензопила", // Chainsaw
+      "chainsawdsc": "Тяжёлый инструмент, изначально созданный для проведения акушерских операций, но оказавшийся чрезвычайно эффективным для валки деревьев. Также режет плоть как масло. Работает от батареи.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // Heavy tool originally designed for childbirth operations but ended up being extremely efficient at cutting trees instead. Also cuts through flesh like nothing. Battery powered.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "cleaver": "Тесак", // Cleaver
+      "cleaverdsc": "Большой широкий нож, предназначенный для нарезки крупных кусков мяса и овощей. Также вполне пригоден для использования в бою.", // Big, broad knife used to cut heavier meats and vegetables, will perform decently in combat.
+      "combatknife": "Боевой нож", // Combat knife
+      "combatknifedsc": "Военный штык, предназначенный для боя. Его рукоять покрыта лесным камуфляжем. Довольно стильный и заставляет чувствовать себя настоящим бойцом.", // Military bayonet designed for combat, its grip was painted with woodland camo. Quite stylish and makes you feel like a proper combatant.
+      "copperbellyarmor": "Медная броня для живота", // Copper belly armor
+      "copperbellyarmordsc": "Большой кусок меди, который крепится на живот. Даёт отличную защиту и немного теплоизоляции.", //  A big piece of copper, made to be strapped on your abdomen. Provides great protection and some insulation.
+      "coppercarapace": "Медный панцирь", // Copper carapace
+      "coppercarapacedsc": "Крепкий медный панцирь для защиты грудной клетки. Кажется надёжным, ведь ты сделал его сам.", // A sturdy copper carapace to protect your thorax. Feels loyal, considering you made it.
+      "coppercube": "Медный куб", // Copper cube
+      "coppercubedsc": "Цельный куб из обработанной меди. Не особо прочный, но пригодится в крафте.", // Solid cube made out of processed copper. Not particularly strong but will do well in crafting.
+      "copperdiggingtool": "Медный инструмент для копания", // Copper digging tool
+      "copperdiggingtooldsc": "Кусок острой меди на палке. Копает лучше когтей. Выглядит грубо сделанным.", // A piece of sharp copper on a stick. Better at digging than claws. Looks crudely made.
+      "copperkneepads": "Медные наколенники", // Copper kneepads
+      "copperkneepadsdsc": "Медные накладки для защиты коленей и смягчения ударов. Вероятно, прочнее пластиковых.", // Copper pads, made to protect the knees and cushion impacts. Probably more durable than plastic ones.
+      "coppermachete": "Медный мачете", // Copper machete
+      "coppermachetedsc": "Большой широкий металлический клинок. Хорош в ближнем бою. Тебе неуютно держать его. Сделан из меди.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A big, broad metal blade. Would do well in melee combat. You feel uneasy holding it. Made out of copper.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "copperpanel": "Медная панель", // Copper panel
+      "copperpaneldsc": "Тонкий лист меди. Не особо прочный, но пригодится в крафте.", // Thin sheet of copper. Not particularly strong but will do well in crafting.
+      "copperpickaxe": "Медная кирка", // Copper pickaxe
+      "copperpickaxedsc": "Инструмент, специально созданный для добычи камня. Очень эффективен для разрушения породы, хоть и медленный. Сделан из меди.", // A tool specially crafted to dig rock. Very efficient at removing terrain, though slow. Made out of copper.
+      "copperpitchfork": "Медные вилы", // Copper pitchfork
+      "copperpitchforkdsc": "Сельскохозяйственный инструмент для перекидывания сыпучих материалов — сена, соломы, навоза или листьев. Сделан из меди. Выглядит грубо сделанным.", // An agricultural tool used to pitch loose material, such as hay, straw, manure, or leaves. Made of copper. Looks crudely made.
+      "coppershovel": "Медная лопата", // Copper shovel
+      "coppershoveldsc": "Инструмент, специально созданный для эффективного перемещения почвы и других сыпучих материалов. Сделан из меди. Выглядит грубо сделанным.", // A tool specially crafted to efficiently displace soil and other loose materials. Made out of copper. Looks crudely made.
+      "coppersickle": "Медный серп", // Copper sickle
+      "coppersickledsc": "Медный инструмент с изогнутым лезвием для сбора урожая или срезания растительности. Выглядит грубо сделанным.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A copper tool with a curved blade, made to harvest crops or cut through vegetation. Looks crudely made.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "coppertrowel": "Медная садовая лопатка", // Copper trowel
+      "coppertroweldsc": "Примитивный садовый инструмент из дерева и меди. Вероятно, лучше, чем копать когтями.", // Primitive gardening tool, made of wood and copper. Probably better than using your claws.
+      "coppertube": "Медная труба", // Copper tube
+      "coppertubedsc": "Полосая труба из обработанной меди. Не особо прочная, но пригодится в крафте. Может сойти за халтурный самодельный молоток.", // Hollow tube made out of processed copper. Not particularly strong, but will do in crafting. Could act as a shoddy makeshift hammer.
+      "crowbar": "Лом", // Crowbar
+      "crowbardsc": "Длинная металлическая красная палка с загнутыми серыми концами, отлично вскрывает ящики и сундуки. Держа её, чувствуешь, что переживёшь эту свою полужизнь, что бы ни случилось.", // Long, metallic red stick with bent gray edges, good at cracking open various crates and chests. Holding it makes you feel like you'll get through this half-life of yours no matter what.
+      "digitaldisplaygoggles": "Очки с цифровым дисплеем", // Digital display goggles
+      "digitaldisplaygogglesdsc": "Высокотехнологичные очки от DukeCorp, часть боевого костюма экзотрупера. Подсвечивают потенциально опасные объекты и существ сквозь стены. Также дают небольшую защиту за счёт батареи.", // Highly advanced goggles from DukeCorp, part of the exotrooper combat suit. Highlights potentially dangerous objects and entities through walls. Also provides slight protection at the cost of battery.
+      "dogtreat": "Собачье лакомство", // Dog treat
+      "dogtreatdsc": "Вкусное лакомство для псов; не припомнишь, чтобы похитители давали тебе такое. Очень хочется схрумкать.", // A tasty treat for canines, you don't recall your captors giving you any of these. You really want to crunch on it.
+      "dressingtool": "Инструмент для наложения повязок", // Dressing application tool
+      "dressingtooldsc": "Ручное устройство на батарейках, которое измеряет тяжесть открытой раны и автоматически накладывает повязки со 100% эффективностью. Повязки извлекаются так же, как батарейки из других устройств. Батарейки, входящей в комплект при крафте, достаточно для питания, так что вставлять нужно только повязки. На боковой стороне рукояти есть слегка выцветшая надпись \"DukeCorp\".", // Handheld, battery powered device that measures open wound severity and automatically wraps dressings around at 100% efficiency. Dressings can be removed the same way batteries can be removed from other devices. The battery included during crafting is enough to power it, so only dressings need to be inserted. There's a slightly faded "DukeCorp" company text on the side of the grip.
+      "drynoodles": "Сухая лапша", // Dry noodles
+      "drynoodlesdsc": "Небольшая коробка сухой лапши со вкусом курицы. Не очень приятно есть сухой — добавьте воды, чтобы получить нормальную еду. Может вызвать жажду.", // Little box of dry noodles, chicken flavored. Not too fun to eat dry, combine with some water to make a proper meal. Might make you a little thirsty.
+      "ducttape": "Армированный скотч", // Duct tape
+      "ducttapedsc": "Рулон прочной прозрачной и слегка липкой ленты. Полезен в крафте и в крайнем случае может сойти за повязку. Неплохо закрывает раны, но может вызвать проблемы с кровообращением и не дезинфицирует рану.", // Roll of durable, transparent and slightly sticky tape. Useful in crafting and can be used as a dressing in a pinch. Decent at sealing wounds but might cause circulation problems and doesn't disinfect the wound.
+      "dukevisor": "Козырёк DukeCorp", // DukeCorp visor
+      "dukevisordsc": "Голубой козырёк с белыми вставками и надписью \"DukeCorp\". Может, надев его, ты сможешь слиться с теми сотрудниками? Странно успокаивает.", // A cyan visor with white details and "DukeCorp" written on it. Maybe you could blend in with those employees by wearing this? Oddly comforting to the mind.
+      "energysword": "Энергетический меч", // Energy sword
+      "energysworddsc": "Чрезвычайно лёгкое сложное оружие, формирующее плазму в форме клинка. Похоже, технология DukeCorp. Совсем не копает землю, но исключительно хорош в бою.", // Extremely lightweight, complicated weapon that shapes plasma into the shape of a blade. Seems to be DukeCorp tech. Won't dig terrain at all but is exceptional in a combat scenario.
+      "feedingtube": "Питательная трубка", // Feeding tube
+      "feedingtubedsc": "Пакет на 0,5 л для введения жидкости в желудок и кишечник. Работает только при использовании на животе.", // A 0.5 L bag for injecting fluids into the stomach and intestines. Will only work if used on the abdomen.
+      "firearmcleaningkit": "Набор для чистки огнестрельного оружия", // Firearm cleaning kit
+      "firearmcleaningkitdsc": "Небольшой деревянный ящик с инструментами для ухода и чистки огнестрельного оружия; на крышке изображено знакомое оружие. Полезен для поддержания ружей в отличном состоянии, чтобы предотвратить осечки.", // A small wooden box containing various tools for maintaining and cleaning firearms, a familiar looking weapon is pictured on it. Useful for keeping your guns in top condition to prevent misfires.
+      "fireaxe": "Пожарный топор", // Fire axe
+      "fireaxedsc": "Инструмент, обычно находящийся в прозрачном корпусе и предназначенный для экстренных ситуаций. С одного конца — топор, с другого — нечто вроде кирки. Хорош в бою и, возможно, немного в крафте.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A tool usually seen in a transparent casing, reserved for emergency situations. One end is an axe and the other more less resembles a pickaxe. Will do well in combat and maybe a bit of crafting.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "fishtank": "Аквариум", // Fish tank
+      "fishtankdsc": "Гигантский стеклянный резервуар для рыб. Ты припоминаешь, что видел такой с несколькими живыми существами в лабораториях.", // Gigantic glass container intended to house fish. you recall seeing one of these with a few living creatures back at the labs.
+      "golfclub": "Гольфовая клюшка", // Golf club
+      "golfclubdsc": "Плоский металлический наконечник на длинной пластиковой рукояти; помнишь, похитители говорили, что играют этим в гольф. Мяча поблизости нет. Хорошая дальность, в бою — средне.", // A flat metal piece on a long plastic handle, you remember your captors saying something about playing golf with it. The ball is nowhere to be found nearby. Good reach and performs moderately in combat.
+      "gravpack": "Грави-рюкзак", // Gravpack
+      "gravpackdsc": "Рюкзак среднего размера, использующий технологию грави-сумки. Вмещает много вещей, не создавая при этом дополнительного веса! Обладает тенденцией к взрыву, когда батарея почти разряжена.", // A medium sized backpack infused with the Gravbag technology. Can hold alot of items while not providing any weight at all! Has explosive tendencies when its battery nears empty.
+      "hacksaw": "Ножовка по металлу", // Hacksaw
+      "hacksawdsc": "Тонкая металлическая пластина с острыми зубьями на пластиковой основе с рукоятью, обычно используется для лёгкой резки металла и пластика. Исключительно хороша в крафте, но не в бою или копании.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A thin piece of metal with sharp teeth mounted onto a plastic base with a handle, usually used to cut metal and plastics easily. Will do exceptionally well in crafting, not so much in combat or digging.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "handsaw": "Ручная пила", // Handsaw
+      "handsawdsc": "Большая широкая металлическая пластина с острыми зубьями снизу на пластиковой основе с рукоятью, обычно используется для лёгкой резки дерева. Исключительно хороша в крафте, но не в бою или копании.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.", // A big broad piece of metal with sharp teeth at the bottom mounted onto a plastic base with a handle, usually used to cut wood easily. Will do exceptionally well in crafting, not so much in combat or digging.\n\n<color="red">Can be used in the health panel to amputate severely infected limbs.
+      "harpoondsc": "Довольно лёгкий вид копья, в основном для подводной охоты на рыбу; рыбы для охоты тут, увы, нет. Вероятно, хорошо смотрелся бы с костюмом аквалангиста.",
+      "heatpack": "Грелка",
+      "heatpackdsc": "Тёплый мешочек с самонагревающимся гелем. Снимает боль, улучшает кровоток и приятно согревает. Со временем автоматически нагревается.",
+      "icecreamtub": "Ведёрко мороженого",
+      "icecreamtubdsc": "Светло-голубая круглая упаковка с белой крышкой. Название бренда разобрать не получается, но начинается на \"Du\".",
+      "icecubes": "Кубики льда",
+      "icecubesdsc": "Замёрзшая вода в форме кубиков. Есть немного неприятно, но отлично охлаждает. Используй на предмете или конечности, чтобы охладить.",
+      "ithaca37": "Ithaca 37",
+      "ithaca37dsc": "Помповое ружьё с внутренним магазином. Несомненно, пережило пару поколений. Вместимость ниже, чем у современного дробовика, но мощность немного выше. Использует патроны 12 калибра, заряжаемые прямо в оружие. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "jugpack": "Рюкзак-канистра",
+      "jugpackdsc": "Канистра для воды, привязанная к спине самодельными опорами и верёвкой. Хоть иногда и хлипковата, это неплохой способ хранить жидкости.",
+      "kitchenknife": "Кухонный нож",
+      "kitchenknifedsc": "Острый клинок на пластиковой рукояти. Пригодится в крафте и, возможно, немного в бою.",
+      "laserdrill": "Лазерный бур",
+      "laserdrilldsc": "Более громоздкий промышленный брат мини-лазерного бура. Требует большую батарею, но копает землю гораздо лучше меньшего собрата и не расходует выносливость. Можно использовать в панели здоровья для прижигания ран.",
+      "longstick": "Длинная палка",
+      "longstickdsc": "Две палки, склеенные скотчем в одну, слегка более мощную палку. Полезно для создания инструментов.",
+      "luger": "Люгер",
+      "lugerdsc": "Старый немецкий пистолет, на нём дата — 1908. Ты видел такой в учебниках истории. Использует специальные магазины, снаряжённые патронами 9 мм. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "lugermag": "Магазин Люгера",
+      "lugermagdsc": "Магазин для пистолета Люгера. Принимает патроны 9 мм.",
+      "m1911": "M1911",
+      "m1911dsc": "Бессмертный пистолет, переживший множество суровых условий. На нём есть следы износа, но он всё равно должен пригодиться. Почти неразрушимый. Использует специальные магазины, снаряжённые патронами .45 ACP. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "m1911mag": "Магазин M1911",
+      "m1911magdsc": "Магазин для пистолета M1911. Принимает патроны .45 ACP.",
+      "makarov": "Макаров",
+      "makarovdsc": "Старый советский пистолет под патрон 9 мм. Поистине классический выбор для любых целей. В бою показывает себя нормально, но требует собственный специальный магазин.",
+      "makarovmag": "Магазин Макарова",
+      "makarovmagdsc": "Магазин для советского пистолета Макарова. Принимает патроны 9 мм.",
+      "makeshiftspear": "Самодельное копьё",
+      "makeshiftspeardsc": "Оружие, сделанное из найденного на земле. Хорошая дальность.",
+      "mallet": "Киянка",
+      "malletdsc": "Короткий приземистый молоток, который прослужит долго в крафте. Иногда может сойти за небольшое оружие.",
+      "melonhat": "Арбузная шляпа",
+      "melonhatdsc": "Половинка арбуза с вычищенной мякотью, чтобы лучше сидела. Влажная на ощупь. Даёт ничтожную защиту головы.",
+      "metalbucket": "Металлическое ведро",
+      "metalbucketdsc": "Крепкое металлическое ведро, вмещает много жидкости, немного тяжёлое.",
+      "microwave": "Микроволновка",
+      "microwavedsc": "Кухонный прибор для разогрева еды, работает от батареи. Ходят слухи, что он немного фонит радиацией, но ты этого не чувствуешь. Используй в инвентаре, положив что-нибудь внутрь, чтобы разогреть.",
+      "milkshakecarton": "Пакет молочного коктейля",
+      "milkshakecartondsc": "Пакет на 0,8 л жидкости. Название бренда написано по-русски и означает \"Чудо\".",
+      "minifridge": "Мини-холодильник",
+      "minifridgedsc": "Аккуратный ящик, который охлаждает еду и не даёт ей так быстро портиться. Судя по всему, необходимый прибор для любого жилого пространства. Работает от батареи.",
+      "minigun": "Миниган",
+      "minigundsc": "Шесть стволов чистой, нефильтрованной ярости и разрушения; то, во что ты целишься, долго не просуществует. Ты чувствуешь УЖАС, держа это, даже несмотря на милый маленький лазерный прицел. Чтобы держать, нужны обе свободные руки. Использует коробчатые магазины с патронами 7.62. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "minigunmag": "Магазин минигана",
+      "minigunmagdsc": "Гигантский тяжёлый магазин для минигана. Принимает патроны 7.62.",
+      "mre": "ИРП",
+      "mredsc": "Индивидуальный рацион питания. Содержит всякую еду, предназначенную для поля боя. Военное качество. Очень сытный и долго хранится.",
+      "mug": "Кружка",
+      "mugdsc": "Керамическая кружка, вмещает немного жидкости. Пить из неё, а не из бутылки, — вполне по-человечески.",
+      "nailplank": "Доска с гвоздём",
+      "nailplankdsc": "Доска 2x4, в один край которой вбит комично большой кусок металла. Совсем халтурное самодельное оружие, но может немного послужить молотком. Вероятно, будет эффективна и против тех \"зомби\".",
+      "nightstick": "Полицейская дубинка",
+      "nightstickdsc": "Обычное снаряжение правоохранителей, хотя в этом месте особо нет \"законов\", которые можно было бы блюсти. Заставляет чувствовать себя полицейским.",
+      "nonoodles": "Коробка без лапши",
+      "nonoodlesdsc": "Крошечная коробка, в которой раньше была лапша.",
+      "nutrientbarglazed": "Питательный батончик в глазури",
+      "nutrientbarglazeddsc": "Твёрдый съедобный батончик из чистых питательных веществ и калорий, облитый сиропом. Не портится и теперь имеет вкус, но чуть менее полезен, чем обычно.",
+      "nvgoggles": "Прибор ночного видения",
+      "nvgogglesdsc": "Тактическая на вид штуковина с ремешком на голову. Позволяет легче видеть в темноте, пока включена.",
+      "obsidianknife": "Обсидиановый нож",
+      "obsidianknifedsc": "Самодельный нож из вулканического стекла (обсидиана). Очень хрупкий и непрактичный из-за выбора материала.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутаци конечностей.",
+      "ominousnote": "Зловещая записка",
+      "ominousnotedsc": "На ней что-то наспех нацарапано. Используй в инвентаре, чтобы осмотреть.",
+      "orangejuicecarton": "Пакет апельсинового сока",
+      "orangejuicecartondsc": "Пакет на 0,8 л жидкости. Оформление отличается от того, что у яблочного сока.",
+      "p90": "P90",
+      "p90dsc": "Компактное оружие самообороны для охраны и другого вооружённого персонала. Очень большая ёмкость для своего размера благодаря конверсии под 9 мм. Использует специальные магазины с патронами 9 мм. Удержание ЛКМ непрерывно автоматически перезаряжает и стреляет со скоростью 4 патрона в секунду. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление. <i>Это оружие войны. Оно предназначено, чтобы *убивать* твоего врага.</i>",
+      "p90mag": "Магазин P90",
+      "p90magdsc": "Магазин на 50 патронов для пистолета-пулемёта P90. Принимает патроны 9 мм.",
+      "parksign": "Знак парковки",
+      "parksigndsc": "Оторванный кусок дорожного оборудования. Показывает водителям, где можно безопасно припарковаться и выйти, не нарушая законов. Слишком тяжёлый и непрактичный как молоток. Как он вообще здесь оказался?",
+      "pipe": "Труба",
+      "pipedsc": "Тяжёлая оторванная труба, использовавшаяся для передачи жидкостей или газов. Похоже, сделана из свинца. Может сойти за молоток.",
+      "pipewrench": "Газовый ключ",
+      "pipewrenchdsc": "Вид ключа для всевозможных трубных работ и затяжки клапанов. Может сойти за молоток. Можно использовать для вправления вывихов.",
+      "producebag": "Пакет для продуктов",
+      "producebagdsc": "Небольшой прозрачный пакет, часто встречающийся на трубках у отделов продуктов в магазинах. Не выглядит экологичным. Немного вмещает, но сойдёт.",
+      "radcubes": "Радиоактивные кубики",
+      "radcubesdsc": "Замёрзшая вода в форме кубиков. Есть немного неприятно, но отлично охлаждает, хоть почему-то и странно пахнет. Используй на предмете, чтобы охладить.",
+      "rainbowcandy": "Радужная конфета",
+      "rainbowcandydsc": "Конфета в красочной обёртке. Загадочный вкус. Кажется, что если её съесть, случится что-то хорошее.",
+      "remington700": "Remington-700",
+      "remington700dsc": "Снайперская винтовка с продольно-скользящим затвором и слегка потёртым прицелом, переделана под .308 Winchester. Использует специальные магазины с патронами .308 Winchester. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "remingtonmag": "Магазин Remington-700",
+      "remingtonmagdsc": "Магазин для винтовки Remington-700. Принимает патроны .308 Winchester.",
+      "sandpaper": "Наждачная бумага",
+      "sandpaperdsc": "Лист прочного шершавого материала для шлифовки предметов до блеска. Пригодится в крафте.",
+      "sawedoff": "Обрез",
+      "sawedoffdsc": "Короткое двуствольное ружьё с отпиленными стволами для лучшего удобства. Вопреки тому, что показывали в кино, на самом деле оно слабее полноценного. Использует патроны 12 калибра, заряжаемые прямо в оружие. Может заклинить при намокании или низком состоянии. Держи в основной руке, чтобы использовать и увидеть управление.",
+      "scrapspearhead": "Самодельный наконечник копья",
+      "scrapspearheaddsc": "Острый, тонкий наконечник копья, сделанный из металлолома.",
+      "screwdriver": "Отвёртка",
+      "screwdriverdsc": "Крошечный невесомый инструмент для вкручивания шурупов. Совсем не предназначен для боя... или копания, если на то пошло...",
+      "sharpeningkit": "Набор для заточки",
+      "sharpeningkitdsc": "Две пластины из металлолома, полезны для заточки инструментов и улучшения их состояния.",
+      "sharplongstick": "Острая длинная палка",
+      "sharplongstickdsc": "Острая палка и обычная палка, склеенные в ещё более халтурное копьё. Держа это, чувствуешь лёгкое недоумение: неужели тебе правда нужно было улучшение острой палки?",
+      "sharpstick": "Острая палка",
+      "sharpstickdsc": "Палка с заострённым концом. Это вообще оружие? Используй на голове в панели здоровья, чтобы выколоть глаз — зачем бы то ни было.",
+      "sourhardcandy": "Кислая карамель",
+      "sourhardcandydsc": "Маленький пакетик с разноцветными конфетами в форме таблеток. Кислый вкус тебе не очень нравится, но внутри их много.",
+      "spear": "Металлическое копьё",
+      "speardsc": "Длинная палка с острым конусовидным металлическим наконечником. Хорошая дальность, заставляет чувствовать себя римским легионером.",
+      "spikeybat": "Бита с гвоздями",
+      "spikeybatdsc": "Бейсбольная бита с кучей гвоздей, вбитых в конец, и обмотанной рукоятью — хорошее самодельное оружие. Теперь ты точно готов разобраться с теми \"зомби\".",
+      "stopsign": "Знак \"Стоп\"",
+      "stopsigndsc": "Оторванный кусок дорожного оборудования. Как следует из названия, машины должны перед ним останавливаться. Слишком тяжёлый и непрактичный как молоток. Как он вообще здесь оказался?",
+      "suitcase": "Чемодан на колёсиках",
+      "suitcasedsc": "Красный контейнер с колёсиками и металлической ручкой, обычно используется в путешествиях. Удобно носить, хороший объём.",
+      "sweethardcandy": "Сладкая карамель",
+      "sweethardcandydsc": "Маленький пакетик с разноцветными конфетами в форме таблеток. Тебе очень нравится сладкий вкус, и внутри их много.",
+      "swissarmyknife": "Швейцарский армейский нож",
+      "swissarmyknifedsc": "Удобный маленький инструмент, внутри которого спрятано много всего; торчит большой клинок. Может использоваться во множестве рецептов крафта как удобная вещица! В бою так себе, если использовать его для этого, долго не проживёт.",
+      "sword": "Меч",
+      "sworddsc": "Средневековое оружие, выкованное из металла. Острое и тяжёлое. Заставляет чувствовать себя рыцарем или, может, крестоносцем.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.",
+      "syrok": "Сырок",
+      "syrokdsc": "Батончик из молочных продуктов в шоколадной глазури. Очень вкусный, но слегка ядовит для тебя. Заканчивается очень быстро.",
+      "tailpouch": "Сумка на хвост",
+      "tailpouchdsc": "Две маленькие сумочки, которые крепятся на хвост. Сначала может быть немного неудобно, но кажется, ты сможешь привыкнуть.",
+      "takeoutcontainer": "Контейнер для еды на вынос",
+      "takeoutcontainerdsc": "Маленькая прозрачная пластиковая коробка, обычно для продуктов; места почти нет. Пахнет сыром — возможно, это говорит о том, что в ней раньше хранилось.",
+      "taser": "Тазер",
+      "taserdsc": "Маленькое нелетальное оружие для обездвиживания цели. В основном используется правоохранителями. Похоже, для работы нужна батарейка. Спереди есть маленький фонарик, не расходующий заряд. Вроде бы есть переключатель, но он заклинил в положении \"вкл\".",
+      "temperatecrystalshard": "Осколок умеренного кристалла",
+      "temperatecrystalsharddsc": "На ощупь обжигающе горячий, но одновременно ледяной. Нормализует температуру тела, пока находится на тебе.",
+      "titaniumclaws": "Титановые когти",
+      "titaniumclawsdsc": "Теперь это точно не игрушка. Пара носимых когтей ужасающей остроты и прочности. В них ты точно будешь выглядеть круто. При поломке превращаются обратно в тактические перчатки.\n\n<color=\"red\">Можно использовать в панели здоровья для ампутации конечностей.",
+      "titaniumspear": "Титановое копьё",
+      "titaniumspeardsc": "Длинная усиленная палка с нечеловечески острым титановым наконечником. Потрясающая дальность и боевые качества, хоть и не заставляет чувствовать себя римским легионером.",
+      "vitamingummies": "Витаминные мармеладки",
+      "vitamingummiesdsc": "Маленькая прозрачная трубочка с красными мармеладками, обогащёнными витаминами. Вкусно и полезно!",
+      "watermelon": "Арбуз",
+      "watermelondsc": "Большой сочный арбуз, в нём много воды. Вкусный и слегка насыщает.",
+      "woodenspear": "Деревянное копьё",
+      "woodenspeardsc": "Длинная палка с острым конусовидным деревянным наконечником. Хорошая дальность, заставляет чувствовать себя римским легионером — правда, наверное, более примитивным.",
+      "yieldsign": "Знак \"Уступи дорогу\"",
+      "yieldsigndsc": "Оторванный кусок дорожного оборудования. Значение, похоже, меняется от места к месту. Слишком тяжёлый и непрактичный как молоток. Как он вообще здесь оказался?",
+      "yogurtcup": "Стаканчик йогурта",
+      "yogurtcupdsc": "Маленький белый стаканчик с кисломолочным продуктом внутри." // Small, white container that has fermented milk inside.
+    },
+    "buildings": {
+      "temperatecrystal": "Умеренный кристалл", // Temperate crystal
+      "temperatecrystaldsc": "Воздух вокруг него кажется странным.", // The air around it feels weird.
+      "weaponcrate": "Ящик с оружием", // Weapon crate
+      "weaponcratedsc": "Усиленный ящик, содержащий всевозможное оружие." // Heavily reinforced crate containing all sorts of weapons.
+    },
+    "other": {
+      "akriderm": "Акридерм", // Akriderm
+      "akridermdsc": "Средство для ухода за кожей. Слегка повышает здоровье кожи и дезинфицирует рану.", // Skin care product, slightly increases skin health and disinfects the wound.
+      "fatserum": "Промышленная сыворотка для набора веса", // Industrial fattening serum
+      "fatserumdsc": "Чрезвычайно калорийная жидкость. При употреблении вес набирается безумно быстро. Не переусердствуй.", // An extremely calorie-dense liquid, will make you gain weight like crazy when drank, don't overdo it.
+      "melonjuice": "Арбузный сок", // Watermelon juice
+      "melonjuicedsc": "Красноватая жидкость, полученная из раздавленного арбуза. Довольно вкусная, полезная и хорошо охлаждает. В ней плавает несколько семечек.", // Reddish liquid obtained from crushing a watermelon. Quite tasty, healthy and will cool you off effectively. There's a few seeds floating around in it.
+      "milkshake": "Молочный коктейль", // Milkshake
+      "milkshakedsc": "Очень вкусная жидкость! Молочной части в нём, похоже, больше, чем коктейльной, так что оно не так ядовито для тебя. Вкус клубники.", // Very tasty liquid! The milk part of it seems to be greater than the shake so its not as poisonous to you. Strawberry flavor.
+      "nutritionalformula": "Питательная смесь", // Nutritional formula
+      "nutritionalformuladsc": "Желтоватая жидкость, богатая витаминами, минералами, жирами, углеводами и водой — всё, что нужно твоему организму. Восстанавливает голод и жажду при введении в живот." // A yellowish liquid packed with vitamins, minerals, fats, carbohydrates, and water—everything the body needs. It restores hunger and thirst when injected into the abdomen.
+    }
+  },
+  "alert": {
+    "Can only be injected into the lower abdomen!": "Вводить можно только в живот!", // из: Items.Register (лямбда)
+    "You microwaved ice. What did you expect?": "Ты разогрел лёд в микроволновке. А чего ты ожидал?" // из: WarmedItemStatus.Update
+  },
+  "hardcoded": {
+    "Open crate": "Открыть ящик" // из: Items.WeaponCrateScript.Awake
+  }
+}

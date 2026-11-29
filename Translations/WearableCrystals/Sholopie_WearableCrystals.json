@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "mod": "Sholopie.WearableCrystals",
+  "name": "Wearable Crystals",
+  "authors": "Nich",
+  "locale": {
+    "main": {
+      "bloodlantern": "Кровавый фонарь", // Blood crystal Lantern
+      "bloodlanterndsc": "Простой фонарь из дерева и стекла с жёлтым кристаллом внутри. Просачивает кровь во всё, к чему прикасается. Медленно повышает объём твоей крови до нормального уровня, пока висит на тебе.", // A simple, wood and glass lantern with a Yellow crystal inside of it. Seeps blood into anything it touches. Slowly increases your blood volume up to normal levels while it's hanging on your body
+      "crystalbelt": "Пояс с кристаллами", // Belt With Сrystals
+      "crystalbeltdsc": "На этом поясе — все кристаллы, что ты нашёл... Теперь все твои кристаллы всегда под рукой, прямо на поясе!", // This belt has all the crystals that you have found... Now you have all the crystals right on your belt!
+      "digestionlantern": "Пищеварительный фонарь", // Digestion crystal Lantern
+      "digestionlanterndsc": "Простой фонарь из дерева и стекла с багровым кристаллом внутри. Ощущение, будто он вытягивает что-то из твоего тела... Снижает тошноту, пока висит на тебе.", // A simple, wood and glass lantern with a crimson crystal inside of it. It feels as if it's taking matter out of your body... Decreases sickness while When it's hanging on your body
+      "oxygenlantern": "Кислородный фонарь", // Oxygen crystal Lantern
+      "oxygenlanterndsc": "Простой фонарь из дерева и стекла с белым кристаллом внутри. Он медленно пузырится, выделяя кислород во всё, что рядом... Ускоряет восстановление выносливости, пока висит на тебе.", // A simple, wood and glass lantern with a White crystal inside of it. It's bubbling away slowly, releasing oxygen into anything around it... Increases stamina regeneration while it's hanging on your body
+      "relieflantern": "Облегчающий фонарь", // Relief crystal Lantern
+      "relieflanterndsc": "Простой фонарь из дерева и стекла с красным кристаллом внутри. Держа его в руках, ты чувствуешь лёгкое онемение... Снижает боль, пока висит на тебе.", // A simple, wood and glass lantern with a Red crystal inside of it. You feel a little numb holding it... Decreases pain while When it's hanging on your body
+      "soothinglantern": "Успокаивающий фонарь", // Soothing crystal Lantern
+      "soothinglanterndsc": "Простой фонарь из дерева и стекла с зелёным кристаллом внутри. От него исходит успокаивающая аура. Медленно повышает счастье, пока висит на тебе.", // A simple, wood and glass lantern with a Green crystal inside of it. And It has a calming aura to it. Slowly increases happiness while stored on your body.
+      "turbulentlantern": "Турбулентный фонарь", // Turbulent crystal Lantern
+      "turbulentlanterndsc": "Простой фонарь из дерева и стекла с синим кристаллом внутри. Он вибрирует от энергии. Увеличивает высоту прыжка, пока висит на тебе, а ещё, по какой-то причине, при взаимодействии с медью этот фонарь создаёт антигравитационный эффект на тебе." // A simple, wood and glass lantern with a Blue crystal inside of it. It vibrates with energy. Increases jump height while it's hanging on your body and for some reason, when interacting with copper in this lantern, it has anti-gravity on you
+    },
+    "other": {
+      "gamesetSholopie.WearableCrystals.AntiGravityKey": "Турбулентный: клавиша антигравитации", // Turbulent: Anti-Gravity Key
+      "gamesetSholopie.WearableCrystals.AntiGravityKeydsc": "Клавиша, которую нужно удерживать для медленного падения.", // Key to hold for slow falling.
+      "gamesetSholopie.WearableCrystals.BloodRegen": "Кровь: восстановление крови", // Blood: Blood Regen
+      "gamesetSholopie.WearableCrystals.BloodRegendsc": "Количество крови, восстанавливаемое в секунду.", // Blood restored per second.
+      "gamesetSholopie.WearableCrystals.DigestionSickness": "Пищеварение: лечение тошноты", // Digestion: Sickness Cure
+      "gamesetSholopie.WearableCrystals.DigestionSicknessdsc": "Снижение тошноты в секунду.", // Sickness reduced per second.
+      "gamesetSholopie.WearableCrystals.DigestionVenom": "Пищеварение: лечение яда", // Digestion: Venom Cure
+      "gamesetSholopie.WearableCrystals.DigestionVenomdsc": "Снижение уровня яда в секунду.", // Venom reduced per second.
+      "gamesetSholopie.WearableCrystals.EnableAntiGravity": "Турбулентный: антигравитация", // Turbulent: Anti-Gravity
+      "gamesetSholopie.WearableCrystals.EnableAntiGravitydsc": "Замедляет скорость падения, пока удерживается назначенная клавиша.", // Slow down falling speed when holding the assigned key.
+      "gamesetSholopie.WearableCrystals.OxygenStamina": "Кислород: восстановление выносливости", // Oxygen: Stamina Regen
+      "gamesetSholopie.WearableCrystals.OxygenStaminadsc": "Выносливость, восстанавливаемая в секунду.", // Stamina restored per second.
+      "gamesetSholopie.WearableCrystals.ReliefPain": "Облегчение: снижение боли", // Relief: Pain Reduction
+      "gamesetSholopie.WearableCrystals.ReliefPaindsc": "Снижение боли в секунду.", // Pain reduced per second.
+      "gamesetSholopie.WearableCrystals.SoothingHappiness": "Успокоение: восстановление счастья", // Soothing: Happiness Regen
+      "gamesetSholopie.WearableCrystals.SoothingHappinessdsc": "Счастье, восстанавливаемое в секунду.", // Happiness restored per second.
+      "gamesetSholopie.WearableCrystals.TurbulentJump": "Турбулентный: бонус к прыжку", // Turbulent: Jump Bonus
+      "gamesetSholopie.WearableCrystals.TurbulentJumpdsc": "Множитель дополнительной высоты прыжка." // Extra jump height multiplier.
+    }
+  }
+}

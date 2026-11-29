@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "mod": "com.bfkc.seal_containers",
+  "name": "Seal Containers",
+  "authors": "Floydba",
+  "hardcoded": {
+    "<sprite index=2 tint=1>Not sealed": "<sprite index=2 tint=1>Негерметично", // из: Plugin.AddSealTextTranspiler (лямбда)
+    "><alpha=#88><sprite index=2 tint=1>Sealed<alpha=#FF>": "><alpha=#88><sprite index=2 tint=1>Герметично<alpha=#FF>" // из: Plugin.AddSealTextTranspiler (лямбда)
+  }
+}

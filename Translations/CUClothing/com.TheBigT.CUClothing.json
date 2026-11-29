@@ -1,0 +1,552 @@
+{
+  "format": 1,
+  "mod": "com.TheBigT.CUClothing",
+  "name": "Wear and Tear",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "CUC:arctic": "арктический", // arctic
+      "CUC:armwarmers_black": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_black_desc": "Удобные чёрные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of black arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_blackdsc": "Удобные чёрные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of black arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_blue": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_blue_desc": "Удобные синие нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of blue arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_bluedsc": "Удобные синие нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of blue arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_cyan": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_cyan_desc": "Удобные голубые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of cyan arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_cyandsc": "Удобные голубые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of cyan arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_green": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_green_desc": "Удобные зелёные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of green arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_greendsc": "Удобные зелёные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of green arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_orange": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_orange_desc": "Удобные оранжевые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of orange arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_orangedsc": "Удобные оранжевые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of orange arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_purple": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_purple_desc": "Удобные фиолетовые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of purple arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_purpledsc": "Удобные фиолетовые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of purple arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_red": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_red_desc": "Удобные красные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of red arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_reddsc": "Удобные красные нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of red arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_template": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_template_desc": "Удобные {variant} нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of {variant} arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_white": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_white_desc": "Удобные белые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of white arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_whitedsc": "Удобные белые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of white arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_yellow": "Нарукавники", // Arm Warmers
+      "CUC:armwarmers_yellow_desc": "Удобные жёлтые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of yellow arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:armwarmers_yellowdsc": "Удобные жёлтые нарукавники. Они обеспечивают некоторую защиту от травм, а также согревают.", // A comfy pair of yellow arm warmers. They offer minor protection from injury but keep you warm.
+      "CUC:baseballcap_black": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_black_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_blackdsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_blackred": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_blackred_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_blackreddsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_blue": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_blue_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_bluedsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_cyan": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_cyan_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_cyandsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_green": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_green_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_greendsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_guest": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_guest_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_guestdsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_orange": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_orange_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_orangedsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_purple": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_purple_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_purpledsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_red": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_red_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_reddsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_template": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_template_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_white": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_white_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_whitedsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_yellow": "Бейсболка", // Baseballcap
+      "CUC:baseballcap_yellow_desc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:baseballcap_yellowdsc": "Ты видел, как люди носят такое. Похоже, особой пользы от этого нет. Защита — минимальная.", // You've seen humans wear these. They dont really seeme to serve a purpose. Minimal protection.
+      "CUC:beige": "бежевый", // beige
+      "CUC:black": "чёрный", // black
+      "CUC:blue": "синий", // blue
+      "CUC:boots_beige": "Военные ботинки", // Military Boots
+      "CUC:boots_beige_desc": "Пара бежевых ботинок. Очевидно, что они не рассчитаны на вашу стопу, но втиснуться в них всё же можно. Сделаны они на совесть и обеспечивают отличную защиту.", // A pair of beige boots. They obviously aren't made for your feet but you can squeeze in nonetheless. These things are built to last and offer great protection.
+      "CUC:boots_beigedsc": "Пара бежевых ботинок. Очевидно, что они не рассчитаны на вашу стопу, но втиснуться в них всё же можно. Сделаны они на совесть и обеспечивают отличную защиту.", // A pair of beige boots. They obviously aren't made for your feet but you can squeeze in nonetheless. These things are built to last and offer great protection.
+      "CUC:boots_black": "Военные ботинки", // Military Boots
+      "CUC:boots_black_desc": "Пара чёрных ботинок. Очевидно, что они не рассчитаны на вашу стопу, но втиснуться в них всё же можно. Сделаны они на совесть и обеспечивают отличную защиту.", // A pair of black boots. They obviously aren't made for your feet but you can squeeze in nonetheless. These things are built to last and offer great protection.
+      "CUC:boots_blackdsc": "Пара чёрных ботинок. Очевидно, что они не рассчитаны на вашу стопу, но втиснуться в них всё же можно. Сделаны они на совесть и обеспечивают отличную защиту.", // A pair of black boots. They obviously aren't made for your feet but you can squeeze in nonetheless. These things are built to last and offer great protection.
+      "CUC:boots_template": "Военные ботинки", // Military Boots
+      "CUC:boots_template_desc": "Пара {variant} ботинок. Очевидно, что они не рассчитаны на вашу стопу, но втиснуться в них всё же можно. Сделаны они на совесть и обеспечивают отличную защиту.", // A pair of {variant} boots. They obviously aren't made for your feet but you can squeeze in nonetheless. These things are built to last and offer great protection.
+      "CUC:bright_blue": "ярко-синий", // bright blue
+      "CUC:bucket": "Ведро", // Bucket
+      "CUC:bucket_desc": "Это ведро. Не знаю, зачем оно здесь может понадобиться... Зато из него получается забавная шляпа.", // This is a bucket. Don't know why you'd need that here... Makes for a funny hat though.
+      "CUC:bucketdsc": "Это ведро. Не знаю, зачем оно здесь может понадобиться... Зато из него получается забавная шляпа.", // This is a bucket. Don't know why you'd need that here... Makes for a funny hat though.
+      "CUC:capes_black": "\"Плащ\"", // Cape
+      "CUC:capes_black_desc": "Чёрная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A black bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_blackdsc": "Чёрная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A black bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_blue": "\"Плащ\"", // Cape
+      "CUC:capes_blue_desc": "Синяя простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A blue bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_bluedsc": "Синяя простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A blue bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_cyan": "\"Плащ\"", // Cape
+      "CUC:capes_cyan_desc": "Голубая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A cyan bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_cyandsc": "Голубая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A cyan bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_green": "\"Плащ\"", // Cape
+      "CUC:capes_green_desc": "Зелёная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A green bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_greendsc": "Зелёная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A green bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_orange": "\"Плащ\"", // Cape
+      "CUC:capes_orange_desc": "Оранжевая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A orange bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_orangedsc": "Оранжевая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A orange bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_purple": "\"Плащ\"", // Cape
+      "CUC:capes_purple_desc": "Фиолетовая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A purple bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_purpledsc": "Фиолетовая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A purple bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_red": "\"Плащ\"", // Cape
+      "CUC:capes_red_desc": "Красная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A red bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_reddsc": "Красная простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A red bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_template": "\"Плащ\"", // Cape
+      "CUC:capes_template_desc": "{variant} простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A {variant} bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_white": "\"Плащ\"", // Cape
+      "CUC:capes_white_desc": "Белая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A white bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_whitedsc": "Белая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A white bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_yellow": "\"Плащ\"", // Cape
+      "CUC:capes_yellow_desc": "Жёлтая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A yellow bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:capes_yellowdsc": "Жёлтая простыня. В ней чувствуешь себя героем. И совершенно не замечаешь, как нелепо при этом выглядишь.", // A yellow bedsheet. You feel heroic with this thing. Unaware of how silly you look.
+      "CUC:carcass_chestplate": "Самодельный нагрудник из хитина", // Makeshift Carcass Chestplate
+      "CUC:carcass_chestplate_desc": "Грубо собранный нагрудник из верёвок и хитина... Выглядит отвратительно, но обеспечивает хоть какую-то защиту, оставаясь при этом лёгким.", // A crudely assembled chestplate composed of rope and carcasses... Gross but offers minor protection while being lightweight.
+      "CUC:carcass_chestplatedsc": "Грубо собранный нагрудник из верёвок и хитина... Выглядит отвратительно, но обеспечивает хоть какую-то защиту, оставаясь при этом лёгким.", // A crudely assembled chestplate composed of rope and carcasses... Gross but offers minor protection while being lightweight.
+      "CUC:carrier_arctic": "Бронеразгрузка", // Plate Carrier
+      "CUC:carrier_arctic_desc": "Бронеразгрузка арктической раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A arctic-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_arcticdsc": "Бронеразгрузка арктической раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A arctic-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_desert": "Бронеразгрузка", // Plate Carrier
+      "CUC:carrier_desert_desc": "Бронеразгрузка пустынной раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A desert-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_desertdsc": "Бронеразгрузка пустынной раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A desert-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_forest": "Бронеразгрузка", // Plate Carrier
+      "CUC:carrier_forest_desc": "Бронеразгрузка лесной раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A forest-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_forestdsc": "Бронеразгрузка лесной раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A forest-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_template": "Бронеразгрузка", // Plate Carrier
+      "CUC:carrier_template_desc": "Бронеразгрузка {variant} раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A {variant}-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_urban": "Бронеразгрузка", // Plate Carrier
+      "CUC:carrier_urban_desc": "Бронеразгрузка городской раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A urban-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:carrier_urbandsc": "Бронеразгрузка городской раскраски. Обеспечивает усиленную защиту грудной клетки. Оснащен встроенными подсумками для магазинов и снаряжения.", // A urban-style military plate carrier. Heavily reinforces the thorax. Built-in magazine and utility pockets.
+      "CUC:constructionhelmet": "Строительная каска", // Construction Helmet
+      "CUC:constructionhelmet_desc": "Прочный и надежный ярко окрашенный шлем, используемый в строительстве. Обеспечивает хорошую защиту от травм головы. Хотя, очевидно, он создан вовсе не для твоей головы.", // A durable and sturdy brightly colored helmet used in construction. Provides good protection against head related injuries. Although it is obviously not made for your head.
+      "CUC:constructionhelmetdsc": "Прочный и надежный ярко окрашенный шлем, используемый в строительстве. Обеспечивает хорошую защиту от травм головы. Хотя, очевидно, он создан вовсе не для твоей головы.", // A durable and sturdy brightly colored helmet used in construction. Provides good protection against head related injuries. Although it is obviously not made for your head.
+      "CUC:copper_chestplate": "Самодельный медный нагрудник", // Makeshift Copper Chestplate
+      "CUC:copper_chestplate_desc": "Добротный нагрудник, изготовленный из меди. Довольно прочный, обеспечивает отличную защиту.", // A fine chestplate composed of copper. Moderately durable with great protection.
+      "CUC:copper_chestplatedsc": "Добротный нагрудник, изготовленный из меди. Довольно прочный, обеспечивает отличную защиту.", // A fine chestplate composed of copper. Moderately durable with great protection.
+      "CUC:cowboyhat": "Ковбойская шляпа", // Cowboy Hat
+      "CUC:cowboyhat_desc": "Очаровательная ковбойская шляпа. Защищает не особо, зато придаёт крутой и уверенный вид.", // A charming cowboy hat. Offers little protection but does make you feel cool and confident.
+      "CUC:cowboyhatdsc": "Очаровательная ковбойская шляпа. Защищает не особо, зато придаёт крутой и уверенный вид.", // A charming cowboy hat. Offers little protection but does make you feel cool and confident.
+      "CUC:cyan": "голубой", // cyan
+      "CUC:desert": "пустынный", // desert
+      "CUC:elbowpad_black": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_black_desc": "Пара чёрных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of black elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_blackdsc": "Пара чёрных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of black elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_blue": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_blue_desc": "Пара синих налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of blue elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_bluedsc": "Пара синих налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of blue elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_cyan": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_cyan_desc": "Пара голубых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of cyan elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_cyandsc": "Пара голубых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of cyan elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_green": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_green_desc": "Пара зелёных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of green elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_greendsc": "Пара зелёных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of green elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_orange": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_orange_desc": "Пара оранжевых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of orange elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_orangedsc": "Пара оранжевых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of orange elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_purple": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_purple_desc": "Пара фиолетовых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of purple elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_purpledsc": "Пара фиолетовых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of purple elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_red": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_red_desc": "Пара красных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of red elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_reddsc": "Пара красных налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of red elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_template": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_template_desc": "Пара {variant} налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of {variant} elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_white": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_white_desc": "Пара белых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of white elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_whitedsc": "Пара белых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of white elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_yellow": "Налокотники", // Elbow Pads
+      "CUC:elbowpad_yellow_desc": "Пара жёлтых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of yellow elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:elbowpad_yellowdsc": "Пара жёлтых налокотников. Предназначены для защиты от ссадин и царапин. Обеспечивают посредственную защиту.", // A pair of yellow elbow pads. These things are meant to stop abrasions and scratches. Offers mediocre protection
+      "CUC:flatcap_beige": "Кепка", // Flat Cap
+      "CUC:flatcap_beige_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_beigedsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_black": "Кепка", // Flat Cap
+      "CUC:flatcap_black_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_blackdsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_blue": "Кепка", // Flat Cap
+      "CUC:flatcap_blue_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_bluedsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_gray": "Кепка", // Flat Cap
+      "CUC:flatcap_gray_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_graydsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_purple": "Кепка", // Flat Cap
+      "CUC:flatcap_purple_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_purpledsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_red": "Кепка", // Flat Cap
+      "CUC:flatcap_red_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_reddsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_template": "Кепка", // Flat Cap
+      "CUC:flatcap_template_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_white": "Кепка", // Flat Cap
+      "CUC:flatcap_white_desc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:flatcap_whitedsc": "Эти вещи очень стильные. Ты никогда не видел, чтобы кто-то их носил. Минимальная защита.", // These things are very classy. Never really saw anyone wear them. Minimal protection.
+      "CUC:forest": "лесной", // forest
+      "CUC:gloves_black": "Перчатки", // Gloves
+      "CUC:gloves_black_desc": "Чёрные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a black pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_blackdsc": "Чёрные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a black pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_blue": "Перчатки", // Gloves
+      "CUC:gloves_blue_desc": "Синие перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a blue pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_bluedsc": "Синие перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a blue pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_cyan": "Перчатки", // Gloves
+      "CUC:gloves_cyan_desc": "Голубые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a cyan pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_cyandsc": "Голубые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a cyan pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_green": "Перчатки", // Gloves
+      "CUC:gloves_green_desc": "Зелёные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a green pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_greendsc": "Зелёные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a green pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_magenta": "Перчатки", // Gloves
+      "CUC:gloves_magenta_desc": "Пурпурные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a magenta pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_magentadsc": "Пурпурные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a magenta pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_orange": "Перчатки", // Gloves
+      "CUC:gloves_orange_desc": "Оранжевые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a orange pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_orangedsc": "Оранжевые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a orange pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_purple": "Перчатки", // Gloves
+      "CUC:gloves_purple_desc": "Фиолетовые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a purple pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_purpledsc": "Фиолетовые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a purple pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_red": "Перчатки", // Gloves
+      "CUC:gloves_red_desc": "Красные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a red pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_reddsc": "Красные перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a red pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_teal": "Перчатки", // Gloves
+      "CUC:gloves_teal_desc": "Бирюзовые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a teal pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_tealdsc": "Бирюзовые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a teal pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_template": "Перчатки", // Gloves
+      "CUC:gloves_template_desc": "{variant} перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a {variant} pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_white": "Перчатки", // Gloves
+      "CUC:gloves_white_desc": "Белые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a white pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_whitedsc": "Белые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a white pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_yellow": "Перчатки", // Gloves
+      "CUC:gloves_yellow_desc": "Жёлтые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a yellow pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gloves_yellowdsc": "Жёлтые перчатки. Они плотно прилегают к рукам, обеспечивая лишь посредственную защиту и теплоизоляцию.", // a yellow pair of gloves. They are snug and will offer mediocre protection and insulation for the hands.
+      "CUC:gray": "серый", // gray
+      "CUC:green": "зелёный", // green
+      "CUC:hev_blue": "Футуристическая броня", // Futuristic Armor
+      "CUC:hev_blue_desc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_bluedsc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_green": "Футуристическая броня", // Futuristic Armor
+      "CUC:hev_green_desc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_greendsc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_helmet": "Футуристический шлем", // Futuristic Helmet
+      "CUC:hev_helmet_desc": "Выглядит очень прочным и высокотехнологичным. На нём какой-то странный логотип?", // Looks very sturdy and high-tech. Has a weird logo on it?
+      "CUC:hev_helmetdsc": "Выглядит очень прочным и высокотехнологичным. На нём какой-то странный логотип?", // Looks very sturdy and high-tech. Has a weird logo on it?
+      "CUC:hev_orange": "Футуристическая броня", // Futuristic Armor
+      "CUC:hev_orange_desc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_orangedsc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:hev_template": "Футуристическая броня", // Futuristic Armor
+      "CUC:hev_template_desc": "Футуристический комплект брони. Ты нигде раньше такого не видел. На нём есть индикатор заряда батареи — очевидно, для работы требуется питание.", // A futuristic set of armor. You don't recognize it from anywhere. It has a battery display. Obviously needs power to operate.
+      "CUC:highvisvest": "Светоотражающий жилет", // High Visibility Vest
+      "CUC:highvisvest_desc": "Сигнальный жилет. Обычно используется для того, чтобы сделать человека более заметным в опасных ситуациях. Кроме того, он довольно прочен и обеспечивает умеренную защиту.", // A High Vis Vest. Usually used to make a person more conspicuous in dangerous situations. It is also quiet durable and offers moderate protection.
+      "CUC:highvisvestdsc": "Сигнальный жилет. Обычно используется для того, чтобы сделать человека более заметным в опасных ситуациях. Кроме того, он довольно прочен и обеспечивает умеренную защиту.", // A High Vis Vest. Usually used to make a person more conspicuous in dangerous situations. It is also quiet durable and offers moderate protection.
+      "CUC:hoodie_black": "Худи", // Hoodie
+      "CUC:hoodie_black_desc": "Чёрная худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A black hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_blackdsc": "Чёрная худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A black hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_blue": "Худи", // Hoodie
+      "CUC:hoodie_blue_desc": "Синее худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A blue hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_bluedsc": "Синее худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A blue hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_bright_blue": "Худи", // Hoodie
+      "CUC:hoodie_bright_blue_desc": "Ярко-синее худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A bright blue hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_bright_bluedsc": "Ярко-синее худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A bright blue hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_green": "Худи", // Hoodie
+      "CUC:hoodie_green_desc": "Зелёное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A green hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_greendsc": "Зелёное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A green hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_magenta": "Худи", // Hoodie
+      "CUC:hoodie_magenta_desc": "Пурпурное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A magenta hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_magentadsc": "Пурпурное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A magenta hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_orange": "Худи", // Hoodie
+      "CUC:hoodie_orange_desc": "Оранжевое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A orange hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_orangedsc": "Оранжевое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A orange hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_purple": "Худи", // Hoodie
+      "CUC:hoodie_purple_desc": "Фиолетовое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A purple hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_purpledsc": "Фиолетовое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A purple hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_red": "Худи", // Hoodie
+      "CUC:hoodie_red_desc": "Красное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A red hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_reddsc": "Красное худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A red hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_teal": "Худи", // Hoodie
+      "CUC:hoodie_teal_desc": "Бирюзовое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A teal hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_tealdsc": "Бирюзовое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A teal hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_template": "Худи", // Hoodie
+      "CUC:hoodie_template_desc": "{variant} худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A {variant} hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_white": "Худи", // Hoodie
+      "CUC:hoodie_white_desc": "Белое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A white hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_whitedsc": "Белое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A white hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_yellow": "Худи", // Hoodie
+      "CUC:hoodie_yellow_desc": "Жёлтое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A yellow hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:hoodie_yellowdsc": "Жёлтое худи. Очень уютное, обеспечивает лёгкую защиту. К тому же, в ней будет тепло.", // A yellow hoodie. Very cozy with minor protection. Will also keep you warm.
+      "CUC:jeans_beige": "Джинсы", // Jeans
+      "CUC:jeans_beige_desc": "Бежевые джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A beige pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_beigedsc": "Бежевые джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A beige pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_black": "Джинсы", // Jeans
+      "CUC:jeans_black_desc": "Чёрные джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A black pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_blackdsc": "Чёрные джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A black pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_blue": "Джинсы", // Jeans
+      "CUC:jeans_blue_desc": "Синие джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A blue pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_bluedsc": "Синие джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A blue pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_gray": "Джинсы", // Jeans
+      "CUC:jeans_gray_desc": "Серые джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A gray pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_graydsc": "Серые джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A gray pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:jeans_template": "Джинсы", // Jeans
+      "CUC:jeans_template_desc": "{variant} джинсы. Они не то чтобы идеально сидят на ногах, но влезть в них всё же можно. Обеспечивают слабую защиту от травм и некоторую теплоизоляцию.", // A {variant} pair of jeans. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers some insolation.
+      "CUC:magenta": "пурпурный", // magenta
+      "CUC:military_jacket_arctic": "Военная куртка", // Military Jacket
+      "CUC:military_jacket_arctic_desc": "Военная куртка в арктическом стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A arctic styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_arcticdsc": "Военная куртка в арктическом стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A arctic styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_desert": "Военная куртка", // Military Jacket
+      "CUC:military_jacket_desert_desc": "Военная куртка в пустынном стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A desert styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_desertdsc": "Военная куртка в пустынном стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A desert styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_forest": "Военная куртка", // Military Jacket
+      "CUC:military_jacket_forest_desc": "Военная куртка в лесном стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A forest styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_forestdsc": "Военная куртка в лесном стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A forest styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_template": "Военная куртка", // Military Jacket
+      "CUC:military_jacket_template_desc": "Военная куртка в {variant} стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A {variant} styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_urban": "Военная куртка", // Military Jacket
+      "CUC:military_jacket_urban_desc": "Военная куртка в городском стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A urban styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_jacket_urbandsc": "Военная куртка в городском стиле. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A urban styled military jacket. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_arctic": "Камуфляжные штаны", // Camo Pants
+      "CUC:military_pants_arctic_desc": "Вариант стандартных тактических брюк в арктическом камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A arctic camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_arcticdsc": "Вариант стандартных тактических брюк в арктическом камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A arctic camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_desert": "Камуфляжные штаны", // Camo Pants
+      "CUC:military_pants_desert_desc": "Вариант стандартных тактических брюк в пустынном камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A desert camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_desertdsc": "Вариант стандартных тактических брюк в пустынном камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A desert camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_forest": "Камуфляжные штаны", // Camo Pants
+      "CUC:military_pants_forest_desc": "Вариант стандартных тактических брюк в лесном камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A forest camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_forestdsc": "Вариант стандартных тактических брюк в лесном камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A forest camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_template": "Камуфляжные штаны", // Camo Pants
+      "CUC:military_pants_template_desc": "Вариант стандартных тактических брюк в {variant} камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A {variant} camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_urban": "Камуфляжные штаны", // Camo Pants
+      "CUC:military_pants_urban_desc": "Вариант стандартных тактических брюк в городском камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A urban camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:military_pants_urbandsc": "Вариант стандартных тактических брюк в городском камуфляже. Ты видел, как охранники носили нечто подобное. Качественная и практичная вещь.", // A urban camo variant of standard issue tactical pants. You've seen your captors wear something similar to these. High quality and practical.
+      "CUC:orange": "оранжевый", // orange
+      "CUC:purple": "фиолетовый", // purple
+      "CUC:red": "красный", // red
+      "CUC:satchel": "Сумка", // Satchel
+      "CUC:satchel_desc": "Удобная небольшая сумка, которую носят через плечо. Она располагается рядом с талией, благодаря чему доставать из неё вещи легко и удобно.", // A convinient little bag slung around the shoulder. It sits next to the waist which making accessing it comfortable and easy.
+      "CUC:satcheldsc": "Удобная небольшая сумка, которую носят через плечо. Она располагается рядом с талией, благодаря чему доставать из неё вещи легко и удобно.", // A convinient little bag slung around the shoulder. It sits next to the waist which making accessing it comfortable and easy.
+      "CUC:scrap_chestplate": "Самодельный нагрудник из металлолома", // Makeshift Scrap Chestplate
+      "CUC:scrap_chestplate_desc": "Нагрудник, кое-как собранный из веревок и всякого хлама. Будь осторожен: можно порезаться о неровные, покрытые ржавчиной края. Обеспечивает отличную защиту, но не отличается долговечностью.", // A crudely assembled chestplate composed of rope and scrap. Careful to not cut yourself on the ragged rusted edges. Great protection but lacking long term durability.
+      "CUC:scrap_chestplatedsc": "Нагрудник, кое-как собранный из веревок и всякого хлама. Будь осторожен: можно порезаться о неровные, покрытые ржавчиной края. Обеспечивает отличную защиту, но не отличается долговечностью.", // A crudely assembled chestplate composed of rope and scrap. Careful to not cut yourself on the ragged rusted edges. Great protection but lacking long term durability.
+      "CUC:shorts_beige": "Шорты", // Shorts
+      "CUC:shorts_beige_desc": "Бежевые шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A beige pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_beigedsc": "Бежевые шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A beige pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_black": "Шорты", // Shorts
+      "CUC:shorts_black_desc": "Чёрные шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A black pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_blackdsc": "Чёрные шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A black pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_blue": "Шорты", // Shorts
+      "CUC:shorts_blue_desc": "Синие шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A blue pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_bluedsc": "Синие шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A blue pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_gray": "Шорты", // Shorts
+      "CUC:shorts_gray_desc": "Серые шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A gray pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_graydsc": "Серые шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A gray pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:shorts_template": "Шорты", // Shorts
+      "CUC:shorts_template_desc": "{variant} шорты. Обеспечивают незначительную защиту от травм и некоторую теплоизоляцию.", // A {variant} pair of shorts. Offers minor protection from injuries and offers some insolation.
+      "CUC:sneakers_black": "Кроссовки", // Sneakers
+      "CUC:sneakers_black_desc": "Пара чёрных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of black sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_blackdsc": "Пара чёрных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of black sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_blue": "Кроссовки", // Sneakers
+      "CUC:sneakers_blue_desc": "Пара синих кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of blue sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_bluedsc": "Пара синих кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of blue sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_cyan": "Кроссовки", // Sneakers
+      "CUC:sneakers_cyan_desc": "Пара голубых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of cyan sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_cyandsc": "Пара голубых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of cyan sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_green": "Кроссовки", // Sneakers
+      "CUC:sneakers_green_desc": "Пара зелёных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of green sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_greendsc": "Пара зелёных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of green sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_orange": "Кроссовки", // Sneakers
+      "CUC:sneakers_orange_desc": "Пара оранжевых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of orange sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_orangedsc": "Пара оранжевых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of orange sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_purple": "Кроссовки", // Sneakers
+      "CUC:sneakers_purple_desc": "Пара фиолетовых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of purple sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_purpledsc": "Пара фиолетовых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of purple sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_red": "Кроссовки", // Sneakers
+      "CUC:sneakers_red_desc": "Пара красных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of red sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_reddsc": "Пара красных кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of red sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_template": "Кроссовки", // Sneakers
+      "CUC:sneakers_template_desc": "Пара {variant} кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of {variant} sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_white": "Кроссовки", // Sneakers
+      "CUC:sneakers_white_desc": "Пара белых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of white sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_whitedsc": "Пара белых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of white sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_yellow": "Кроссовки", // Sneakers
+      "CUC:sneakers_yellow_desc": "Пара жёлтых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of yellow sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:sneakers_yellowdsc": "Пара жёлтых кроссовок. Явно не по размеру, но втиснуться в них всё же можно. Довольно стильные, к тому же защищают ноги.", // A pair of yellow sneakers. They obviously aren't made for your feet but you can squeeze in nonetheless. Quiet stylish and they protect your feet.
+      "CUC:striped_black": "чёрный в полоску", // striped black
+      "CUC:striped_blue": "синий в полоску", // striped blue
+      "CUC:striped_cyan": "голубой в полоску", // striped cyan
+      "CUC:striped_green": "зелёный в полоску", // striped green
+      "CUC:striped_orange": "оранжевый в полоску", // striped orange
+      "CUC:striped_purple": "фиолетовый в полоску", // striped purple
+      "CUC:striped_red": "красный в полоску", // striped red
+      "CUC:striped_white": "белый в полоску", // striped white
+      "CUC:striped_yellow": "жёлтый в полоску", // striped yellow
+      "CUC:teal": "бирюзовый", // teal
+      "CUC:thighhighs_black": "Чулки", // Thigh Highs
+      "CUC:thighhighs_black_desc": "Чёрные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A black pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_blackdsc": "Чёрные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A black pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_blue": "Чулки", // Thigh Highs
+      "CUC:thighhighs_blue_desc": "Синие чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A blue pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_bluedsc": "Синие чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A blue pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_cyan": "Чулки", // Thigh Highs
+      "CUC:thighhighs_cyan_desc": "Голубые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A cyan pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_cyandsc": "Голубые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A cyan pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_green": "Чулки", // Thigh Highs
+      "CUC:thighhighs_green_desc": "Зелёные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A green pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_greendsc": "Зелёные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A green pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_orange": "Чулки", // Thigh Highs
+      "CUC:thighhighs_orange_desc": "Оранжевые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A orange pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_orangedsc": "Оранжевые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A orange pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_purple": "Чулки", // Thigh Highs
+      "CUC:thighhighs_purple_desc": "Фиолетовые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A purple pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_purpledsc": "Фиолетовые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A purple pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_red": "Чулки", // Thigh Highs
+      "CUC:thighhighs_red_desc": "Красные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A red pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_reddsc": "Красные чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A red pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_black": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_black_desc": "Чёрные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A black striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_blackdsc": "Чёрные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A black striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_blue": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_blue_desc": "Синие полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A blue striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_bluedsc": "Синие полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A blue striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_cyan": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_cyan_desc": "Голубые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A cyan striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_cyandsc": "Голубые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A cyan striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_green": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_green_desc": "Зелёные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A green striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_greendsc": "Зелёные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A green striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_orange": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_orange_desc": "Оранжевые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A orange striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_orangedsc": "Оранжевые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A orange striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_purple": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_purple_desc": "Фиолетовые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A purple striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_purpledsc": "Фиолетовые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A purple striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_red": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_red_desc": "Красные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A red striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_reddsc": "Красные полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A red striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_white": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_white_desc": "Белые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A white striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_whitedsc": "Белые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A white striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_yellow": "Чулки", // Thigh Highs
+      "CUC:thighhighs_striped_yellow_desc": "Жёлтые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A yellow striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_striped_yellowdsc": "Жёлтые полосатые чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A yellow striped pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_template": "Чулки", // Thigh Highs
+      "CUC:thighhighs_template_desc": "{variant} чулки до бёдер. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A {variant} pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_white": "Чулки", // Thigh Highs
+      "CUC:thighhighs_white_desc": "Белые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A white pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_whitedsc": "Белые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A white pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_yellow": "Чулки", // Thigh Highs
+      "CUC:thighhighs_yellow_desc": "Жёлтые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A yellow pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:thighhighs_yellowdsc": "Жёлтые чулки до бедра. Они не то чтобы идеально подходят для твоих ног, но втиснуться в них всё же можно. Обеспечивают небольшую защиту от травм и неплохо сохраняют тепло.", // A yellow pair of thigh highs. They aren't exactly tailored for your legs but you can squeeze in nonetheless. Offers minor protection from injuries and offers good insolation.
+      "CUC:titanium_chestplate": "Самодельный титановый нагрудник", // Makeshift Titanium Chestplate
+      "CUC:titanium_chestplate_desc": "Мастерски изготовленный нагрудник, состоящий из титановых сегментов. Отличается высокой прочностью и обеспечивает превосходную защиту.", // A masterfully crafted chestplate composed of segmented titanium. Very durable and offers excellent protection.
+      "CUC:titanium_chestplatedsc": "Мастерски изготовленный нагрудник, состоящий из титановых сегментов. Отличается высокой прочностью и обеспечивает превосходную защиту.", // A masterfully crafted chestplate composed of segmented titanium. Very durable and offers excellent protection.
+      "CUC:tophat": "Цилиндр", // Tophat
+      "CUC:tophat_desc": "Выглядит очень элегантно и экзотично. Никогда не видел, чтобы кто-то такое носил. Как же эта вещь здесь оказалась? В ней чувствуешь себя по-особому, солидно.", // This looks very elegant and exotic. Never seen anybody wear it. How did this get here? It does make you feel distinquished.
+      "CUC:tophatdsc": "Выглядит очень элегантно и экзотично. Никогда не видел, чтобы кто-то такое носил. Как же эта вещь здесь оказалась? В ней чувствуешь себя по-особому, солидно.", // This looks very elegant and exotic. Never seen anybody wear it. How did this get here? It does make you feel distinquished.
+      "CUC:trafficconehat": "Дорожный конус", // Traffic Cone
+      "CUC:trafficconehat_desc": "Ты уже видел подобные вещи раньше. Хотя точно не знаешь, для чего они нужны. Если предположить — возможно, для защиты головы?", // You've seen these things before. Though you aren't exactly sure what purpose they serve. Probably head protection if you had to guess?
+      "CUC:trafficconehatdsc": "Ты уже видел подобные вещи раньше. Хотя точно не знаешь, для чего они нужны. Если предположить — возможно, для защиты головы?", // You've seen these things before. Though you aren't exactly sure what purpose they serve. Probably head protection if you had to guess?
+      "CUC:tshirt_black": "Футболка", // T-Shirt
+      "CUC:tshirt_black_desc": "Чёрная футболка. Возможно, убережёт тебя от пары царапин.", // A black T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_blackdsc": "Чёрная футболка. Возможно, убережёт тебя от пары царапин.", // A black T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_blue": "Футболка", // T-Shirt
+      "CUC:tshirt_blue_desc": "Синяя футболка. Возможно, убережёт тебя от пары царапин.", // A blue T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_bluedsc": "Синяя футболка. Возможно, убережёт тебя от пары царапин.", // A blue T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_cyan": "Футболка", // T-Shirt
+      "CUC:tshirt_cyan_desc": "Голубая футболка. Возможно, убережёт тебя от пары царапин.", // A cyan T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_cyandsc": "Голубая футболка. Возможно, убережёт тебя от пары царапин.", // A cyan T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_gray": "Футболка", // T-Shirt
+      "CUC:tshirt_gray_desc": "Серая футболка. Возможно, убережёт тебя от пары царапин.", // A gray T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_graydsc": "Серая футболка. Возможно, убережёт тебя от пары царапин.", // A gray T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_green": "Футболка", // T-Shirt
+      "CUC:tshirt_green_desc": "Зелёная футболка. Возможно, убережёт тебя от пары царапин.", // A green T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_greendsc": "Зелёная футболка. Возможно, убережёт тебя от пары царапин.", // A green T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_orange": "Футболка", // T-Shirt
+      "CUC:tshirt_orange_desc": "Оранжевая футболка. Возможно, убережёт тебя от пары царапин.", // A orange T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_orangedsc": "Оранжевая футболка. Возможно, убережёт тебя от пары царапин.", // A orange T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_purple": "Футболка", // T-Shirt
+      "CUC:tshirt_purple_desc": "Фиолетовая футболка. Возможно, убережёт тебя от пары царапин.", // A purple T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_purpledsc": "Фиолетовая футболка. Возможно, убережёт тебя от пары царапин.", // A purple T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_red": "Футболка", // T-Shirt
+      "CUC:tshirt_red_desc": "Красная футболка. Возможно, убережёт тебя от пары царапин.", // A red T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_reddsc": "Красная футболка. Возможно, убережёт тебя от пары царапин.", // A red T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_teal": "Футболка", // T-Shirt
+      "CUC:tshirt_teal_desc": "Бирюзовая футболка. Возможно, убережёт тебя от пары царапин.", // A teal T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_tealdsc": "Бирюзовая футболка. Возможно, убережёт тебя от пары царапин.", // A teal T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_template": "Футболка", // T-Shirt
+      "CUC:tshirt_template_desc": "{variant} футболка. Возможно, убережёт тебя от пары царапин.", // A {variant} T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_white": "Футболка", // T-Shirt
+      "CUC:tshirt_white_desc": "Белая футболка. Возможно, убережёт тебя от пары царапин.", // A white T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_whitedsc": "Белая футболка. Возможно, убережёт тебя от пары царапин.", // A white T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_yellow": "Футболка", // T-Shirt
+      "CUC:tshirt_yellow_desc": "Жёлтая футболка. Возможно, убережёт тебя от пары царапин.", // A yellow T-Shirt. Might save you from a scratch or two.
+      "CUC:tshirt_yellowdsc": "Жёлтая футболка. Возможно, убережёт тебя от пары царапин.", // A yellow T-Shirt. Might save you from a scratch or two.
+      "CUC:urban": "городской", // urban
+      "CUC:ushanka": "Ушанка", // Ushanka
+      "CUC:ushanka_desc": "Уютная на вид шапка с двумя \"ушками\", призванными согревать уши. Похоже, при её создании об твоей анатомии совсем не задумывались. Впрочем, своё очарование у неё всё же есть.", // A cozy looking hat with 2 flaps meant to warm ears. Obviously your anatomy wasn't considered when making this hat. It still has its charm though.
+      "CUC:ushankadsc": "Уютная на вид шапка с двумя \"ушками\", призванными согревать уши. Похоже, при её создании об твоей анатомии совсем не задумывались. Впрочем, своё очарование у неё всё же есть.", // A cozy looking hat with 2 flaps meant to warm ears. Obviously your anatomy wasn't considered when making this hat. It still has its charm though.
+      "CUC:vests_black": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_black_desc": "Чёрный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A black plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_blackdsc": "Чёрный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A black plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_blue": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_blue_desc": "Синий жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A blue plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_bluedsc": "Синий жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A blue plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_cyan": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_cyan_desc": "Голубой жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A cyan plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_cyandsc": "Голубой жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A cyan plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_green": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_green_desc": "Зелёный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A green plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_greendsc": "Зелёный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A green plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_orange": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_orange_desc": "Оранжевый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A orange plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_orangedsc": "Оранжевый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A orange plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_purple": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_purple_desc": "Фиолетовый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A purple plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_purpledsc": "Фиолетовый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A purple plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_red": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_red_desc": "Красный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A red plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_reddsc": "Красный жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A red plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_template": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_template_desc": "{variant} жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A {variant} plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_white": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_white_desc": "Белый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A white plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_whitedsc": "Белый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A white plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_yellow": "Жилет в клетку", // Plaid Vest
+      "CUC:vests_yellow_desc": "Жёлтый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A yellow plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:vests_yellowdsc": "Жёлтый жилет в клетку. Он довольно модный и, вероятно, убережёт тебя от пары порезов.", // A yellow plaided vest. It is quiet fashionable and will probably spare you from a cut or two.
+      "CUC:white": "белый", // white
+      "CUC:wooden_chestplate": "Самодельный деревянный нагрудник", // Makeshift Wooden Chestplate
+      "CUC:wooden_chestplate_desc": "Грубо сделанный нагрудник из верёвок и дерева. Довольно жёсткий и не особо эффективный, но всё же лучше, чем ничего.", // A crudely assembled chestplate composed of rope and wood. Pretty stiff and not particularly effective but better than nothing.
+      "CUC:wooden_chestplatedsc": "Грубо сделанный нагрудник из верёвок и дерева. Довольно жёсткий и не особо эффективный, но всё же лучше, чем ничего.", // A crudely assembled chestplate composed of rope and wood. Pretty stiff and not particularly effective but better than nothing.
+      "CUC:yellow": "жёлтый" // yellow
+    },
+    "buildings": {
+      "CUC:suitcase": "Чемодан", // Suitcase
+      "CUC:suitcasedsc": "Чемодан, который каким-то образом здесь оказался. Скорее всего, просто набит одеждой. На нём есть небольшой замок." // A suitcase that somehow ended up here. Most likely just filled with clothing. It has a small lock.
+    },
+    "other": {
+      "CUC:suitcase": "Чемодан", // Suitcase
+      "CUC:suitcase_desc": "Чемодан, который каким-то образом здесь оказался. Скорее всего, просто набит одеждой. На нём есть небольшой замок.", // A suitcase that somehow ended up here. Most likely just filled with clothing. It has a small lock.
+      "gamesetcuclothing.clothing.spawnrate": "Множитель появления одежды", // Clothing Spawn Multiplier
+      "gamesetcuclothing.clothing.spawnratedsc": "Регулирует количество одежды, появляющейся в мире.", // Controls the amount of clothing that spawns throughout.
+      "gamesetcuclothing.clothing_spawn.enabled": "Включить появление одежды", // Enable Clothing Spawning
+      "gamesetcuclothing.clothing_spawn.enableddsc": "Определяет, может ли появляться одежда.", // Controls wether or not clothing is allowed to spawn.
+      "gamesetcuclothing.reputation.enabled": "Включить влияние на репутацию торговцев", // Enable Trader Reputation
+      "gamesetcuclothing.reputation.enableddsc": "Определяет, будут ли торговцы реагировать на твой внешний вид.", // Controls if traders will react based on your attire.
+      "gamesetcuclothing.reputation.multiplier": "Множитель репутации торговцев", // Trader Reputation Multiplier
+      "gamesetcuclothing.reputation.multiplierdsc": "Определяет, насколько повысится репутация у торговца в зависимости от вашего внешнего вида.", // Controls how much trader reputation will increase based on your attire.
+      "gamesetcuclothing.suitcase.spawnrate": "Множитель появления чемоданов", // Suitcase Spawn Multiplier
+      "gamesetcuclothing.suitcase.spawnratedsc": "Регулирует количество чемоданов, появляющихся в мире.", // Controls the amount of suitcases that spawn throughout.
+      "gamesetcuclothing.suitcase_spawn.enabled": "Включить появление чемоданов", // Enable Suitcase Spawning
+      "gamesetcuclothing.suitcase_spawn.enableddsc": "Определяет, могут ли появляться чемоданы." // Controls wether or not suitcases are allowed to spawn.
+    }
+  }
+}

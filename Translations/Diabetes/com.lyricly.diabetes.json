@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "mod": "com.lyricly.diabetes",
+  "name": "Type 1 Diabetes",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "rapidinsulinpen": "Оранжевая инсулиновая ручка", // Orange insulin pen
+      "rapidinsulinpendsc": "Шприц объемом 100 мл, позволяющий точно контролировать дозировку. При каждом использовании вводится 2 мл. На картридже внутри указано, что препарат следует принимать во время еды.", // A 100ml syringe offering precise control over dosage. Injects 2ml on use. The cartridge inside says to take with food.
+      "rapidinsulin": "Картридж с инсулином аспарт", // Insulin aspart cartridge
+      "rapidinsulindsc": "Флакон объёмом 100 мл. Похоже, пить из него нельзя. На этикетке указано, что принимать следует во время еды.", // A 100ml vial. Doesn't seem like you could drink from it. The label says to take with food.
+      "longinsulinpen": "Фиолетовая инсулиновая ручка", // Purple insulin pen
+      "longinsulinpendsc": "Шприц объёмом 100 мл, позволяющий точно контролировать дозировку. При каждом использовании вводится 10 мл. На картридже внутри указано: применять один раз в \"день\".", // A 100ml syringe offering precise control over dosage. Injects 10ml on use. The cartridge inside says to take once a \"day\".
+      "longinsulin": "Картридж с инсулином гларгин", // Insulin glargine cartridge
+      "longinsulindsc": "Флакон объёмом 100 мл. Похоже, пить из него нельзя. На этикетке указано, что принимать следует регулярно.", // A 100ml vial. Doesn't seem like you could drink from it. The label says to take regularly.
+      "metformin": "Бутылёк с метформином", // Metformin bottle
+      "metformindsc": "Баночка с таблетками на 100 мл. Дозировка — 20 мл.", // A 100ml pill bottle. Dosage is 20ml.
+      "glucagon": "Шприц с глюкагоном", // Glucagon syringe
+      "glucagondsc": "Шприц объемом 100 мл, предназначенный для внутримышечного введения жидкости. Указано, что необходимо ввести весь объем.", // A 100ml syringe that can inject fluid intramuscularly. It says to give all of it.
+      "insulinpump": "Инсулиновая помпа", // Insulin pump
+      "insulinpumpdsc": "Пока надета, вводит с фиксированной скоростью из резервуара на 100 мл. Помогает поддерживать уровень глюкозы в крови стабильным при использовании с инсулином быстрого действия. Используй, пока помпа надета, чтобы вручную ввести 2 мл перед едой.", // While worn, injects at a fixed rate from a 100ml reservoir. Helps keep your blood glucose stable when used with rapid-acting insulin. Use while wearing to inject 2ml manually for food.
+      "smartinsulinpump": "Умная инсулиновая помпа", // Smart insulin pump
+      "smartinsulinpumpdsc": "Пока надета, вводит динамически из резервуара на 100 мл в соответствии с уровнем глюкозы в крови, поддерживая его стабильным при использовании с инсулином быстрого действия. Используй, пока помпа надета, чтобы вручную ввести 2 мл перед едой.", // While worn, injects dynamically from a 100ml reservoir in response to your blood glucose level, keeping it stable when used with rapid-acting insulin. Use while wearing to inject 2ml manually for food.
+      "glucosemeter": "Глюкометр", // Blood glucose meter
+      "glucosemeterdsc": "Устройство для проверки количества глюкозы в капле крови. Несколько тест-полосок приклеены к задней стороне вместе со скарификатором. Используй на лапе, чтобы проколоть палец и проверить уровень глюкозы в крови." // A device that checks the amount of glucose in a drop of blood. Some of the testing strips it uses are taped to the back, along with a lancet. Use on your paw to prick your finger and check your blood glucose.
+    },
+    "moodles": {
+      "honeymoon": "Фаза медового месяца", // Honeymoon period
+      "honeymoondsc": "Часто вскоре после диагностики диабета 1 типа и начала лечения поджелудочная железа на короткое время частично восстанавливает функцию. Похоже, надежда всё-таки есть. Потребность в инсулине значительно снижена.", // Often, shortly after type 1 diabetes is diagnosed and treatment started, the pancreas regains some function for a short time. It seems there's hope for you after all; insulin needs greatly reduced.
+      "hyperglycemia1": "Сахар растёт", // Going high
+      "hyperglycemia1dsc": "Уровень глюкозы в крови выше целевого. Скорректируй небольшим количеством инсулина.", // Your blood glucose is over target. Correct with some insulin.
+      "hyperglycemia2": "Высокий сахар в крови", // High blood sugar
+      "hyperglycemia2dsc": "Жажда сильнее обычного. Скорректируй глюкозу в крови инсулином.", // Thirstier than normal. Correct your blood glucose with insulin.
+      "hyperglycemia3": "Тяжёлая гипергликемия", // Severe hyperglycemia
+      "hyperglycemia3dsc": "Сахар в крови слишком высок. Быстро наступает обезвоживание. Введи достаточно инсулина и следи за кетонами.", // Your blood sugar is way too high. Quickly becoming dehydrated. Take plenty of insulin and watch for ketones.
+      "hyperglycemia4": "Гиперосмолярное гипергликемическое состояние", // Hyperosmolar hyperglycemic state
+      "hyperglycemia4dsc": "Сироп течёт по венам, ты высыхаешь изнутри...", // Syrup running through your veins, you're drying out from the inside...
+      "hypoglycemia1": "Сахар падает", // Going low
+      "hypoglycemia1dsc": "Что-то не так. Попробуй съесть что-нибудь сладкое. Лучше некоторое время не напрягаться.", // Something's off. Try to eat some sugar. Best not to strain yourself for a while.
+      "hypoglycemia2": "Низкий сахар в крови", // Low blood sugar
+      "hypoglycemia2dsc": "Слабость, дрожь и потливость. Избегай инсулина и нагрузок, съешь что-нибудь сладкое, чтобы повысить уровень глюкозы в крови.", // Weak, shaky, and sweaty. Avoid insulin and exercise, and eat something sweet to increase your blood glucose.
+      "hypoglycemia3": "Тяжёлая гипогликемия", // Severe hypoglycemia
+      "hypoglycemia3dsc": "Не могу думать... Всё горит... Срочно нужен сахар или глюкагон.", // Can't think... Burning up... In urgent need of sugar or glucagon.
+      "hypoglycemia4": "Диабетическая кома", // Diabetic coma
+      "hypoglycemia4dsc": "Нейроны не работают из-за нехватки глюкозы. Если не восстановиться в ближайшее время, начнётся отказ органов.", // Neurons non-functional due to a lack of glucose. If you don't recover soon, organs will start failing.
+      "ketoacidosis1": "Повышенные кетоны", // Elevated ketones
+      "ketoacidosis1dsc": "В крови накапливаются кислые тела. Достаточно ли ты вводишь инсулина?", // Acidic bodies are building up in your blood. Are you taking enough insulin?
+      "ketoacidosis2": "Высокий уровень кетонов", // High ketones
+      "ketoacidosis2dsc": "Тебе нехорошо. Кетоны начинают снижать pH крови. Инсулин менее эффективен. Вводи больше обычного.", // You feel ill. Ketones beginning to lower your blood pH. Insulin is less effective; take more than usual.
+      "ketoacidosis3": "Кетоацидоз", // Ketoacidosis
+      "ketoacidosis3dsc": "Ужасная тошнота и спутанность сознания. Во рту странный привкус, кровь сильно закислена. Без инсулина ты умрёшь.", // Horribly sick and confused. You have a weird taste in your mouth and your blood is highly acidic. You will die without insulin.
+      "ketoacidosis4": "Острый метаболический ацидоз", // Acute metabolic acidosis
+      "ketoacidosis4dsc": "pH твоей крови как у лимонного сока. Клетки отмирают: кома и смерть мозга неизбежны." // Your blood has the pH of lemon juice. Your cells are dying off: coma and brain death imminent.
+    },
+    "other": {
+      "carbs": "Углеводы", // Carbohydrate: 
+      "cqinsulinpen": "Инсулиновая ручка", // Insulinpen
+      "cqwater": "Вода", // Water
+      "gamesetlyricly.diabetes.unit": "Единица измерения глюкозы в крови", // Blood glucose unit
+      "gamesetlyricly.diabetes.unitdsc": "В разных странах используются разные единицы измерения глюкозы в крови. mg/dl = 18×ммоль/л.", // Different countries use different measurements for blood glucose. mg/dl = 18×mmol/l.
+      "gamesetlyricly.diabetes.unitmg/dl": "мг/дл", // mg/dl
+      "gamesetlyricly.diabetes.unitmmol/l": "ммоль/л", // mmol/l
+      "glucagon": "Глюкагон", // Glucagon
+      "glucagondsc": "Антагонист инсулина — гормон, быстро повышающий уровень глюкозы в крови при введении. Может оказаться полезен в экстренной ситуации.", // The counterpart to insulin, a hormone that increases blood glucose quickly when injected. Could prove useful in an emergency.
+      "glucoseMeterMinigameGuide": "Нанеси кровь на конец тест-полоски и дождись результата.", // Apply blood to the end of the test strip, then wait for the reading.
+      "hpbloodsugar": "Глюкоза в крови", // Blood glucose
+      "hpbloodsugardsc": "Количество сахара в крови. Ниже 4,0 — слишком мало, выше 10,0 — слишком много. При слишком низком уровне ты потеряешь сознание.", // The amount of sugar in your blood. Below 4.0 is too little and above 10.0 is too much. You'll pass out if it gets too low.
+      "hpbloodsugarmgdldsc": "Количество сахара в крови. Ниже 70 — слишком мало, выше 180 — слишком много. При слишком низком уровне ты потеряешь сознание.", // The amount of sugar in your blood. Below 70 is too little and above 180 is too much. You'll pass out if it gets too low.
+      "hpinsulinsens": "Чувствительность к инсулину", // Insulin sensitivity
+      "hpinsulinsensdsc": "Степень влияния инсулина на глюкозу в крови. Базовое значение — 1,0, при котором 1 мл снижает её на 2,0 ммоль/л. Видно только при использовании читов.", // The extent to which insulin affects blood glucose. The base value is 1.0, where 1ml will reduce it by 2.0 mmol/l. Only visible by cheating.
+      "hpketones": "Кетоны", // Ketones
+      "hpketonesdsc": "Наличие кислых кетоновых тел, сдерживаемых инсулином. Должно быть как можно ниже. 0,6 ммоль/л и выше — проблема.", // Presence of acidic ketone bodies, kept at bay by insulin. Should be as low as possible. 0.6 mmol/l or higher is problematic.
+      "longinsulin": "Инсулин гларгин", // Insulin glargine
+      "longinsulindsc": "Гормон, медленно снижающий уровень глюкозы в крови в течение длительного времени при введении. Противодействует естественному повышению глюкозы и кетонов. Менее эффективен при недомогании.", // A hormone that slowly decreases blood glucose over a long time when injected. Counteracts the natural increase of glucose and ketones. Less effective when unwell.
+      "metformin": "Метформин", // Metformin
+      "metformindsc": "Пероральный препарат, повышающий чувствительность к инсулину. Помогает поддерживать стабильный уровень глюкозы в крови.", // An oral medication that improves insulin sensitivity. Can help keep blood glucose stable.
+      "rapidinsulin": "Инсулин аспарт", // Insulin aspart
+      "rapidinsulindsc": "Гормон, быстро снижающий уровень глюкозы в крови при введении. Снижает глюкозу примерно на 2,0 ммоль/л на 1 мл. Менее эффективен при недомогании.", // A hormone that decreases blood glucose quickly when injected. Lowers glucose by about 2.0 mmol/l per ml. Less effective when unwell.
+      "rapidinsulinmgdl": "Инсулин аспарт", // Insulin aspart
+      "rapidinsulinmgdldsc": "Гормон, быстро снижающий уровень глюкозы в крови при введении. Снижает глюкозу примерно на 36 мг/дл на 1 мл. Менее эффективен при недомогании.", // A hormone that decreases blood glucose quickly when injected. Lowers glucose by about 36 mg/dl per ml. Less effective when unwell.
+      "runsetglycogenolysisrate": "Скорость гликогенолиза", // Glycogenolysis rate
+      "runsetglycogenolysisratedsc": "Скорость естественного повышения уровня глюкозы в крови.", // The rate at which your blood glucose rises naturally.
+      "runsethypotimescale": "Масштаб времени при гипогликемии", // Hypoglycemic time scale
+      "runsethypotimescaledsc": "Скорость симуляции сахара в крови (не всей игры), пока у вас гипогликемия.", // The speed the blood sugar simulation (not the whole game) runs at while you are hypoglycemic.
+      "runseticr": "Соотношение инсулина и углеводов", // Insulin-to-carb ratio
+      "runseticrdsc": "Сколько граммов углеводов компенсирует 1 мл инсулина. Чем выше число, тем меньше углеводы повышают уровень глюкозы в крови.", // How many grams of carbohydrate will be offset by 1ml of insulin. A higher number means carbs will increase your blood glucose less.
+      "runsetisf": "Фактор чувствительности к инсулину", // Insulin sensitivity factor
+      "runsetisfdsc": "На сколько 1 мл инсулина снизит уровень глюкозы в крови. Чем выше число, тем эффективнее инсулин.", // The amount by which 1ml of insulin will decrease your blood glucose. A higher number means insulin is more effective.
+      "runsetpancreaseffect": "Функция поджелудочной железы", // Pancreatic function
+      "runsetpancreaseffectdsc": "Степень остаточного влияния вашей поджелудочной железы на стабилизацию уровня глюкозы в крови.", // The amount of residual effect your pancreas has towards stabilizing your blood glucose.
+      "sweeturine": "Лимонад", // Lemonade
+      "sweeturinedoubletake": "...Почему он такой сладкий?", // ...Why is it so sweet?
+      "sweeturinedsc": "Подслащённый напиток со вкусом лимона. Вкусный, хотя пахнет немного странно.", // Sweetened lemon-flavored drink. Tasty, though it smells a bit off.
+      "watchbloodsugar": "глюкоза в крови: " // blood glucose: 
+    }
+  }
+}

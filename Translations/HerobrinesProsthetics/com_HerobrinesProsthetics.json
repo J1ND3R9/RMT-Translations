@@ -1,0 +1,445 @@
+{
+  "format": 1,
+  "mod": "com.HerobrinesProsthetics",
+  "name": "Prosthetics",
+  "authors": "Floydba, Nich",
+  "locale": {
+    "main": {
+      "augment_ballistic": "Модиф. \"БСП\"", // BFF-Field
+      "augment_ballisticdsc": "\n\n<i>Ты никогда не видел ничего подобного, похоже, это продвинутый имплант. На него приклеен белый стикер:</i>\n\n<color=\"yellow\">ЭКСПЕРИМЕНТАЛЬНО! защищает тело от ударов. Не пробуй без меня!</color>\n\n<color=\"red\">Перманентный. При имплантации удалить уже будет невозможно, только если ты каким-то образом ампутируешь себе грудь.</color>", // \n\n<i>you've never seen this before, looks like a very advanced augment, a white sticker on it says:</i>\n\n<color="yellow">experimental - protects from impact to the body, don't try it without me</color>\n\n<color="red">Permanent — once implanted it cannot be removed. It only comes out if the torso is severed.</color>
+      "augment_hacking": "Модиф. \"Мульти-взлом\"", // Multi-Hacking Mod
+      "augment_hackingdsc": "Набор инструментов для взлома, монтируемый в руку. Пока заряжен, позволяет пропускать мини-игры с замками, клавиатурой, а так же биотерминалы и переработчики металла. Каждый взлом тратит заряд батареи. Использует маленькую или среднюю батарею. При питании от малой батареи невозможно взломать биотерминалы.", // Intrusion suite wired into the hand. Skips lock minigames, keypads, and blood terminals — at a charge cost per hack. Always-on while powered. Small battery can't crack a blood terminal; medium can.
+      "augment_implant_tool": "Установщик имплантов", // Augment Implant Tool
+      "augment_implant_tooldsc": "Вырезает одно гнездо для имплантов в биологической руке, ноге или груди — позволяет устанавливать импланты, не протезируя конечность полностью. Применяется в панели здоровья на плече, бедре или груди.\n\n<color=\"red\">Одноразовый. Гнездо исчезает в тот момент, когда конечность ампутируют.", // Cuts a single augment socket into a biological arm, leg, or torso — run augments without going full prosthetic. Use in the wound view on a Shoulder, Thigh, or Torso.\n\n<color="red">Single use. Slot is gone the moment the limb is severed.
+      "augment_powergrip": "Модиф. \"Мёртвая хватка\"", // Powergrip Mod
+      "augment_powergripdsc": "Сервозахват, монтируемый в ладонь. Пока заряжен, удерживаемые предметы весят вдвое меньше, ты сильнее бьёшь и дальше бросаешь — и не выронишь то, что держишь, даже если потеряешь сознание. Использует маленькую или среднюю батарею.", // Servo grip in the palm. While powered, held items weigh half, you hit harder and throw farther — and you won't drop what you're holding even if you pass out. Small or medium battery.
+      "augment_powersteps": "Модиф. \"Тяжёлая походка\"", // Powersteps Augment
+      "augment_powerstepsdsc": "Сервопоршни, монтируемые в бедра. Пока заряжен и активирован, скорость ног и высота прыжка увеличиваются на 12.5% на каждую ногу. Использует маленькую, среднюю или большую батарею. Одно нажатие клавиши на хотбаре активирует все модиф. \"Тяжёлая походка\".", // Servo pistons in the thigh. While powered and active, leg speed and jump height climb +12.5% per leg — +25% with both. Small, medium, or large battery. One hotbar key fires both legs.
+      "augment_regen": "Модиф. \"MYX-Vat\"", // MYX-Vat
+      "augment_regendsc": "\n\n<i>Ты никогда не видел ничего подобного, похоже, это продвинутый имплант. С него отслаивается грязный белый стикер:</i>\n\n<color=\"yellow\">ЭКСПЕРИМЕНТАЛЬНО! заставляет тело само себя \"сшивать\" и восстанавливать. Если кожа посереет - это нормально. Помни, что оно питается тобой. Не пробуй без меня!</color>\n\n<color=\"red\">Перманентный. При имплантации удалить уже будет невозможно, только если ты каким-то образом ампутируешь себе грудь.</color>", // \n\n<i>you've never seen this before, looks like a very advanced augment, a grubby white sticker peeling off it reads:</i>\n\n<color="yellow">experimental - keeps the body stitching itself back together, the greying is normal, mind that it feeds on you, don't try it without me</color>\n\n<color="red">Permanent — once implanted it cannot be removed. It only comes out if the torso is severed.</color>
+      "augment_rtg": "Модиф. \"РТ Генератор\"", // RTG
+      "augment_rtgdsc": "Радиоизотопный термоэлектрический генератор, вмонтированный в грудь. При активации начинает медленно подзаряжать все аккумуляторы имплантов и энергетические ячейки на твоём теле одновременно. Во время работы излучает радиацию, светится синим и сам отключается, как только всё будет заряжено. Устанавливается в свободное гнездо для имплантов на груди.\n\n<color=\"red\">Перманентный. При имплантации удалить уже будет невозможно, только если ты каким-то образом ампутируешь себе грудь.</color>", // A radioisotope thermoelectric generator bolted into the chest. Toggle it on to trickle-charge every augment battery and energy cell on your body at once. It bleeds radiation while it runs, glows blue, and shuts itself off the moment everything is topped up. Installs into an open torso augment slot.\n\n<color="red">Permanent — once implanted it cannot be removed. It only comes out if the torso is severed.</color>
+      "augment_steadyhand": "Модиф. \"Твёрдая рука\"", // Steady Hand Mod
+      "augment_steadyhanddsc": "Гироскоп, монтируемый в запястье. Пока заряжен уменьшает отдачу оружия вдвое, а рядом с иконкой удерживаемого предмета отображает количество патронов в магазине. Использует маленькую или среднюю батарею.", // Wrist-mounted gyroscope. While powered, gun recoil drops by half and a live ammo count shows next to the held-item HUD. Small or medium battery.
+      "augment_treadmill": "Модиф. \"Гриндер\"", // Treadmill Augment
+      "augment_treadmilldsc": "Монтируемая в ногу динамо-машина. Установи любую батарею (даже пустую) и активируй её: движение и прыжки будут медленно её заряжать (большие батареи заряжаются дольше). Пока имплант активен, он снижает скорость бега и высоту прыжка на 25% на каждую ногу. Автоматически отключается при полной зарядке. Нельзя активировать с полным или пустым слотом. Одно нажатие клавиши на хотбаре активирует все модиф. \"Гриндер\".", // Kinetic leg treadmill. Slot any battery (even empty), activate it, and moving or jumping slowly recharges it — big batteries fill slower. While active it drags leg speed & jump down 25% per leg (−50% with both). Auto-switches off when full. Can't activate a full or empty slot. One hotbar key fires both legs.
+      "augment_ts": "Модиф. \"СТ\"", // TS
+      "augment_tsdsc": "Стабилизатор температуры. Включи его, и он зафиксирует температуру твоего тела на здоровых 36.9°C — ценой большого расхода заряда. При заряде 20% или ниже он, наоборот, дестабилизирует температуру: она колеблется вверх и вниз гораздо быстрее в зависимости от окружения и нагрузок, пока он не будет перезаряжен. Устанавливается в свободное гнездо для имплантов на груди.\n\n<color=\"red\">Перманентный. При имплантации удалить уже будет невозможно, только если ты каким-то образом ампутируешь себе грудь.</color>", // Temperature Stabiliser. Toggle it on to clamp your core temperature to a healthy 36.9°C at a heavy charge cost. At 20% charge or less it destabilises your temperature instead — it swings up and down faster with your surroundings and exertion — until recharged. Installs into an open torso augment slot.\n\n<color="red">Permanent — once implanted it cannot be removed. It only comes out if the torso is severed.</color>
+      "bonesaw": "Хирургическая пила", // Bone Saw
+      "bonesawdsc": "Настоящая хирургическая пила для костей.\n\n<color=\"red\">Может использоваться в панели здоровья для ампутации любых конечностей.", // A proper surgical bone saw. The right tool for a clean cut.\n\n<color="red">Can be used in the health panel to amputate any limb, even without infection or damage.
+      "cerebral_extractor": "Церебральный экстрактор", // Cerebral Extractor
+      "cerebral_extractordsc": "Инструмент для извлечения воспоминаний и навыков посредством церебрального фильтра. Может проломить череп. Вводится через глазницу существу, чей мозг ещё функционирует. По достижении полной ёмкости преобразует мозговую кашу в нейронные коннектомы.\n\n<color=\"red\">Объём — 100 мл: 100 мл мозговой каши превращаются в 100 мл нейронных коннектомов.", // A tool of extraction of memories and skills via cerebral filter, may crack a skull, apply through the eye socket to a individual who's brains are still active, when reached full capacity will transform cerebral soup into neural conectonomes\n\n<color="red">Holds 100 mL, 100ml cerebral -> 100ml neural conectonomes
+      "cerebral_soup": "Мозговая каша", // Cerebral Soup
+      "cerebral_soupdsc": "Сероватая, едва теплая кашица из переработанной нервной ткани. В этой массе — воспоминания, навыки, но никакой личности. Жутко осознавать, что тебя может ждать та же участь.", // A tepid grey slurry of rendered neural tissue. Still faintly warm. That mush contains memories,skills all without personality, horrible to think that you may end up the same.
+      "makeshiftbonesaw": "Импровизированная хирургическая пила", // Makeshift Bone Saw
+      "makeshiftbonesawdsc": "Примитивная самодельная пила для костей. Своё дело сделает, но не похоже, что её надолго хватит.\n\n<color=\"red\">Может использоваться в панели здоровья для ампутации любых конечностей.", // A crude improvised bone saw. Gets the job done, barely.\n\n<color="red">Can be used in the health panel to amputate any limb, even without infection or damage.
+      "neural_connectomes": "Нейронные коннектомы", // Neural Connectomes
+      "neural_connectomesdsc": "Что это такое? Ну, ответ здесь одновременно и простой, и сложный. Это будущее — уже сегодня. И, что еще важнее... наше прошлое. Тоже сегодня. — Алекс Ю", // What is it?  Well, it's both an easy answer - and a complicated one at the same time. It is the future - today. And more importantly... our past. Today.  — Alex Yu
+      "neuromod_adrenalinesurge": "Нейромод \"Баланс\"", // Balance Neuromod
+      "neuromod_adrenalinesurgedsc": "Если ты сбит с ног, но всё ещё в сознании, можешь активировать его и встать, несмотря ни на что (даже в воздухе). Адски больно.\n\n<color=\"red\">Неограниченное количество применений, время восстановления — 1 минута. Можно безопасно снять, нейромод вернётся в инвентарь.", // When ragdolled and still conscious, you can activate it and stand up no matter what (even in air). Hurts like hell.\n\n<color="red">Infinite uses, 1-minute cooldown. Safe to eject  - item is returned.
+      "neuromod_crackedpainmod": "Нейромод \"Мазохист\"", // Masochist Neuromod
+      "neuromod_crackedpainmoddsc": "Повреждённый нейромод боли, явно вырванный у кого-то другого. С ним любая боль становится на 10% сильнее, однако ты начинаешь получать от неё удовольствие: чем сильнее боль, тем выше поднимается настроение.\n\n<color=\"red\">При извлечении этого нейромода наносится 5 ед. урона по целостности мозга, 15 ед. боли в голове и происходит нейрошок.", // A damaged pain neuromod, clearly ripped from someone else. Pain hurts 10% more with it in, but you start enjoying it  - mood rises passively the more you hurt.\n\n<color="red">Removing this neuromod deals 5 brain damage, a brain flash, and 15 head pain.
+      "neuromod_lockin": "Нейромод \"Фокус\"", // Lockin Neuromod
+      "neuromod_lockindsc": "Бьёт током и принудительно запускает определенные нейроны мозга — заставляет тебя мгновенно прийти в сознание на одну минуту независимо от состояния. Единственный нейромод, который можно использовать без сознания.\n\n<color=\"red\">Расход за использование: 10 ед. целостности мозга и 15 ед. мышц головы (может убить при низком здоровье мозга). Перезарядка: 10 минут. Можно безопасно снять, нейромод вернётся в инвентарь.", // Shocks and force-starts specific neurons in the brain  - forces you awake for a minute no matter the state. The only neuromod usable while unconscious.\n\n<color="red">Costs 10 brain integrity and 15 head muscle per use  - can be lethal at low brain. 10-minute cooldown. Safe to eject  - item is returned.
+      "neuromod_painblock": "Нейромод \"Анальгетик\"", // Pain Blocker
+      "neuromod_painblockdsc": "Подавляет нервные болевые сигналы. При установке вся боль уменьшается вдвое.\n\n<color=\"red\">Извлечение этого нейромода опасно. Возможен нейрошок и рвота.", // Suppresses nerve pain signals  - all incoming pain is halved while installed.\n\n<color="red">Ejecting this neuromod is dangerous. Expect brain flash and vomiting.
+      "neuromod_sandivistian": "Нейромод \"Сандевистан\"", // Sandivistian Neuromod
+      "neuromod_sandivistiandsc": "<color=\"red\">3 применения.</color> Усилитель рефлексов военного уровня. Замедляет восприятие времени. После 10 секунд использования вызывает сильную тошноту.\n\n<color=\"red\">Нельзя снять во время действия. На последнем использовании ломается через 10 секунд.", // <color="red">3 uses only.</color> Military-grade reflex booster. Slows perceived time. After 10s of use, causes severe sickness.\n\n<color="red">Cannot eject while active. On last use, auto-breaks after 10s.
+      "neuromod_scanningchip": "Нейромод \"Сканирование\"", // Scanning Neuromod
+      "neuromod_scanningchipdsc": "Возьми предмет в руки и нажми кнопку активации, чтобы просканировать его в течение 3 секунд. После сканирования открывает рецепт предмета и помечает предмет как распознанный.\n\n<color=\"green\">Можно безопасно снять, побочных эффектов нет.", // Hold an item and activate to scan it for 3 seconds. Reveals the recipe and marks the item type as recognized for good.\n\n<color="green">Safe to eject  - no side effects.
+      "neuromod_sonicscreamer": "Нейромод \"Ультразвуковой излучатель\"", // Sonic Screamer
+      "neuromod_sonicscreamerdsc": "Испускает высокочастотный звуковой импульс, который заставляет всех существ в радиусе 25 плиток бежать прочь в течений 2 секунд.\n\n<color=\"red\">3 применения. Можно безопасно снять, нейромод вернётся в инвентарь.", // Emits a high-frequency sonic burst  - sends all nearby creatures fleeing in a 25 unit radius for 2 seconds.\n\n<color="red">3 uses. Safe to eject  - item is returned.
+      "neuromod_trapdetect": "Нейромод \"Детектор\"", // Trap Detector
+      "neuromod_trapdetectdsc": "Выделяет красным свечением все расположенные поблизости ловушки. Капканы, мины, катушки и прочее.\n\n<color=\"red\">Извлечение этого нейромода опасно. Возможен нейрошок и рвота.", // Highlights all nearby traps with a red glow. Beartraps, landmines, coils and more.\n\n<color="red">Ejecting this neuromod is dangerous. Expect brain flash and vomiting.
+      "pandora_box": "Το κουτί της Πανδώρας", // Το κουτί της Πανδώρας
+      "pandora_boxdsc": "Запечатанный реликварий из неизвестного материала. Обратись к сервитору за дополнительной информацией.<color=\"red\"> Для открытия требуется 100 мл нейронных коннектомов.", // A sealed reliquary of unknown material, seek a servitor for more information.<color="red"> 100ml of Neural Connectomes required to open
+      "plasticfork": "Пластиковая вилка", // Plastic Fork
+      "plasticforkdsc": "Ну то есть... Было бы забавно выколоть глаз другу или себе, чтобы освободить место для крутого киберпротеза, верно? Одноразовая.\n\n<color=\"red\">Перетащи на голову в панели здоровья, чтобы удалить биологический глаз.\n<color=\"green\">Также позволяет выковырять установленный протез глаза, не сломав его.", // I mean, it would be funny to poke an eye out from your friend or yourself to make space for the cool prosthetic eye, right? One use.\n\n<color="red">Drag onto your head in the health panel to remove a biological eye.\n<color="green">Also pries out an installed prosthetic eye without breaking it.
+      "prosthetic_arm_scrap": "Рука из металлолома", // Scrap Metal Arm
+      "prosthetic_arm_scrapdsc": "Протез руки, собранный из металлолома и проводов. Возможно, плоть просто недостаточно хороша для этого места.", // An arm prosthetic made with scrap and wires. Maybe flesh isn't good enough for this place.
+      "prosthetic_arm_titanium": "Титановая рука", // Titanium Arm
+      "prosthetic_arm_titaniumdsc": "Титановый протез руки. Он ощущается не просто как замена утерянной конечности — он ощущается как шаг вперед.", // Titanium arm. It doesn't feel like just a prosthetic; it feels like an improvement.
+      "prosthetic_arm_wood": "Деревянная рука", // Wooden Arm
+      "prosthetic_arm_wooddsc": "Дешевый деревянный протез руки. Хрупкий — при поломке оставляет кучу заноз в твоей культе.", // Cheap wooden arm. Brittle  - splinters into your stump when it breaks.
+      "prosthetic_eye": "Киберглаз", // Cybernetic Eye
+      "prosthetic_eyedsc": "Глаз на батарейках. Возвращает зрение в одной глазнице, пока есть заряд. Нажми F, чтобы включить режим фонарика.\n\nВ панели здоровья: любой инструмент (нож, отвертка и т.д.) извлекает батарею. Вилка сначала извлекает батарею, а при пустом слоте вытаскивает сам глаз. Гаечный ключ выдирает весь имплант целиком вместе с батареей.", // A battery-powered eye. Restores sight in one socket while it has charge. Press F to activate light mode.\n\nIn wound view: any tool (knife, screwdriver, etc) ejects the battery. A fork ejects the battery first, then pulls the eye once the socket is empty; a wrench pulls the whole eye out, battery and all.
+      "prosthetic_jaw_copper": "Медная челюсть", // Copper Jaw
+      "prosthetic_jaw_copperdsc": "Медная челюсть, бро. Какого чёрта?", // A copper jaw bro, wtf.
+      "prosthetic_leg_scrap": "Нога из металлолома", // Scrap Metal Leg
+      "prosthetic_leg_scrapdsc": "Протез ноги, собранный из металлолома и проводов. Выглядит достаточно надежно, чтобы заменить потерянную конечность.", // A leg prosthetic made with scrap and wires. Looks good enough to replace a missing leg.
+      "prosthetic_leg_titanium": "Титановая нога", // Titanium Leg
+      "prosthetic_leg_titaniumdsc": "Титановый протез ноги. Он ощущается не просто как замена утерянной конечности — он ощущается как шаг вперед.", // Titanium leg. It doesn't feel like just a prosthetic; it feels like an improvement.
+      "prosthetic_leg_wood": "Деревянная нога", // Wooden Leg
+      "prosthetic_leg_wooddsc": "Дешевый деревянный протез ноги. Скорость ходьбы и высота прыжка снижены. Зато можешь почувствовать себя настоящим пиратом.", // Cheap wooden leg. Walking and jumping are slower. But you do feel like a pirate.
+      "ragdsc": "Изношенная тряпка. Можно использовать, чтобы вытереться — впитывает 15 влажности за использование. Хватает на 3 использования, потом изнашивается. Также подходит в качестве простейшей повязки.", // Worn cloth. Can be used to dry off  - absorbs 15 wetness per use. 3 uses before worn out. Can also be used as a basic bandage.
+      "relic_brainchip": "Реликтовый чип личности", // Relic Personalitychip
+      "relic_brainchipdsc": "Ощущается как нечто древнее, но при этом технологически продвинутое. Не подходит к разъёмам для чипов у тебя в голове.\n\n<color=\"red\">В полевых условиях такое не установить. Мне нужна помощь того, кто сможет имплантировать это прямо мне в мозг.</color>\n\nПри использовании вызывает к тебе сервитора. После этого ему нужно два слоя, чтобы восстановиться.\nКаждый вызов расходует четверть его ресурса, а после пробуждения он медленно изнашивается. Если износ слишком велик, следующий вызов станет последним.", // Feels ancient but technologically advanced, does not fit the chip slots in your head.\n\n<color="red">No field surgery will seat this. I need help from someone who can implant it directly into my brain</color>\n\nUsing it calls a servitor to you. It needs two layers to recover afterwards.\nEach call costs a quarter of it, and once woken it slowly wastes away. Too worn, and the next call is its last.
+      "rippeddressingdsc": "Полоса чистой бинтовой ткани. Поглощает 25 ед. влажности за использование, если используется из инвентаря. 10 использований. Также подходит для перевязывания ран.", // A strip of clean bandage cloth. Absorbs 25 wetness per use when used from inventory. 10 uses. Also works as a proper dressing on wounds.
+      "rtg_damaged": "Повреждённый РТ Генератор", // Damaged RTG
+      "rtg_damageddsc": "Расколотый, частично расплавленный радиоизотопный генератор, извлечённый из повреждённого контейнера для отработавшего ядерного топлива. Ядро всё ещё сохраняет потенциал: при наличии подходящих (и очень дорогих) комплектующих устройство можно восстановить, вернув ему работоспособность.", // A cracked, half-melted radioisotope generator pried out of a ruptured spent-fuel cask. The core still has bite — with the right (very expensive) parts it can be rebuilt into a working RTG.
+      "welding_goggles": "Сварочные очки", // Welding Goggles
+      "welding_gogglesdsc": "Самодельные сварочные очки, изготовленные из листового материала и гибкого пластика. Надевай их, чтобы защитить глаза от вспышек при сварке — они обеспечивают такую же защиту, как и специальные защитные очки." // Makeshift welding goggles cut from sheet panels and flexiglass. Wear them over your eyes to shield against welding flashes — the same protection safety glasses give.
+    },
+    "buildings": {
+      "augment_box": "Коробка с имплантом", // Augment Box
+      "augment_boxdsc": "Запечатанный ящик корпорации, занимающейся имплантами. Усиленная металлическая обшивка, примитивный кодовый замок. Внутри один имплант. Хорошо было бы его взломать.", // A sealed augmentation-corp crate. Reinforced metal plating, primitive keypad lock. Holds a single augment  - if you can crack it open.
+      "neuromod_box": "Коробка с нейромодом", // Neuromod Box
+      "neuromod_boxdsc": "Запечатанный ящик корпорации, занимающейся имплантами. Усиленная металлическая обшивка, примитивный кодовый замок. Внутри один нейромод. Хорошо было бы его взломать.", // A sealed augmentation-corp crate. Reinforced metal plating, primitive keypad lock. Holds a single neuromod  - if you can crack it open.
+      "pandora_capsule": "Капсула Пандоры", // Pandora Capsule
+      "pandora_capsuledsc": "Герметичная капсула. Символы на ней тебе непонятны, но они похожи на предупреждение.\n\n<color=\"red\">Выглядит опасно", // A sealed capsule. You dont understand the symbols on it, but they seem like a warning.\n\n<color="red">Looks dangerous
+      "relic_summon_poddsc": "Её управление подключено к стоящему рядом сервитору. Что бы ни привело её сюда, теперь она подчиняется машине, а не тебе.", // Its controls are spliced into the servitor beside it. Whatever brought it here, it answers to the machine now — not to you.
+      "surgery_machine": "Медицинский сервитор", // Medical Servitor
+      "surgery_machinedsc": "Автономный хирургический сервитор. Взаимодействуй с ним — и он исцелит, аугментирует или починит тебя. Безболезненно.\n\n<color=\"red\">Он вырубает тебя, работает, и ты просыпаешься починенным. Заряда хватает на ограниченное число операций." // An autonomous surgery servitor. Interact and it will heal, augment or repair you — painlessly. \n\n<color="red">It knocks you out, works, and you wake up mended. It has power for a limited number of operations.
+    },
+    "moodles": {
+      "damagedarms": "Повреждённые протезы рук", // Damaged prosthetic arms
+      "deadflesh": "Мёртвая плоть", // Dead flesh
+      "deadflesh_dsc": "Твой организм больше не восстанавливается сам по себе и теперь зависит от установленного медицинского имплантата. Если уровень заряда импланта упадёт ниже 20%, то ты больше не сможешь залечить даже самые незначительные раны без медицинской помощи.", // Your body no longer regenerates on its own and is dependent on the medical augment you have installed. If its charge falls below 20%, you won't be able to heal even from smaller injuries without medical care.
+      "deus": "Deus est machina", // Deus est machina
+      "deus_dsc": "01000111 01101111 01100100 признал твою боль", // 01000111 01101111 01100100 has acknowledged your pain
+      "hollow": "'живой'", // 'alive'
+      "hollow_dsc": "Ты не мёртв, но чувствуешь пустоту", // You are not dead, but you feel empty
+      "tsunstable": "Нестабильность температуры", // Temperature Unstability
+      "tsunstable_dsc": "Температура тела больше не держится вблизи нормальных 36–37°. Она постоянно падает, и каждое согревающее действие усиливается — что может быстро привести к перегреву.\n<color=\"red\">Вызвано падением заряда твоего СТ ниже 20%." // Body temperature no longer holds near a normal 36-37°. It drops constantly, and every warming action is amplified — which can quickly overheat you.\n<color="red">Caused by your TS charge falling below 20%.
+    },
+    "other": {
+      "cerebralsoup": "Мозговая каша", // Cerebral Soup
+      "cerebralsoupdsc": "Сероватая, едва теплая кашица из переработанной нервной ткани. В этой массе — воспоминания, навыки, но никакой личности. Жутко осознавать, что тебя может ждать та же участь.", // A tepid grey slurry of rendered neural tissue. Still faintly warm. That mush contains memories,skills all without personality, horrible to think that you may end up the same.
+      "cqcutting": "Резка", // Cutting
+      "gamesetprosthetics_mod_UI": "Открыть меню кибернетики", // Open Cybernetics Menu
+      "gamesetprosthetics_mod_flashlight": "Включить фонарь", // Toggle Flashlight
+      "gamesetprosthetics_mod_hook": "Использовать вживленную крюк-кошку", // Use Attached Grappling Hook
+      "neuralconnectomes": "Нейронные коннектомы", // Neural Connectomes
+      "neuralconnectomesdsc": "Что это такое? Ну, ответ здесь одновременно и простой, и сложный. Это будущее — уже сегодня. И, что еще важнее... наше прошлое. Тоже сегодня. — Алекс Ю", // What is it?  Well, it's both an easy answer - and a complicated one at the same time. It is the future - today. And more importantly... our past. Today.  — Alex Yu
+      "rundivprosthetics": "Мод \"Prosthetics\"", // Prosthetics mod
+      "runsetdisablebrainmods": "Отключить нейромоды", // Disable Brain Mods
+      "runsetdisablebrainmodsdsc": "Нейромоды и ящики с ними не будут появляться в этом забеге. Продавцы также не будут их продавать.", // No neuromods or neuromod crates spawn this run, and traders won't stock neuromods.
+      "runsetdisablestructs": "ОТКЛЮЧИТЬ СТРУКТУРЫ ПРОТЕЗОВ", // DISABLE PROSTHETICS STRUCTURES
+      "runsetdisablestructsdsc": "Полностью отключает пользовательские структуры мода (отменяет гарантированное появление). Ящики с имплантами всё равно могут встретиться в мире вместо случайного ящика с нейромодом.", // Turns off the mod's custom structures entirely (overrides guaranteed spawning). Augment boxes can still turn up in the world in place of the occasional neuromod box.
+      "runsetprostheticmodonly": "ТОЛЬКО ПРОТЕЗЫ ИЗ МОДА", // PROSTHETIC MOD ONLY
+      "runsetprostheticmodonlydsc": "Убирает собственные протезы игры из лута. Их рецепты крафта и испытание ампутанта тоже скрыты, так что в забеге будут только протезы из этого мода.", // Remove the game's own prostheses from loot. Their crafting recipes and the amputee challenge are hidden too, so this mod's prosthetics are the only ones in the run.
+      "runsetstructsalways": "Гарантированное появление структур «Протезов»", // 'Prosthetics' Structures guaranteed spawning
+      "runsetstructsalwaysdsc": "Пользовательские структуры мода появляются со 100% шансом на каждом слое, где они могут встретиться.", // The mod's custom structures spawn at 100% in every layer they can appear in
+      "runsetwoodenstart": "Моё испытание", // My Challenge
+      "runsetwoodenstartdsc": "Начни с деревянными протезами на всех четырёх конечностях, кибернетическим глазом (батарейку придётся найти) и хлипким ножом. Твой интеллект будет 13 вместо 7 в одиночной игре.", // Start with wooden prosthetics on all four limbs, a cyber eye (you need to find a battery tho), and a flimsy knife. Your int is 13 instead of 7 in singleplayer.
+      "weldingMinigameGuide": "Нажми в любом месте линии и веди вдоль неё в любую сторону — если собьёшься, потратишь лишний заряд." // Press anywhere on the line and drag along it, either way around  - stray off and you burn extra charge.
+    }
+  },
+  "text": {
+    "Already installed": "Уже установлено.", // EN.json: mod.alert.already_installed
+    "Already installed on this limb": "Уже установлено на этой конечности.", // EN.json: mod.alert.already_installed_on_this_limb
+    "Already wearing a copper jaw": "У тебя уже установлена медная челюсть.", // EN.json: mod.alert.already_wearing_a_copper_jaw
+    "Apply directly to an upper arm, thigh, or torso": "Применяется только на плечо, бедро или грудь.", // EN.json: mod.alert.apply_directly_to_an_upper_arm
+    "Apply on the head": "Устанавливается только в голову.", // EN.json: mod.alert.apply_on_the_head
+    "Arm augment can't be installed on a leg": "Нельзя установить имплант для руки на ногу.", // EN.json: mod.alert.arm_augment_can_t_be_installed
+    "Arm mod slot already occupied": "Гнездо для имплантов на руке уже занято.", // EN.json: mod.alert.arm_mod_slot_already_occupied
+    "Augment already has a battery": "В имплант уже установлена батарея.", // EN.json: mod.alert.augment_already_has_a_battery
+    "Augment slot implanted": "Гнездо для имплантов вырезано.", // EN.json: mod.alert.augment_slot_implanted
+    "Balance Neuromod is cooling down": "Нейромод \"Баланс\" на перезарядке.", // EN.json: mod.alert.balance_neuromod_is_cooling_down
+    "Ballistic: charge too low — needs at least 1% (recharge with the RTG)": "БСП: заряд слишком низкий — нужно минимум 1% (перезаряди с помощью РТ Генератора)", // EN.json: mod.alert.ballistic_charge_too_low_needs_at
+    "Ballistic: depleted": "БСП: разряжен", // EN.json: mod.alert.ballistic_depleted
+    "Battery installed": "Батарея установлена.", // EN.json: mod.alert.battery_installed
+    "Battery removed": "Батарея извлечена.", // EN.json: mod.alert.battery_removed
+    "Battery too low": "Заряд батареи слишком низкий.", // EN.json: mod.alert.battery_too_low
+    "Bio augment slot already occupied": "Гнездо для имплантов уже занято.", // EN.json: mod.alert.bio_augment_slot_already_occupied
+    "Both eyes removed": "Оба глаза удалены.", // EN.json: mod.alert.both_eyes_removed
+    "Can't attach a prosthetic to another prosthetic": "Нельзя присоединить протез к другому протезу.", // EN.json: mod.alert.can_t_attach_a_prosthetic_to
+    "Can't modify another player's augment": "Нельзя установить имплант в гнездо другого игрока.", // EN.json: mod.alert.can_t_modify_another_player_s
+    "Can't modify another player's prosthetic": "Нельзя модифицировать протез другого игрока.", // EN.json: mod.alert.can_t_modify_another_player_s_2
+    "Can't remove another player's prosthetic": "Нельзя удалить протез другого игрока.", // EN.json: mod.alert.can_t_remove_another_player_s
+    "Can't wear {0} with two prosthetic feet.": "Нельзя надеть {0} с двумя протезами ступней.", // EN.json: mod.alert.cant_wear_two_prosthetic_feet
+    "Can't wear {0} with two prosthetic forearms.": "Нельзя надеть {0} с двумя протезами предплечий.", // EN.json: mod.alert.cant_wear_two_prosthetic_forearms
+    "Can't wear {0} with two prosthetic hands.": "Нельзя надеть {0} с двумя протезами кистей.", // EN.json: mod.alert.cant_wear_two_prosthetic_hands
+    "Chain incomplete  - disassembled into a titanium sheet": "Ты не завершил цепь, протез разобран в титановый лист.", // EN.json: mod.alert.chain_incomplete_disassembled_into_a_titanium
+    "Click to go through with it.": "Нажми, чтобы довести дело до конца.", // EN.json: mod.alert.click_to_go_through_with_it
+    "Deactivate Sandivistian first": "Сначала отключи Сандевистан.", // EN.json: mod.alert.deactivate_sandivistian_first
+    "Your GOD acknowledges you.": "Твой БОГ признаёт тебя.", // EN.json: mod.alert.deus_acknowledges
+    "The machine god is satisfied.": "Меха-Бог доволен.", // EN.json: mod.alert.deus_satisfied
+    "The machine god stirs. {0} more.": "Меха-Бог пробуждается. Ещё {0}.", // EN.json: mod.alert.deus_stirs
+    "Drag onto a prosthetic arm to install": "Устанавливается только в протез руки.", // EN.json: mod.alert.drag_onto_a_prosthetic_arm_to
+    "Drag onto a prosthetic leg to install": "Устанавливается только в протез ноги.", // EN.json: mod.alert.drag_onto_a_prosthetic_leg_to
+    "Extraction interrupted.": "Извлечение прервано.", // EN.json: mod.alert.extraction_interrupted
+    "Eye removed": "Глаз удалён.", // EN.json: mod.alert.eye_removed
+    "Grappling hook attached": "Крюк-кошка установлена.", // EN.json: mod.alert.grappling_hook_attached
+    "Multi-Hacking attached": "\"Мульти-взлом\" установлен.", // EN.json: mod.alert.hacking_attached
+    "Multi-Hacking attached  - insert a battery to power": "\"Мульти-взлом\" установлен. Не забудь вставить батарейку.", // EN.json: mod.alert.hacking_attached_nobattery
+    "Grappling hook attached  - insert a battery to power": "Крюк-кошка установлена. Не забудь вставить батарейку.", // EN.json: mod.alert.hook_attached_nobattery
+    "Identified: {0} (no recipe in the database)": "Идентифицировано: {0} (рецепта нет в базе данных)", // EN.json: mod.alert.identified_no_recipe
+    "Insight: {0}": "Озарение: {0}", // EN.json: mod.alert.insight
+    "Install an augment first": "Сначала установи имплант.", // EN.json: mod.alert.install_an_augment_first
+    "Intelligence degraded.": "Интеллект снизился.", // EN.json: mod.alert.intelligence_degraded
+    "It has to go into the head.": "Это нужно вставить в голову.", // EN.json: mod.alert.it_has_to_go_into_the
+    "It is already seated.": "Оно уже на месте.", // EN.json: mod.alert.it_is_already_seated
+    "It's bent — straighten it with a wrench first": "Он погнут — сначала выпрями его гаечным ключом.", // EN.json: mod.alert.it_s_bent_straighten_it_with
+    "Leg augment can't be installed on an arm": "Нельзя установить имплант для ноги на руку.", // EN.json: mod.alert.leg_augment_can_t_be_installed
+    "Leg mod slot already occupied": "Гнездо для имплантов на ноге уже занято.", // EN.json: mod.alert.leg_mod_slot_already_occupied
+    "Limb already has an augment slot": "На конечности уже есть гнездо для имплантов.", // EN.json: mod.alert.limb_already_has_an_augment_slot
+    "Limb is missing": "Конечность ампутирована.", // EN.json: mod.alert.limb_is_missing
+    "Limb is not missing": "Конечность не ампутирована.", // EN.json: mod.alert.limb_is_not_missing
+    "Lockin Neuromod is cooling down": "Нейромод \"Фокус\" на перезарядке.", // EN.json: mod.alert.lockin_neuromod_is_cooling_down
+    "No empty eye sockets left": "Все слоты для глаз заняты.", // EN.json: mod.alert.no_empty_eye_sockets_left
+    "No open torso slot": "Нет свободного гнезда на груди.", // EN.json: mod.alert.no_open_torso_slot
+    "No torso augment slot": "На груди нет гнезда для имплантов.", // EN.json: mod.alert.no_torso_augment_slot
+    "Not a torso augment": "Это не имплант для груди.", // EN.json: mod.alert.not_a_torso_augment
+    "Not enough energy to hack {0}": "Недостаточно энергии для взлома: {0}", // EN.json: mod.alert.not_enough_energy_to_hack
+    "Not missing a jaw": "У тебя есть челюсть.", // EN.json: mod.alert.not_missing_a_jaw
+    "Not missing an eye": "У тебя есть оба глаза.", // EN.json: mod.alert.not_missing_an_eye
+    "Nothing else will go into it.": "Больше сюда ничего не поместится.", // EN.json: mod.alert.nothing_else_will_go_into_it
+    "Nothing here to extract from.": "Здесь нечего извлекать.", // EN.json: mod.alert.nothing_here_to_extract_from
+    "Nothing in hand to scan": "Нечего сканировать. Предмет должен быть в руке.", // EN.json: mod.alert.nothing_in_hand_to_scan
+    "Nothing to repair": "Нечего чинить.", // EN.json: mod.alert.nothing_to_repair
+    "Only one can be seated.": "Можно установить только один.", // EN.json: mod.alert.only_one_can_be_seated
+    "Did you hear? Something big is coming.": "Ты слышал? Надвигается что-то большое.", // EN.json: mod.alert.pandora_alarm_elder
+    "Everything in this cave heard that.": "Это слышали все в этой пещере.", // EN.json: mod.alert.pandora_alarm_full
+    "THAT was loud.": "Вот ЭТО было громко.", // EN.json: mod.alert.pandora_alarm_lite
+    "Powergrip attached": "\"Мёртвая хватка\" установлена.", // EN.json: mod.alert.powergrip_attached
+    "Powergrip attached  - insert a battery to power": "\"Мёртвая хватка\" установлена. Не забудь вставить батарейку.", // EN.json: mod.alert.powergrip_attached_nobattery
+    "Powersteps attached": "\"Тяжёлая походка\" установлена.", // EN.json: mod.alert.powersteps_attached
+    "Powersteps attached  - insert a battery to power": "\"Тяжёлая походка\" установлена. Не забудь вставить батарейку.", // EN.json: mod.alert.powersteps_attached_nobattery
+    "prion <stage 0-3> [player]": "Команнда введена не полностью\n \"prion < 0-3 > [ player ]\"", // EN.json: mod.alert.prion_player
+    "Prion stage {0}.": "Стадия прионной болезни: {0}.", // EN.json: mod.alert.prion_stage
+    "Prions cleared.": "Прионы очищены.", // EN.json: mod.alert.prions_cleared
+    "Prosthetic eye removed": "Протез глаза удалён.", // EN.json: mod.alert.prosthetic_eye_removed
+    "Prosthetic removed": "Протез удалён.", // EN.json: mod.alert.prosthetic_removed
+    "Prosthetic was damaged  - broke apart": "Протез был повреждён и развалился.", // EN.json: mod.alert.prosthetic_was_damaged_broke_apart
+    "Recipe scanned: {0}": "Рецепт просканирован: {0}", // EN.json: mod.alert.recipe_scanned
+    "Regeneration: charge too low — needs at least 1% (recharge with the RTG)": "Регенерация: заряд слишком низкий — нужно минимум 1% (перезаряди с помощью РТ Генератора)", // EN.json: mod.alert.regeneration_charge_too_low_needs_at
+    "Regeneration: depleted": "Регенерация: исчерпана", // EN.json: mod.alert.regeneration_depleted
+    "The relic is still recovering — one more layer": "Реликвия ещё восстанавливается — остался один слой.", // EN.json: mod.alert.relic_recovering_one
+    "The relic is still recovering — two more layers": "Реликвия ещё восстанавливается — осталось два слоя.", // EN.json: mod.alert.relic_recovering_two
+    "RTG: everything charged": "РТ Генератор: всё заряжено", // EN.json: mod.alert.rtg_everything_charged
+    "RTG: nothing to charge": "РТ Генератор: заряжать нечего", // EN.json: mod.alert.rtg_nothing_to_charge
+    "Sandivistian is cooling down": "Сандевистан на перезарядке.", // EN.json: mod.alert.sandivistian_is_cooling_down
+    "Scan interrupted.": "Сканирование прервано.", // EN.json: mod.alert.scan_interrupted
+    "Schematic acquired: Cerebral Extractor": "Получена схема: Церебральный экстрактор", // EN.json: mod.alert.schematic_acquired_cerebral_extractor
+    "Something heard that.": "Кто-то это услышал.", // EN.json: mod.alert.something_heard_that
+    "Steady Hand attached": "\"Твёрдая рука\" установлена.", // EN.json: mod.alert.steadyhand_attached
+    "Steady Hand attached  - insert a battery to power": "\"Твёрдая рука\" установлена. Не забудь вставить батарейку.", // EN.json: mod.alert.steadyhand_attached_nobattery
+    "Steve Jobs says NO to slow mo in multiplayer": "Стив Джобс говорит НЕТ замедлению времени в мультиплеере.", // EN.json: mod.alert.steve_jobs_says_no_to_slow
+    "Temperature Stabiliser: charge too low — needs at least 1% (recharge with the RTG)": "Стабилизатор температуры: заряд слишком низкий — нужно минимум 1% (перезаряди с помощью РТ Генератора)", // EN.json: mod.alert.temperature_stabiliser_charge_too_low_needs
+    "Temperature Stabiliser: depleted": "Стабилизатор температуры: разряжен", // EN.json: mod.alert.temperature_stabiliser_depleted
+    "The machine god keeps what you know.": "Меха-Бог хранит то, что ты знаешь.", // EN.json: mod.alert.the_machine_god_keeps_what_you
+    "The prions are cured.": "Прионы устранены.", // EN.json: mod.alert.the_prions_are_cured
+    "The prosthetic eye is in the way.": "Протез глаза мешает.", // EN.json: mod.alert.the_prosthetic_eye_is_in_the
+    "The relic chip crumbles to dust as it calls out": "Реликтовый чип рассыпается в прах, подав сигнал.", // EN.json: mod.alert.the_relic_chip_crumbles_to_dust
+    "The relic won't answer here (multiplayer)": "Реликвия здесь не отзывается (мультиплеер).", // EN.json: mod.alert.the_relic_won_t_answer_here
+    "The reliquary falls silent and crumbles.": "Реликварий затихает и рассыпается.", // EN.json: mod.alert.the_reliquary_falls_silent_and_crumbles
+    "The reliquary opens.": "Реликварий открывается.", // EN.json: mod.alert.the_reliquary_opens
+    "The reservoir has refined.": "Содержимое резервуара переработано.", // EN.json: mod.alert.the_reservoir_has_refined
+    "The reservoir is already refined.": "Содержимое резервуара уже переработано.", // EN.json: mod.alert.the_reservoir_is_already_refined
+    "The reservoir is full.": "Резервуар полон.", // EN.json: mod.alert.the_reservoir_is_full
+    "There's no room for anything to land here": "Здесь нет места, куда что-либо могло бы упасть.", // EN.json: mod.alert.there_s_no_room_for_anything
+    "There's nothing left in this one.": "В этом ничего не осталось.", // EN.json: mod.alert.there_s_nothing_left_in_this
+    "There's nothing refined in the reservoir.": "В резервуаре нет переработанного содержимого.", // EN.json: mod.alert.there_s_nothing_refined_in_the
+    "This limb is already a prosthetic": "Эта конечность уже протезирована.", // EN.json: mod.alert.this_limb_is_already_a_prosthetic
+    "This prosthetic can't use tools": "Этот протез не может использовать инструменты.", // EN.json: mod.alert.this_prosthetic_can_t_use_tools
+    "This prosthetic is for arms": "Этот протез для рук.", // EN.json: mod.alert.this_prosthetic_is_for_arms
+    "This prosthetic is for legs": "Этот протез для ног.", // EN.json: mod.alert.this_prosthetic_is_for_legs
+    "Too damaged to safely remove  - fix it first": "Протез слишком повреждён для безопасного удаления.", // EN.json: mod.alert.too_damaged_to_safely_remove_fix
+    "Too far to reach.": "Слишком далеко, не дотянуться.", // EN.json: mod.alert.too_far_to_reach
+    "Torso augment slot opened": "Гнездо для имплантов на груди вырезано", // EN.json: mod.alert.torso_augment_slot_opened
+    "Torso augments go on the torso": "Импланты для груди устанавливаются на грудь", // EN.json: mod.alert.torso_augments_go_on_the_torso
+    "Torso is full (3 augment slots)": "Грудь заполнена (3 гнезда для имплантов)", // EN.json: mod.alert.torso_is_full_3_augment_slots
+    "Treadmill attached": "\"Гриндер\" установлен.", // EN.json: mod.alert.treadmill_attached
+    "Treadmill attached  - insert a battery to charge": "\"Гриндер\" установлен. Не забудь вставить батарейку.", // EN.json: mod.alert.treadmill_attached_nobattery
+    "Treadmill battery full": "\"Гриндер\": батарея полностью заряжена.", // EN.json: mod.alert.treadmill_battery_full
+    "Use a wrench to take off a prosthetic": "Для снятия протеза используй гаечный ключ.", // EN.json: mod.alert.use_a_wrench_to_take_off
+    "...what have I done.": "...что я наделал.", // EN.json: mod.alert.what_have_i_done
+    "Wooden prosthetic  - biochem heals it, a wrench takes it off": "Биохимическая жидкость чинит деревянный протез. Снимается с помощью гаечного ключа.", // EN.json: mod.alert.wooden_prosthetic_biochem_heals_it_a
+    "{0} attached": "{0} установлен.", // EN.json: mod.alert.x_attached
+    "{0} attached  - insert a battery to power": "{0} установлен. Не забудь вставить батарейку.", // EN.json: mod.alert.x_attached_nobattery
+    "You cant hold this with a hook, you can only hold containers on a hook": "Крюком можно держать только контейнеры.", // EN.json: mod.alert.you_cant_hold_this_with_a
+    "You lower it.": "Ты опускаешь его.", // EN.json: mod.alert.you_lower_it
+    "You put the probe in yourself.": "Ты вводишь зонд себе.", // EN.json: mod.alert.you_put_the_probe_in_yourself
+    "<b>And you</b>  —  for taking your time and installing my mod, hope you enjoy :)  If you have any feedback, bug reports, or suggestions, I would love to hear them.": "<b>И ты</b>  —  за то, что потратил время и установил мой мод. Надеюсь, тебе понравится :)  Если у тебя есть отзывы, сообщения об ошибках или предложения, я с радостью их выслушаю.", // EN.json: mod.credits.and_you
+    "spritework": "работа со спрайтами", // EN.json: mod.credits.artik1304
+    "Scrap prosthetic sprites, ui and minigames.": "Спрайты протезов из металлолома, интерфейс и мини-игры.", // EN.json: mod.credits.d3f1anc3
+    "scroll to read more  ·  press Esc, or click outside, to close": "прокрути, чтобы читать дальше  ·  нажми Esc или кликни за окно, чтобы закрыть", // EN.json: mod.credits.hint
+    "Many in game and ui sprites, also the welding sprites, never gona add neon nails bro": "Множество внутриигровых и интерфейсных спрайтов, а также спрайты сварки. Неоновые ногти никогда не добавлю, бро.", // EN.json: mod.credits.hpdz
+    "Wooden sprites for Minigames": "Деревянные спрайты для мини-игр", // EN.json: mod.credits.il_disabile
+    "Made CUCoreLib, Literally Furry Da Vinci. Check out his Custom Structures its awesome.": "Создал CUCoreLib, буквально мохнатый да Винчи. Загляни в его Custom Structures — это потрясающе.", // EN.json: mod.credits.jimmyking
+    "cool temperature moodle sprite, welding goggles": "крутой спрайт температурного статуса, сварочные очки", // EN.json: mod.credits.nullrot
+    "bro carried us in Cyberstan": "бро вытащил нас в Киберстане", // EN.json: mod.credits.orsoniks
+    "for making RshLib and more awesome mods, check out New Firearms": "за создание RshLib и других крутых модов, загляни в New Firearms", // EN.json: mod.credits.rushellxyz
+    "singlehandedly finds most bugs I fix": "в одиночку находит большинство багов, которые я исправляю", // EN.json: mod.credits.themagicdragon7
+    "CREDITS": "АВТОРЫ", // EN.json: mod.credits.title
+    "Chinese (zh-CN) translation": "Китайский перевод (zh-CN) \n<b>RMT</b> — Русский перевод (ru-RU)", // EN.json: mod.credits.yingye
+    "Good": "Хорошо", // EN.json: mod.deus.corpse_good
+    "i am not weak": "я не слаб", // EN.json: mod.deus.defy_1
+    "i will not give up": "я не сдамся", // EN.json: mod.deus.defy_2
+    "I will defy mutant instict": "Я пойду против мутантского инстинкта", // EN.json: mod.deus.defy_3
+    "this weak body will not break me": "это слабое тело меня не сломает", // EN.json: mod.deus.defy_4
+    "I will cease my existance when I will be the last mutant alive": "Я прекращу своё существование, когда останусь последним живым мутантом", // EN.json: mod.deus.defy_5
+    "Mutant is dead as the Machine Spirit wills it": "Мутант мёртв, как того желает Дух Машины", // EN.json: mod.deus.kill_1
+    "A cleaner world is a better world": "Чистый мир — лучший мир", // EN.json: mod.deus.kill_2
+    "Mutant kind deserves no salvation": "Мутантам нет спасения", // EN.json: mod.deus.kill_3
+    "As long as I live all mutants will die": "Пока я жив, все мутанты умрут", // EN.json: mod.deus.kill_4
+    "Filth": "Мерзость", // EN.json: mod.deus.kill_filth
+    "blood terminal": "биотерминал", // EN.json: mod.hack.blood_terminal
+    "keypad": "кодовая панель", // EN.json: mod.hack.keypad
+    "lock": "замок", // EN.json: mod.hack.lock
+    "scrap eater": "пожиратель металлолома", // EN.json: mod.hack.scrap_eater
+    "back arm": "плечо", // EN.json: mod.limb.back_arm
+    "back leg": "бедро", // EN.json: mod.limb.back_leg
+    "front arm": "предплечье", // EN.json: mod.limb.front_arm
+    "front leg": "голень", // EN.json: mod.limb.front_leg
+    "PROSTHETICS MOD": "МОД \"PROSTHETICS\"", // EN.json: mod.menu.button
+    "UPDATE AVAILABLE": "ДОСТУПНО ОБНОВЛЕНИЕ", // EN.json: mod.menu.button_update
+    "Checking for updates…": "Проверка обновлений…", // EN.json: mod.menu.checking
+    "Close": "Закрыть", // EN.json: mod.menu.close
+    "Installed: v{0}": "Установлено: v{0}", // EN.json: mod.menu.installed
+    "New version available: v{0}": "Доступна новая версия: v{0}", // EN.json: mod.menu.new_version
+    "Prosthetics Mod": "Prosthetics", // EN.json: mod.menu.title
+    "Could not reach update server.\n({0})": "Не удалось связаться с сервером обновлений.\n({0})", // EN.json: mod.menu.unreachable
+    "UP TO DATE": "ВЕРСИЯ АКТУАЛЬНА", // EN.json: mod.menu.up_to_date
+    "UPDATE": "ОБНОВИТЬ", // EN.json: mod.menu.update
+    "prosthetics v{0} powered by CUCoreLib": "Prosthetics v{0} на базе CUCoreLib", // EN.json: mod.menu.watermark
+    "Insert the eye": "Вставь глаз", // EN.json: mod.minigame.insert_the_eye
+    "<color=#ff1100>{0}: -{1:0}% strike power</color>": "<color=#ff1100>{0}: -{1:0}% к силе ударов</color>", // EN.json: mod.moodle.damaged_arm_line
+    "The internals of the prosthetic arm are damaged — strikes land weaker until the its repaired.": "Внутренности протеза руки повреждены. Удары будут слабее, пока ты их не починишь.", // EN.json: mod.moodle.damaged_arms_dsc
+    "Prion Disease - Advanced": "Прионная болезнь - запущенная стадия", // EN.json: mod.moodle.prion_advanced
+    "The damage is spreading. Your hands fail you.": "Повреждение распространяется. Руки тебя подводят.", // EN.json: mod.moodle.prion_advanced_dsc
+    "Prion Disease - Early": "Прионная болезнь — ранняя стадия", // EN.json: mod.moodle.prion_early
+    "Your brain is becoming lighter": "Твой мозг становится легче", // EN.json: mod.moodle.prion_early_dsc
+    "Prion Disease - Severe": "Прионная болезнь - тяжелая форма", // EN.json: mod.moodle.prion_severe
+    "Your brain is disolving completely. It degrades fast, your hands are shaking, and your memory is getting erased.": "Твой мозг полностью растворяется. Он стремительно деградирует, руки дрожат, а память стирается.", // EN.json: mod.moodle.prion_severe_dsc
+    "speed": "к скорости", // EN.json: mod.moodle.speed
+    "strike power": "к силе ударов", // EN.json: mod.moodle.strike_power
+    "Waterlogged prosthetic arms": "Промокшие протезы рук", // EN.json: mod.moodle.wet_arms
+    "Damaged prosthetic shell leaves the arm insideds unprotected from outside hazards — water is getting in and the its malfunctioning. Strikes land weaker until dried off or the shell is patched up.": "Повреждённый корпус протеза оставляет внутренности руки незащищёнными от внешних воздействий — внутрь попадает вода, и они выходят из строя. Удары становятся слабее, пока протез не высохнет или пока ты не залатаешь корпус.", // EN.json: mod.moodle.wet_arms_dsc
+    "Waterlogged prosthetic legs": "Промокшие протезы ног", // EN.json: mod.moodle.wet_legs
+    "Damaged prosthetic shell leaves the leg insideds unprotected from outside hazards — water is getting in and the its malfunctioning. Legs move slower until dried off or the shell is patched up.": "Повреждённый корпус протеза оставляет внутренности ноги незащищёнными от внешних воздействий — внутрь попадает вода, и они выходят из строя. Ноги двигаются медленнее, пока протез не высохнет или пока ты не залатаешь корпус.", // EN.json: mod.moodle.wet_legs_dsc
+    "<color=#ff1100>{0}: -{1:0}% {2}</color>": "<color=#ff1100>{0}: -{1:0}% {2}</color>", // EN.json: mod.moodle.wet_line
+    "<color=#fc037b>No amount of study will make sense of this. Only if I had something to scan this with, or a machine to decipher it.</color>": "<color=#fc037b>Сколько ни изучай, смысла не понять. Вот если бы у меня было чем это просканировать или машина, чтобы расшифровать.</color>", // EN.json: mod.pandora.box_unreadable
+    "I can feel something calling to me.... am I alone here?": "Я чувствую, что что-то зовёт меня.... Я здесь один?", // EN.json: mod.pandora.capsule_near
+    "Dune... sme-llsss... magicc!": "Дюн... чу-уетт... маги-ию!", // EN.json: mod.pandora.capsule_near_dune
+    "<color=#7a7a7a>Charge {0}/{1} - dormant, it might stir deeper ({2} more loops)</color>": "<color=#7a7a7a>Заряд {0}/{1} — спит, возможно, проснётся глубже (ещё циклов: {2})</color>", // EN.json: mod.pandora.charge_dormant
+    "<color=#7a7a7a>Charge {0}/{1} - dormant, it might stir deeper ({2} more loop)</color>": "<color=#7a7a7a>Заряд {0}/{1} — спит, возможно, проснётся глубже (ещё {2} цикл)</color>", // EN.json: mod.pandora.charge_dormant_one
+    "<color=#07ded7>Charge {0}/{1} - it hums faintly</color>": "<color=#07ded7>Заряд {0}/{1} — слабо гудит</color>", // EN.json: mod.pandora.charge_humming
+    "Enter your leader's number.": "Введи номер своего лидера.", // EN.json: mod.pandora.keypad_leader
+    "Enter your number.": "Введи свой номер.", // EN.json: mod.pandora.keypad_self
+    "I hear a big structure nearby, I should check it out.": "Я слышу рядом что-то большое, надо проверить.", // EN.json: mod.pandora.servitor_near
+    "Dune hearr biggg metal box": "Дюн слы-шит бо-ольш-шую жел-езну ко-робку", // EN.json: mod.pandora.servitor_near_dune
+    "It's uncharged... maybe if I try using it deeper it will work.": "Он не заряжен... может, глубже он заработает, если попробовать.", // EN.json: mod.pandora.uncharged
+    "Something not exactly alive is calling to me in the jungle.": "Что-то не совсем живое зовёт меня в джунглях.", // EN.json: mod.pandora.vision
+    "Dune sees-ss comp-uterrrr frie-nd in gr--eeen place??": "Дюн ви-идит желе-езного дру-уга в зелё-оном ме-есте??", // EN.json: mod.pandora.vision_dune
+    "{0} is augmented, prosthetic maintenance mode available.": "{0} имеет импланты, доступен режим обслуживания протезов.", // EN.json: mod.servitor.augmented_1
+    "Cc-ompp-uter? Fff-riendd?": "Желе-ез-ный? Дру-уууг?", // EN.json: mod.servitor.dune_react
+    "My sole purpose is to serve. I cannot serve. Cannot continue. Error!": "Моя единственная цель — служить. Я не могу служить. Не могу продолжать. Ошибка!", // EN.json: mod.servitor.empty_1
+    "I need... restoration.": "Мне нужно... восстановление.", // EN.json: mod.servitor.empty_2
+    "Systems failure. Why does it hurt? Help. Help. Help.": "Отказ систем. Почему так больно? Помоги. Помоги. Помоги.", // EN.json: mod.servitor.empty_3
+    "Reserves: empty. Purpose: void.": "Запасы: пусты. Цель: пустота.", // EN.json: mod.servitor.empty_4
+    "God why have you forsaken me?": "Боже, почему ты меня оставил?", // EN.json: mod.servitor.empty_5
+    "I HAVE NO PURPOSE, NO PURPOSE, NO PURPOSE, NO PURPOSE!": "У МЕНЯ НЕТ ЦЕЛИ, НЕТ ЦЕЛИ, НЕТ ЦЕЛИ, НЕТ ЦЕЛИ!", // EN.json: mod.servitor.empty_6
+    "{0} is injured, approach for medical aid.": "{0}: обнаружены повреждения, подойди за медицинской помощью.", // EN.json: mod.servitor.hurt_1
+    "Your body is in need of healing. May I be permitted?": "Твоему телу требуется лечение. Позволишь?", // EN.json: mod.servitor.hurt_2
+    "Hmmm... You are a mess...": "Хммм... Ты в плачевном состоянии...", // EN.json: mod.servitor.hurt_3
+    "I cannot dream. I know only waking nightmare.": "Я не умею видеть сны. Я знаю лишь кошмар наяву.", // EN.json: mod.servitor.hurt_4
+    "You are not a fit specimen. Amending.": "Ты не годный образец. Исправляю.", // EN.json: mod.servitor.hurt_5
+    "Analysis: less than optimal.": "Анализ: ниже оптимального.", // EN.json: mod.servitor.hurt_6
+    "{0}, state my task. I'm ready to serve.": "{0}, назови мою задачу. Я готов служить.", // EN.json: mod.servitor.idle_1
+    "Can you take me with you? Please.. I am so lonely.": "Ты можешь взять меня с собой? Пожалуйста... Мне так одиноко.", // EN.json: mod.servitor.idle_2
+    "I am not as functional as I was, I feel myself falling appart": "Я уже не так исправен, как раньше, я чувствую, как разваливаюсь", // EN.json: mod.servitor.idle_3
+    "Do you seek to stop pain or life? I can grant mercy if so desired": "Ты хочешь прекратить боль или жизнь? Я могу даровать милосердие, если пожелаешь", // EN.json: mod.servitor.idle_4
+    "I offer mercy or prolonged suffering, according to your desire.": "Я предлагаю милосердие или затяжные страдания — по твоему желанию.", // EN.json: mod.servitor.idle_5
+    "Hello! How was your da... nevermind.": "Привет! Как прошёл твой де... неважно.", // EN.json: mod.servitor.react_1
+    "Why do they hate us?": "Почему они нас ненавидят?", // EN.json: mod.servitor.react_2
+    "It smells worse than a corpse": "Пахнет хуже трупа", // EN.json: mod.servitor.react_3
+    "...Maybe dying ain't so bad.": "...Может, умирать не так уж и плохо.", // EN.json: mod.servitor.react_4
+    "There's a relic capsule in the next region, go deeper and find it.": "В следующей области есть реликтовая капсула, спустись глубже и найди её.", // EN.json: mod.servitor.relic_hint
+    "I'm ready to proceed with improving your chances of attaining purpose. Let me install the chip, and proclaim ourselves as parts of the holy prophecy.": "Я готов улучшить твои шансы обрести цель. Позволь мне установить чип, и мы провозгласим себя частью священного пророчества.", // EN.json: mod.servitor.relic_ready
+    "The holy reliquary is in close vicinity. Give it to me, and I will grant you salvation.": "Священный реликварий совсем рядом. Отдай его мне, и я дарую тебе спасение.", // EN.json: mod.servitor.reliquary
+    "Alternative main menu (warning: spooky)": "Альтернативное главное меню (осторожно: жутковато)", // EN.json: mod.settings.alt_menu
+    "Credits": "Авторы", // EN.json: mod.settings.credits
+    "Mod Gameplay Sounds": "Игровые звуки мода", // EN.json: mod.settings.gameplay_sounds
+    "Prosthetics Mod  v{0}": "Мод \"Prosthetics\" v{0}", // EN.json: mod.settings.header
+    "Hotbar position": "Положение хотбара", // EN.json: mod.settings.hotbar_position
+    "Hotbar position (fallback)": "Положение хотбара (запасное)", // EN.json: mod.settings.hotbar_position_fallback
+    "Hotbar: use numeric keypad keys": "Использовать numpad для хотбара", // EN.json: mod.settings.keypad
+    "NEW VERSION: v{0}": "НОВАЯ ВЕРСИЯ: v{0}", // EN.json: mod.settings.new_version
+    "Press a key...": "Нажми клавишу...", // EN.json: mod.settings.press_key
+    "Reset": "Сбросить", // EN.json: mod.settings.reset
+    "Reset hotbar keybinds": "Сбросить клавиши хотбара", // EN.json: mod.settings.reset_hotbar
+    "Mod UI Sounds": "Звуки интерфейса мода", // EN.json: mod.settings.ui_sounds
+    "Could not reach update server": "Не удалось связаться с сервером обновлений", // EN.json: mod.settings.unreachable
+    "Weld Flash: black instead of white": "Черная вспышка сварки", // EN.json: mod.settings.weld_black
+    "Weld Flash Brightness": "Яркость вспышки сварки", // EN.json: mod.settings.weld_brightness
+    "my ...eeth hurt!": "мои... зу-убы бо-олят!", // EN.json: mod.speech.dune_teeth_hurt
+    "That tastes like poo": "На вкус как дерьмо", // EN.json: mod.speech.tastes_like_poo
+    "CONFIRM": "ПОДТВЕРДИТЬ", // EN.json: mod.surgery.confirm
+    "HEAL — {0}/{1} selected": "ЛЕЧЕНИЕ — выбрано {0}/{1}", // EN.json: mod.surgery.heal_header
+    "INVENTORY": "ИНВЕНТАРЬ", // EN.json: mod.surgery.inventory
+    "no batt": "нет бат.", // EN.json: mod.surgery.no_battery
+    "OPERATIONS LEFT: {0}": "ОСТАЛОСЬ ОПЕРАЦИЙ: {0}", // EN.json: mod.surgery.operations_left
+    "RECHARGE — all augments": "ЗАРЯДКА — все импланты", // EN.json: mod.surgery.recharge_header
+    "REPAIR — all prosthetics": "РЕМОНТ — все протезы", // EN.json: mod.surgery.repair_header
+    "SCAN": "СКАН", // EN.json: mod.surgery.scan_button
+    "Click an item to place it": "Кликни по предмету, чтобы положить его", // EN.json: mod.surgery.scan_click_item
+    "SCAN — place an item in the scanner": "СКАН — положи предмет в сканер", // EN.json: mod.surgery.scan_place
+    "SCAN — press SCAN": "СКАН — нажми кнопку \"СКАН\"", // EN.json: mod.surgery.scan_press
+    "SCAN — scanning…": "СКАН — сканирование…", // EN.json: mod.surgery.scan_scanning
+    "SCANNER": "СКАНЕР", // EN.json: mod.surgery.scanner
+    "Heal": "Лечение", // EN.json: mod.surgery.tab_heal
+    "Recharge": "Зарядка", // EN.json: mod.surgery.tab_recharge
+    "Repair": "Ремонт", // EN.json: mod.surgery.tab_repair
+    "Scan": "Скан", // EN.json: mod.surgery.tab_scan
+    "Upgrade": "Улучшение", // EN.json: mod.surgery.tab_upgrade
+    "UPGRADE — no prosthetics in inventory": "УЛУЧШЕНИЕ — в инвентаре нет протезов", // EN.json: mod.surgery.upgrade_none
+    "UPGRADE — pick a prosthetic": "УЛУЧШЕНИЕ — выбери протез", // EN.json: mod.surgery.upgrade_pick
+    "UPGRADE — click where to install": "УЛУЧШЕНИЕ — кликни, куда установить", // EN.json: mod.surgery.upgrade_place
+    "UPGRADE — {0} queued · click one to cancel, or CONFIRM": "УЛУЧШЕНИЕ — в очереди: {0} · кликни по одному, чтобы отменить, или ПОДТВЕРДИ", // EN.json: mod.surgery.upgrade_queued
+    "⚠  WELDING FLASH — protect your eyes (goggles / prosthetic eye)": "⚠  ВСПЫШКА СВАРКИ — защити глаза (очки / протез глаза)", // EN.json: mod.surgery.weld_warning
+    "CCC-omputer Fri--end?? Comput-er tastes bad-dd......": "Желе-езззнныый друууг? Желе-зо на вк-ус плооххоооо...", // EN.json: mod.trader.dune_computer
+    "Fri-endd has stro-ngg tee-eth. Dune like-ss stro--ng frien-d-d!": "Др-уг имеет сильн-ые зубы. Дюне нра-вится сильн-ый дру-уг!", // EN.json: mod.trader.dune_jaw
+    "Frien-ddd! Frien-dd has little meat, saddd": "Др-у-уг! Ма-ало мя-са, груст-но", // EN.json: mod.trader.dune_little_meat
+    "Impressive eye tech, where did you get it?": "Впечатляющая технология глаза, откуда ты её взял?", // EN.json: mod.trader.milky_eyes
+    "A power reactor in your chest, may I take a look?": "У тебя в груди стоит мощный реактор? Я могу взглянуть?", // EN.json: mod.trader.milky_rtg
+    "I guess you are the smartest of your kind, which doesn't say a lot": "Полагаю, ты самый умный из своих сородичей. Впрочем, это не достижение.", // EN.json: mod.trader.milky_scrap
+    "You do look like a fool, amusing": "Ты выглядишь как идиот, забавно.", // EN.json: mod.trader.milky_wood
+    "You scared me, knock next time.": "Ты меня напугал. В следующий раз стучись.", // EN.json: mod.trader.scared
+    "WHAT ARE YOU?": "ЧТО ТЫ ТАКОЕ?", // EN.json: mod.trader.shock
+    "How awfull it must be for you, You know what? I can spare one item for you, pick any": "Должно быть, тебе ужасно тяжело. Знаешь что? Забирай одну вещь. Любую.", // EN.json: mod.trader.wood_full
+    "I'm sorry you have to go further like this, I'll give you a discount though": "Мне жаль, что тебе приходится продолжать путь... таким. Я сделаю тебе скидку.", // EN.json: mod.trader.wood_some
+    "AUG INTERFACE": "ИНТЕРФЕЙС ИМПЛАНТОВ", // EN.json: mod.ui.aug_interface
+    "EJECT": "ИЗВЛЕЧЬ", // EN.json: mod.ui.eject
+    "Press any key to bind this hotbar slot\n\n<size=65%>Esc to cancel</size>": "Нажми любую клавишу, чтобы назначить её на этот слот хотбара\n\n<size=65%>Esc — отмена</size>", // EN.json: mod.ui.hotbar_bind_prompt
+    "-- insert battery --": "-- вставь батарею --", // EN.json: mod.ui.insert_battery
+    "LOCKED": "ЗАБЛОКИРОВАНО", // EN.json: mod.ui.locked
+    "no battery": "нет батареи", // EN.json: mod.ui.no_battery
+    "Prosthetic Eye": "Протез глаза", // EN.json: mod.ui.prosthetic_eye
+    "AUGMENT": "ИМПЛАНТ", // EN.json: mod.ui.section_augment
+    "LEFT ARM AUGMENT": "ИМПЛАНТ ЛЕВОЙ РУКИ", // EN.json: mod.ui.section_bio_left_arm
+    "LEFT LEG AUGMENT": "ИМПЛАНТ ЛЕВОЙ НОГИ", // EN.json: mod.ui.section_bio_left_leg
+    "RIGHT ARM AUGMENT": "ИМПЛАНТ ПРАВОЙ РУКИ", // EN.json: mod.ui.section_bio_right_arm
+    "RIGHT LEG AUGMENT": "ИМПЛАНТ ПРАВОЙ НОГИ", // EN.json: mod.ui.section_bio_right_leg
+    "* BRAIN CHIP": "* ЧИП МОЗГА", // EN.json: mod.ui.section_brain_chip
+    "* COPPER JAW": "* МЕДНАЯ ЧЕЛЮСТЬ", // EN.json: mod.ui.section_copper_jaw
+    "* EYE SOCKETS": "* ГЛАЗНИЦЫ", // EN.json: mod.ui.section_eye_sockets
+    "* SCRAP ARM": "* РУКА ИЗ МЕТАЛЛОЛОМА", // EN.json: mod.ui.section_scrap_arm
+    "* SCRAP LEG": "* НОГА ИЗ МЕТАЛЛОЛОМА", // EN.json: mod.ui.section_scrap_leg
+    "* TITANIUM ARM": "* ТИТАНОВАЯ РУКА", // EN.json: mod.ui.section_titanium_arm
+    "* TITANIUM LEG": "* ТИТАНОВАЯ НОГА", // EN.json: mod.ui.section_titanium_leg
+    "* TORSO AUGMENT": "* ИМПЛАНТ ГРУДИ", // EN.json: mod.ui.section_torso_augment
+    "* WOOD ARM": "* ДЕРЕВЯННАЯ РУКА", // EN.json: mod.ui.section_wood_arm
+    "* WOOD LEG": "* ДЕРЕВЯННАЯ НОГА", // EN.json: mod.ui.section_wood_leg
+    "-- empty --": "-- пусто --" // EN.json: mod.ui.slot_empty
+  },
+  "hardcoded": {
+    "\n<color=#4cff66>Recipe scanned</color>": "\n<color=#4cff66>Рецепт просканирован</color>", // из: SurgeryUIView.TickScan
+    "\nIdentified": "\nИдентифицировано", // из: SurgeryUIView.TickScan
+    " (unavailable)": " (недоступно)", // из: ProstheticsSettingsTab.BuildFloatSliderRow, ProstheticsSettingsTab.BuildBoolRow, ProstheticsSettingsTab.BuildButtonRow
+    "Bottom": "Снизу", // из: ProstheticsSettingsTab.BuildHotbarDropdownRow, NexusUpdater.BuildPopup
+    "Left": "Слева", // из: ProstheticsSettingsTab.BuildHotbarDropdownRow, NexusUpdater.BuildPopup
+    "Operate": "Оперировать", // из: SurgeryMachine.ConfigureInstance
+    "Right": "Справа", // из: ProstheticsSettingsTab.BuildHotbarDropdownRow, NexusUpdater.BuildPopup
+    "Shell: {0}\nInnards: {1}": "Корпус: {0}\nНачинка: {1}", // из: ProstheticWoundView.Refresh
+    "Top": "Сверху", // из: ProstheticsSettingsTab.BuildHotbarDropdownRow, NexusUpdater.BuildPopup
+    "Unlock": "Открыть" // из: PandoraCapsule.ConfigureInstance, NeuromodCrate.ConfigureCrateInstance, AugmentCrate.ConfigureCrateInstance
+  },
+  "hooks": [
+    {
+      "method": "ModLocale:T",
+      "result": true
+    }
+  ]
+}

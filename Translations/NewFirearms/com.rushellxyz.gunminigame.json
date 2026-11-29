@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "mod": "com.rushellxyz.gunminigame",
+  "name": "Gun Minigame",
+  "authors": "Floydba",
+  "locale": {
+    "other": {
+      "gamesetgunminigame.togglewindow": "Переключить окно мини-игры с оружием", // Toggle gun minigame window
+      "gamesetgunminigame.togglewindowdsc": "Открыть или закрыть окно мини-игры с оружием.", // Open or close the gun minigame window.
+      "gamesetgunminigame.useminigame": "Мини-игра с огнестрелом", // Gun minigame
+      "gamesetgunminigame.useminigamedsc": "Использовать мини-игру с огнестрелом?", // Use minigame for gun handling?
+      "gamesetmarksmanrack": "Марксман: руководить затвором", // Marksman: operate bolt
+      "gamesetmarksmanrackdsc": "Управлять затвором оружия, используя навык Марксман.", // Operate the held gun's bolt using marksman handling.
+      "gamesetmarksmanunload": "Марксман: извлечь магазин", // Marksman: eject magazine
+      "gamesetmarksmanunloaddsc": "Извлечь магазин из удерживаемого оружия, используя навык Марксман.", // Remove the held gun's magazine using marksman handling.
+      "gunminigame.command.coordinate.description": "Переключает отображение координат мыши в единицах JSON для мини-игры со стрельбой.", // Toggle mouse coordinates in gun-minigame JSON units.
+      "gunminigame.command.coordinate.disabled": "Координаты мыши в мини-игре со стрельбой отключены.", // Gun minigame mouse coordinates disabled.
+      "gunminigame.command.coordinate.enabled": "Координаты мыши для мини-игры со стрельбой включены.", // Gun minigame mouse coordinates enabled.
+      "gunminigame.command.visualize.description": "Переключает отображение синих маркеров в заданных координатах мини-игры со стрельбой.", // Toggle blue markers at configured gun-minigame coordinates.
+      "gunminigame.command.visualize.disabled": "Маркеры координат в мини-игре со стрельбой отключены.", // Gun minigame coordinate markers disabled.
+      "gunminigame.command.visualize.enabled": "Маркеры координат в мини-игре со стрельбой включены.", // Gun minigame coordinate markers enabled.
+      "runsetgunminigame.alwaysmarksman": "Всегда Марксман", // Always marksman
+      "runsetgunminigame.alwaysmarksmandsc": "Всегда есть хоткеи на оружие" // Always have gun keybinds
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "format": 1,
+  "mod": "mfs.casualtiesunknown.scavsexmod",
+  "name": "Casualties After Dark",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "condom": "Презерватив", // Condom
+      "condomdsc": "Презерватив используется для исключения риска заболеваний, передающихся половым путем.", // A condom used to negate risk of STDs.
+      "estrogen": "Эстрадиол", // Estradiol
+      "estrogendsc": "Превращает тебя в девочку!", // Makes you into a girl!
+      "fleshlight": "Мужской \"фонарь\"", // Male fleshlight
+      "fleshlightdsc": "Гораздо удобнее, чем просто дрочить рукой. Будь осторожен, можно \"стереть\" до дыр ;)", // Much comfortable that just jerking off with your hand. Be careful - it can wear out
+      "lube": "Лубрикант?", // Lube?
+      "lubedsc": "Что это такое?", // What is this stuff...?
+      "sextoy": "Секс игрушка", // Sex Toy
+      "sextoydsc": "Секс игрушка.", // A sex toy.
+      "temp": "ОБЪЕКТ ЕЩЁ НЕ ГОТОВ", // TEMP/OBJECT IS NOT READY
+      "tempdsc": "ОБЪЕКТ ЕЩЁ НЕ ГОТОВ", // TEMP/OBJECT IS NOT READY
+      "testosterone": "Тестостерон", // Testosterone
+      "testosteronedsc": "Превращает тебя в мальчика!", // Makes you into a boy!
+      "vyagra": "Виагра", // Vyagra
+      "vyagradsc": "Рецепт для одной конкретной \"шаловливой\" части тела." // Prescription for a specific naughty bit.
+    },
+    "moodles": {
+      "bladder1": "Лёгкое побуждение", // Slight Urge
+      "bladder1dsc": "Ты чувствуешь лёгкое давление в мочевом пузыре. Потерпеть можно, но, возможно, скоро стоит сходить в туалет.", // You feel a slight pressure in your bladder. You can hold it, but you might want to go soon.
+      "bladder2": "Нужно в туалет", // Need to Pee
+      "bladder2dsc": "Твой мочевой пузырь заполнен наполовину. Это начинает немного отвлекать. Лучше найти место, где можно справить нужду.", // Your bladder is half full. It's getting a bit distracting. Better find a spot to relieve yourself.
+      "bladder3": "Почти полный мочевой пузырь", // Almost Full Bladder
+      "bladder3dsc": "Твой мочевой пузырь неприятно переполнен. Становится всё труднее сосредоточиться на чём-то другом.", // Your bladder is uncomfortably full. It's getting hard to focus on anything else.
+      "bladder4": "Вот-вот взорвешься!", // About to Burst
+      "bladder4dsc": "Твой мочевой пузырь совершенно полон! Ты на грани того, чтобы обмочиться. Срочно идите в туалет!", // Your bladder is completely full! You are on the verge of wetting yourself. Pee immediately!
+      "clarity": "Посторгазменное просветление", // Postnut Clarity
+      "claritydsc": "После оргазма, в голове стало немного яснее.", // You feel a little clearer after your release.
+      "evenhornier": "Возбуждённый", // Horny
+      "evenhornierdsc": "Из-за этой жары соображать трудно, а счастье падает.", // Can't think straight with all this heat, Unhappiness rising.
+      "hornier": "Крайне возбуждённый", // Extremely Aroused
+      "hornierdsc": "Тепла становится всё больше. Счастье медленно падает.", // Warmth is ever increasing. Unhappiness rising slowly.
+      "horniest": "В отчаянии", // Desperate
+      "horniestdsc": "Неприятно жарко. Счастье быстро падает, лучше поскорее что-нибудь с этим сделай.", // Unpleasantly hot. Unhappiness rising quickly, better do something about it soon.
+      "horny": "Возбуждённый", // Aroused
+      "hornydsc": "Жарковато — не слишком комфортно", // A little warm for comfort.
+      "pleasure1": "Приятно", // Pleasant
+      "pleasure1dsc": "Приятное ощущение. Ты чувствуешь удовлетворение, но не отказался бы и от добавки. <>%", // A pleasant feeling. You are getting satisfied, but could still enjoy more. <>%
+      "pleasure2": "Возбуждённый", // Aroused
+      "pleasure2dsc": "Тебе, кажется, достаточно. Эффект от дальнейшей стимуляции начинает ослабевать. <>%", // You feel full. The effect of further stimulation is starting to drop. <>%
+      "pleasure3": "Стимулирован", // Stimulated
+      "pleasure3dsc": "Сенсорная перегрузка. Ты перенасыщен, и дальнейшие действия приносят совсем мало радости. <>%", // Sensory overload. You are oversaturated, and further actions bring very little joy. <>%
+      "pleasure4": "Перегружен", // Overwhelmed
+      "pleasure4dsc": "С тебя уже более чем достаточно. Продолжать сейчас - значит скорее страдать, чем получать удовольствие. <>%", // You've had more than enough. Continuing now feels like a chore rather than pleasure. <>%
+      "pleasure5": "В восторге", // Ecstatic
+      "pleasure5dsc": "Полное сенсорное выгорание. Ты перенасыщен до предела и больше не в силах что-либо воспринимать. <>%", // Absolute sensory burnout. You are completely saturated and can't take any more. <>%
+      "protection": "Защита", // Protection
+      "protectiondsc": "Защищен от ИППП!" // Protected against STDs!
+    },
+    "other": {
+      "Dick": "Член", // Dick
+      "DickShort": "Член", // Dick
+      "blowjob": "Минет", // Blowjob
+      "blowjobMinigameGuide": "Нажми на голову\nи начни перетаскивать её вверх-вниз", // Click on the head \n and start dragging it up and down
+      "blowjobdsc": "Предложи торговцу попробовать твой член - при условии, что твоя репутация достаточно высока. Это повышает уровень счастья и снижает уровень возбуждения.", // Invite trader to taste your dick as long as your reputation with them is high enough. Raises happiness and lowers Horniness.
+      "earFuckingMinigameGuide": "что это за пиздец?", // test
+      "earfuck": "В уши", // Ear Fuck
+      "earfuckdsc": "Засунь свой член торговцу в голову — и увидишь, как он начнет умолять быть поаккуратнее. Это повышает уровень счастья и снижает возбуждение. А если переусердствовать — можно и вовсе прикончить торговца.", // Stick your dick in trader head and watch how they gonna cry to be more gentle. Raises happiness and lowers Horniness. And also can kill trader if you are doing it violently
+      "fuck": "Секс", // Fuck
+      "fuckdsc": "Займись сексом с торговцем, если твоя репутация достаточно высока и он дает согласие. Это повышает уровень счастья и снижает уровень возбуждения.", // Have sex with the trader as long as your reputation with them is high enough and they consent. Raises happiness and lowers Horniness.
+      "gamesetbottomtype": "Варианты для низа", // Bottom Options
+      "gamesetbottomtypeBoth": "Оба", // Both
+      "gamesetbottomtypeDick": "Член", // Dick
+      "gamesetbottomtypeNone": "Нет", // None
+      "gamesetbottomtypePussy": "Киска", // Pussy
+      "gamesetbottomtypedsc": "Варианты для нижней части тела.", // Options for the Lower Half of the body.
+      "gamesetdebugcolliders": "Дебаг коллайдеры", // Debug Colliders
+      "gamesetdebugcollidersdsc": "Отрисовывает DebugColliders для тела.", // Draw DebugColliders for Body.
+      "gamesetdicktype": "Тип члена", // Dicktype
+      "gamesetdicktypeCanine": "Собачий", // Canine
+      "gamesetdicktypeEquine": "Лошадиный", // Equine
+      "gamesetdicktypeHumanoid": "Гуманоид", // Humanoid
+      "gamesetdicktypeTapered": "Сужающийся", // Tapered
+      "gamesetdicktypeBarbed": "С зазубринами", // Barbed
+      "gamesetdicktypeSpiked": "С шипами", // Spiked
+      "gamesetdicktypedsc": "Разновидности членов", // Types of dicks
+      "gamesetfunnystuff": "Веселые штуки", // Funny Stuff
+      "gamesetfunnystuffdsc": "Для веселья!", // For Funnies!
+      "gamesetgore": "Gore", // Gore
+      "gamesetgoredsc": "Переключает Gore контент (расчлененка).", // Allows gore related content.
+      "gamesetstds": "ИППП", // STDs
+      "gamesetstdsdsc": "Переключает возможность наличия ИППП (инфекций, передающихся половым путем).", // Allows STDs. (Sexually Transmitted Diseases)
+      "gamesettoptype": "Варианты для верха", // Top Options
+      "gamesettoptypeBreasts": "Грудь", // Breasts
+      "gamesettoptypeFlat": "Плоская грудь", // Flat
+      "gamesettoptypeNone": "Нет", // None
+      "gamesettoptypedsc": "Варианты для верхней части тела", // Options for the Upper Half of the body.
+      "gamesetwatersports": "Watersports", // Watersports
+      "gamesetwatersportsdsc": "Переключает Watersports контент (моча).", // Allows watersports content.
+      "hardness": "Стояк", // Hardness
+      "hardnessdsc": "Насколько тверд твой пенис. Если он достаточно тверд, уровень твоего возбуждения со временем будет расти, что в конечном итоге вызовет у тебя желание заняться мастурбацией или сексом с кем-либо.", // How hard your penis is. If you are hard enough, your horny level will rise overtime, eventually making you want to masturbate/have sex with someone
+      "honriness": "Возбуждение", // Horniness
+      "honrinessdsc": "Насколько сильно ты возбуждён. Не забывай почаще мастурбировать!", // How much horniness you have. Don't forget to masturbate more often!
+      "horniness": "Возбуждение", // Horniness
+      "horninessdsc": "Отражает сексуальное напряжение. Со временем или в результате \"разрядки\" оно уменьшается.", // Represents sexual tension. Decreases over time or through relief.
+      "masturbate": "Мастурбировать", // Masturbate
+      "masturbatedsc": "Сними напряжение; уменьшает возбуждение, дает опыт к стойкости. Быстро утомляет.", // Relieve yourself; Decreases horniness, gives RES experience. Tires you out quick.
+      "masturbationMinigameGuide": "Нажми на центральную часть пениса\nи начни перемещать его вверх-вниз (как в реальной жизни)", // Click on the center of the penis \n and start dragging it up and down (like in real life)
+      "runsetGore": "Gore", // Gore
+      "runsetGoredsc": "Переключает Gore контент (расчлененка).", // Allows gore related content.
+      "runsetSTDs": "ИППП", // STDs
+      "runsetSTDsdsc": "Переключает возможность наличия ИППП (инфекций, передающихся половым путем).", // Allows STDs. (Sexually Transmitted Diseases)
+      "status": "Статус", // Status
+      "tabsexmenu": "Секс", // Sex
+      "urinate": "Мочиться", // Urinate
+      "urinatedsc": "Помочись на землю. Образуются лужи мочи, которые растекаются в зависимости от того, сколько её у тебя в мочевом пузыре.", // Piss on the ground. Creates urine pools that spread based on how much you have in your bladder.
+      "freshurine": "Моча", // Urine
+      "freshurinedsc": "Это моча. Ужасно пахнет." // It's Urine. It smells horrible.
+    }
+  },
+  "text": {
+    "Status": "Статус",
+    "You are {0}.": "Ты {0}.", // из: UIManager.UpdateGenderUI
+    "Male": "мужчина",
+    "Female": "женщина",
+    "Intersex": "гермафродит",
+    "NonBinary": "небинарный",
+    "Masturbate": "Подрочить",
+    "Urinate": "Помочиться",
+    "Piss on the ground. Creates urine pools that spread based on how much you have in your bladder.": "Помочись на землю. Образуются лужи мочи, которые растекаются в зависимости от того, сколько её у тебя в мочевом пузыре.",
+    "Sex": "Секс",
+    "Relieve yourself; Decreases horniness, gives RES experience. Tires you out quick.": "Сними напряжение; уменьшает возбуждение, дает опыт к стойкости. Быстро утомляет.",
+    "Hardness": "Стояк",
+    "How hard your penis is. If you are hard enough, your horny level will rise overtime, eventually making you want to masturbate/have sex with someone": "Отражает насколько тверд твой пенис. Если он достаточно тверд, уровень твоего возбуждения со временем будет расти, что в конечном итоге вызовет у тебя желание заняться мастурбацией или сексом с кем-либо.",
+    "Horniness": "Возбуждение",
+    "How much horniness you have. Don't forget to masturbate more often!": "Отражает насколько сильно ты возбуждён. Не забывай почаще мастурбировать!",
+    "Represents sexual tension. Decreases over time or through relief.": "Отражает сексуальное напряжение. Со временем или в результате \"разрядки\" оно уменьшается.",
+    "Fuck": "Секс",
+    "Have sex with the trader as long as your reputation with them is high enough and they consent. Raises happiness and lowers Horniness.": "Займись сексом с торговцем, если твоя репутация достаточно высока и он дает согласие. Это повышает уровень счастья и снижает уровень возбуждения.",
+    "Ear Fuck": "В уши",
+    "Stick your dick in trader head and watch how they gonna cry to be more gentle. Raises happiness and lowers Horniness. And also can kill trader if you are doing it violently": "Засунь свой член торговцу в голову и наблюдай как он умоляет быть поаккуратнее. Это повышает уровень счастья и снижает возбуждение. А если переусердствовать — можно и вовсе прикончить торговца.",
+    "Blowjob": "Минет",
+    "Invite trader to taste your dick as long as your reputation with them is high enough. Raises happiness and lowers Horniness.": "Предложи торговцу попробовать твой член - при условии, что твоя репутация достаточно высока. Это повышает уровень счастья и снижает уровень возбуждения.",
+    "Slight Urge": "Лёгкое побуждение",
+    "You feel a slight pressure in your bladder. You can hold it, but you might want to go soon.": "Ты чувствуешь лёгкое давление в мочевом пузыре. Потерпеть можно, но, возможно, скоро стоит сходить в туалет.",
+    "Need to Pee": "Нужно помочиться",
+    "Your bladder is half full. It's getting a bit distracting. Better find a spot to relieve yourself.": "Твой мочевой пузырь заполнен наполовину. Это начинает немного отвлекать. Лучше найти место, где можно справить нужду.",
+    "Almost Full Bladder": "Почти полный мочевой пузырь",
+    "Your bladder is uncomfortably full. It's getting hard to focus on anything else.": "Твой мочевой пузырь уже почти переполнен. Становится всё труднее сосредоточиться на чём-то другом.",
+    "About to Burst": "Вот-вот взорвешься!",
+    "Your bladder is completely full! You are on the verge of wetting yourself. Pee immediately!": "Твой мочевой пузырь полон! Ты на грани того, чтобы обмочиться. Срочно идите в туалет!",
+    "Postnut Clarity": "Посторгазменное просветление",
+    "You feel a little clearer after your release.": "После оргазма, в голове стало немного яснее.",
+    "Horny": "Возбуждённый",
+    "Can't think straight with all this heat, Unhappiness rising.": "Из-за этой жары соображать трудно, а счастье падает.",
+    "Extremely Aroused": "Крайне возбуждённый",
+    "Warmth is ever increasing. Unhappiness rising slowly.": "Тепла становится всё больше. Счастье медленно падает.",
+    "Desperate": "В отчаянии",
+    "Unpleasantly hot. Unhappiness rising quickly, better do something about it soon.": "Неприятно жарко. Счастье быстро падает, лучше поскорее что-нибудь с этим сделай.",
+    "Aroused": "Возбуждённый",
+    "A little warm for comfort.": "Немного жарче чем обычно.",
+    "Pleasant": "Приятно",
+    "A pleasant feeling. You are getting satisfied, but could still enjoy more. <>%": "Приятное ощущение. Ты чувствуешь удовлетворение, но не отказался бы и от добавки. <>%",
+    "You feel full. The effect of further stimulation is starting to drop. <>%": "Тебе, кажется, достаточно. Эффект от дальнейшей стимуляции начинает ослабевать. <>%",
+    "Stimulated": "Стимулирован",
+    "Sensory overload. You are oversaturated, and further actions bring very little joy. <>%": "Сенсорная перегрузка. Ты перенасыщен, и дальнейшие действия приносят совсем мало радости. <>%",
+    "Overwhelmed": "Перегружен",
+    "You've had more than enough. Continuing now feels like a chore rather than pleasure. <>%": "С тебя уже более чем достаточно. Продолжать сейчас - значит скорее страдать, чем получать удовольствие. <>%",
+    "Ecstatic": "В восторге",
+    "Absolute sensory burnout. You are completely saturated and can't take any more. <>%": "Полное сенсорное выгорание. Ты перенасыщен до предела и больше не в силах что-либо воспринимать. <>%",
+    "Protection": "Защита",
+    "Protected against STDs!": "Защищен от ИППП!"
+  },
+  "talk": {
+    "Ahh... relief...": "Ах... облегчение...", // из: DickManager.Urinate (итератор)
+    "F- fuck... I need some relief soon...": "Ч-чёрт... Мне срочно нужно как-то разрядиться...", // из: DickManager.HornyRoutine (итератор)
+    "F- fuuck!!~": "Б- бляяяя!!~", // из: DickManager.Orgasm
+    "FUCK!... Ugh... finally...": "ЧЁРТ!... Уф... наконец-то...", // из: DickManager.UrinateHumiliationRoutine (итератор)
+    "Feeling not comfortable, mb it's time to find a toilet or something...": "Что-то мне не по себе, может, пора найти туалет или что-то в этом роде...", // из: DickManager.UrinateHumiliationRoutine (итератор)
+    "How the fuck am I supposed to do that without BOTH hands???": "Как, блять, я должен это сделать, если у меня нет ОБЕИХ рук???", // из: MasturbationManager.CanMasturbate
+    "How the fuck am I supposed to do that without a DICK???": "Как, блять, я должен это сделать, если у меня нет ЧЛЕНА???", // из: MasturbationManager.CanMasturbate
+    "How...": "Как...", // из: DickManager.Urinate (итератор)
+    "I can't use this... but maybe someone else can?": "Я не могу этим воспользоваться... но, может, кто-то другой сможет?", // из: ItemManager.UseCondom
+    "I don't feel horny enough...": "Я недостаточно возбужден...", // из: SexManager.CheckHorny (итератор), MasturbationManager.CanMasturbate
+    "I don't feel in the mood for that...": "У меня нет на это настроения...", // из: SexManager.CheckSTD (итератор)
+    "I don't have any use for this. Maybe I should sell it.": "Мне это ни к чему. Может, стоит это продать?", // из: ItemManager.UseCondom
+    "I don't need to pee...": "Мне не хочется в туалет...", // из: DickManager.Urinate (итератор)
+    "I don't think I can...": "Я думаю, я не смогу...", // из: DickManager.Urinate (итератор)
+    "I think something's wrong with my body.": "Мне кажется, со мной что-то не так.", // из: SexManager.CheckSTD (итератор)
+    "I'm not in the mood for that...": "У меня нет на это настроения...", // из: SexManager.CheckHappiness (итератор)
+    "I-i-i scared that i will wet myself... Ugh...": "Я-я-я боюсь, что описаюсь... Ох...", // из: DickManager.UrinateHumiliationRoutine (итератор)
+    "P-p-p-please, i want to piss somewhere.": "П-п-п-пожалуйста, мне нужно где-нибудь пописать.", // из: DickManager.UrinateHumiliationRoutine (итератор)
+    "Sorry, but I'm not interested.": "Извините, но мне это не интересно.", // из: SexManager.CheckGender (итератор)
+    "That tasted terrible...": "На вкус ужасно...", // из: ItemManager.ApplyLube
+    "Ug-g-g-h, soo i have to pee soon": "Ооох, ну вот, скоро в туалет приспичит.", // из: DickManager.UrinateHumiliationRoutine (итератор)
+    "Understandable...": "Понятно...", // из: SexManager.CheckGender (итератор)
+    "We should probably use that condom you have, huh?": "Наверное, стоит воспользоваться тем презервативом, который у тебя есть, а?", // из: SexManager.CheckCondomInv (итератор)
+    "What the hell is wrong with you?": "Да что с тобой, черт возьми, не так?", // из: SexManager.CheckRep (итератор)
+    "Why did I do that?...": "Зачем я это сделал?...", // из: ItemManager.ViagraRoutine (итератор)
+    "Why the fuck am I drinking this shit...": "Какого хрена я пью это дерьмо..." // из: ItemManager.UseHormone
+  },
+  "limbs": {
+    "Dick": {
+      "род": "м",
+      "им": "член",
+      "рд": "члена",
+      "дт": "члену",
+      "вн": "член",
+      "тв": "членом",
+      "пр": "члене"
+    },
+    "Pussy": {
+      "род": "ж",
+      "им": "киска",
+      "рд": "киски",
+      "дт": "киске",
+      "вн": "киску",
+      "тв": "киской",
+      "пр": "киске"
+    }
+  },
+  "hardcoded": {
+    "GENDER": "ГЕНДЕР",
+    "Sex Mod Credits": "Авторы секс мода" // из: PreRunScriptPatch.PreRunScript_Start_ModCredits -> PreRunScript.Start
+  },
+  "hooks": [
+    {
+      "method": "ScavPrototypeSexMod.Managers.FileLoader:GetLocale",
+      "result": true
+    },
+    {
+      "method": "ScavPrototypeSexMod.Managers.UIManager:UpdateGenderUI",
+      "fields": [ "tipDesc" ]
+    }
+  ]
+}

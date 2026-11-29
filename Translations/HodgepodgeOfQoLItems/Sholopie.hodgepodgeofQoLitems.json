@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "mod": "Sholopie.hodgepodgeofQoLitems",
+  "name": "A hodgepodge of QoL items and other stuff",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "lightweightautopump": "Лёгкий автонасос",
+      "lightweightautopumpdsc": "Пока надет, качает кровь вместо твоего сердца с помощью простого механизма и встроенного аккумулятора, поддерживая давление на жизнеспособном уровне. Может выиграть тебе время, чтобы исправить то, что за катастрофа с тобой приключилась.",
+      "biggercanteen": "Большая фляга",
+      "biggercanteendsc": "Увеличенная версия фляги с креплениями, позволяющими носить её в жилете для фляг.",
+      "canteenvest": "Жилет для фляг",
+      "canteenvestdsc": "Жилет с множеством отделений для фляг, позволяющий носить с собой любой набор жидкостей.",
+      "tactialthigh": "Тактическая набедренная защита", // Tactical Thigh Armor
+      "tactialthighdsc": "Пара элементов защиты бёдер из прочного синтетического материала, предназначенных для эффективной защиты бёдер от различных видов травм." // A pair of heavy synthetic thigh armors, made to effectively protect the thighs from various forms of trauma.
+    }
+  }
+}

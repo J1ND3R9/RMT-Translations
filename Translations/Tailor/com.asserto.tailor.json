@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "mod": "com.asserto.tailor",
+  "name": "Tailor",
+  "authors": "Nich",
+  "locale": {
+    "other": {
+      "Tail": "Хвост", // Tail
+      "TailShort": "хвост" // Tail
+    }
+  },
+  "limbs": {
+    "Tail": {
+      "род": "м",
+      "им": "хвост",
+      "рд": "хвоста",
+      "дт": "хвосту",
+      "вн": "хвост",
+      "тв": "хвостом",
+      "пр": "хвосте"
+    }
+  }
+}

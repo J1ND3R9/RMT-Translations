@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "mod": "pain.ceilingturrets.khy",
+  "name": "PPG Ceiling Turret",
+  "authors": "Nich",
+  "locale": {
+    "buildings": {
+      "ceilingturret1": "Потолочная турель M1", // Ceiling turret M1
+      "ceilingturret1dsc": "Умный экспериментальный оборонительный модуль, закреплённый на потолке. Он уничтожает всё живое." // A smart, prototype, lock-on defense unit mounted to the ceiling. It kills anything that lives.
+    }
+  }
+}

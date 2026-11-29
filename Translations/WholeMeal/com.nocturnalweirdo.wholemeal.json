@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "mod": "com.nocturnalweirdo.wholemeal",
+  "name": "Whole Meal",
+  "authors": "Floydba",
+  "locale": {
+    "other": {
+      "rundivwholemeal": "Whole Meal", // Whole Meal
+      "runsetcom.nocturnalweirdo.wholemeal.acidamount": "Количество желудочной кислоты", // Elder stomach acid amount
+      "runsetcom.nocturnalweirdo.wholemeal.acidamountdsc": "Выделение кислоты и размер лужи, независимо от силы кислоты. 100%: норма; 0%: прекращает выделение и осушает лужу.", // Acid secretion and pool size, separately from acid strength. 100% is normal; 0% stops secretion and drains the pool.
+      "runsetcom.nocturnalweirdo.wholemeal.bitedamage": "Урон от укуса", // Elder bite damage
+      "runsetcom.nocturnalweirdo.wholemeal.bitedamagedsc": "Травма от укуса. Ниже 100%: повреждение кожи, мышц и боль. 100%: вывих; 150%: перелом; 200%: стандартная ампутация. 0% убирает раны.", // Swallow-bite injury. Below 100%: scaled skin, muscle and pain damage only. 100%: dislocation; 150%: fracture; 200%: vanilla amputation. 0% removes the wound.
+      "runsetcom.nocturnalweirdo.wholemeal.harshness": "Жестокая среда в желудке", // Elder stomach harshness
+      "runsetcom.nocturnalweirdo.wholemeal.harshnessdsc": "Урон от кислоты, кислородное голодание, травым от сдавливания и воздействие сил физического сжатия. Не влияет на количество кислоты или анимацию сжатия. 100%: нормальный уровень; 0%: полное отсутствие этих эффектов.", // Acid damage, oxygen deprivation, crushing injury and physical contraction force. Does not change acid amount or contraction animation. 100% is normal; 0% removes these effects.
+      "runsetcom.nocturnalweirdo.wholemeal.health": "Здоровье желудка", // Elder stomach health
+      "runsetcom.nocturnalweirdo.wholemeal.healthdsc": "Здоровье желудка задается как доля от здоровья Древнего шипостая. Значение 0,25x является стандартным. При получении внешнего урона или последующих поглощениях эта доля здоровья сохраняется.", // Lining health as a multiple of the Elder's full health. 0.25x is normal. Exterior damage and later swallows retain the same health fraction.
+      "runsetcom.nocturnalweirdo.wholemeal.irritation": "Коэффициент реактивности желудка", // Elder stomach reactivity multiplier
+      "runsetcom.nocturnalweirdo.wholemeal.irritationdsc": "Насколько сильно атаки провоцируют расстройство желудка, включая реакцию на огнестрельное оружие. 100%: норма; 0%: полное отключение реакций.", // How strongly attacks provoke the stomach, including gunfire reactions. 100% is normal; 0% disables these reactions.
+      "runsetcom.nocturnalweirdo.wholemeal.regurgitation": "Срыгивание", // Elder regurgitation / second-stage health level
+      "runsetcom.nocturnalweirdo.wholemeal.regurgitationdsc": "При достижении этого процента здоровья Дрений шипохвост совершает однократное срыгивание содержимого желудка и переходит в фазу контратаки. 0% полностью отключает переход в эту фазу.", // Remaining stomach health at which the Elder attempts its one regurgitation and arms the hostile return phase. 0% disables the automatic transition.
+      "runsetcom.nocturnalweirdo.wholemeal.swallowchance": "Шанс поглощения", // Elder chance of swallow instead of bite
+      "runsetcom.nocturnalweirdo.wholemeal.swallowchancedsc": "Вероятность того, что вместо укуса Древний шипохвост проглотит жертву целиком. При провале проверки сработает обычный укус.", // Chance that an eligible Elder bite swallows its victim. Failed rolls use the normal limb-severing bite.
+      "runsetcom.nocturnalweirdo.wholemeal.throatdifficulty": "Сложность прохождения глотки", // Elder throat climb difficulty
+      "runsetcom.nocturnalweirdo.wholemeal.throatdifficultydsc": "Сила трех замыкающих волн во время подъёма. 100%: норма; 0%: полное отсутствие стягивающего воздействия. Более высокие значения усиливают сжатие.", // Strength of the three closing waves during a climb. 100% is normal; 0% removes their constriction. Higher values pinch harder.
+      "thornbackacid": "Желудочный сок", // Stomach Acid
+      "thornbackaciddsc": "Обладает высокой коррозионной активностью и разрушительно воздействует на живые ткани — в том числе на твои." // Highly corrosive and damaging to living tissue, yours included.
+    }
+  },
+  "hardcoded": {
+    "A muscular organ that breaks down organic matter, which you happen to be made almost entirely of.": "Мышечный орган, который расщепляет органические вещества — те самые, из которых ты, по сути, почти целиком и состоишь.", // из: StomachTargeting.TryHandleHover
+    "A muscular ring blocking the only way out. Perhaps you could force it open.": "Мышечное кольцо, преграждающее единственный путь наружу. Возможно, получится раздвинуть его силой.", // из: ThroatPresentation.Describe
+    "Eaten alive": "Съеденный заживо", // из: EncounterMoodles.Tick
+    "Elder Thornback stomach ({0})": "Желудок Древнего Шипохвоста ({0})", // из: StomachTargeting.TryHandleHover
+    "Oesophageal Sphincter (destroyed)": "Пищеводный сфинктер (разрушен)", // из: ThroatPresentation.Describe
+    "Oesophageal sphincter (recovering)": "Пищеводный сфинктер (восстанавливается)", // из: ThroatPresentation.Describe
+    "Oesophageal sphincter ({0})": "Пищеводный сфинктер ({0})", // из: ThroatPresentation.Describe
+    "Something has made you its meal. Fight your way out.": "Что-то выбрало тебя в качестве своей трапезы. Пробивайся наружу.", // из: EncounterMoodles.Tick
+    "The torn muscular collar is sealed shut.": "Разорванное мышечное кольцо плотно закрыто.", // из: ThroatPresentation.Describe
+    "You're not going out that way. Finish the job.": "Такими темпами ты не выйдешь отсюда. Закончи дело." // из: ThroatPresentation.Describe
+  }
+}
