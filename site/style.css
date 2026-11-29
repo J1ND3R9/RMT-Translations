@@ -5,14 +5,14 @@
 
 :root {
     --bg: #080A0D;
-    --surface: #0F1217;
-    --surface-2: #0C0F13;
-    --line: #1C222B;
+    --surface: #0C0F16;
+    --surface-2: #182230;
+    --line: #182230;
     --text: #E8EDF6;
     --muted: #8A93A3;
     --title: #BCCBE8;
     --accent: #ED3C40;
-    --accent-dark: #8E1D24;
+    --accent-dark: #BF1F23;
 
     /* Плашки статусов */
     --ready-bg: #10291F;
@@ -341,6 +341,28 @@ svg {
     margin-left: auto;
 }
 
+[data-field="name"] {
+    text-decoration: none;
+    color: inherit;
+}
+
+[data-field="name"][href]::after {
+    content: " ↗";
+    font-size: 0.85em;
+    opacity: 0.7;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    display: inline-block;
+}
+
+[data-field="name"][href]:hover {
+    text-decoration: underline;
+}
+
+[data-field="name"][href]:hover::after {
+    opacity: 1;
+    transform: translate(2px, -2px);
+}
+
 /* ---------- Комментарий ---------- */
 .comment {
     position: relative;
@@ -426,7 +448,7 @@ svg {
 }
 
 .planned-box a {
-    color: #6D8DFF;
+    color: #A1BEEA;
 }
 
 .planned-art {

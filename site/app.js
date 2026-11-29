@@ -79,6 +79,7 @@ function renderCard(mod) {
     const name = field(node, "name");
     name.textContent = mod.name || mod.id;
     name.title = mod.name || mod.id;
+    name.href = mod.nexus;
 
     const badge = field(node, "status");
     badge.textContent = STATUS_LABELS[mod.status] || mod.status || "?";
