@@ -26,15 +26,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
       - name: Собрать сайт
-        run: |
-          mkdir -p _site/downloads
-          cp -r site/. _site/
-          cd Translations
-          for d in */; do
-            name="${d%/}"
-            zip -r "../_site/downloads/$name.zip" "$name" -x "*/meta.json"
-          done
+        run: dotnet run tools/build-site.cs -- . _site
 
       - uses: actions/upload-pages-artifact@v3
         with:
