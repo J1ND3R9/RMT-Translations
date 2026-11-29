@@ -1,0 +1,69 @@
+name: Запрос на перевод мода
+description: Предложить модификацию для добавления в RMT
+title: "[ЗАПРОС] Название мода"
+labels: ["запрос"]
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за помощь в развитии мода! Пожалуйста, заполните форму ниже. Перед отправкой убедитесь, что этот мод еще не переведен и не предложен другими игроками.
+
+  - type: input
+    id: mod-name
+    attributes:
+      label: Название модификации
+      description: Укажите точное оригинальное название мода (на английском).
+      placeholder: "Например: Gunsaw Genetics"
+    validations:
+      required: true
+
+  - type: input
+    id: mod-link
+    attributes:
+      label: Ссылка на мод
+      description: Прямая ссылка на страницу мода (NexusMods или GitHub).
+      placeholder: "https://nexusmods.com..."
+    validations:
+      required: true
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Версия мода / актуальность
+      description: Укажите версию мода или дату последнего обновления, чтобы было понятно, работает ли он на текущей версии игры.
+      placeholder: "Например: v1.2.0 (обновлен под последний патч)"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: text-volume
+    attributes:
+      label: Примерный объем текста в моде
+      description: Поможет оценить сложность и приоритет перевода.
+      options:
+        - Небольшой (названия предметов, пара кнопок)
+        - Средний (описания предметов, новые механики/травмы)
+        - Большой (много текста, записки, диалоги, лор)
+        - Не знаю / сложно оценить
+    validations:
+      required: true
+
+  - type: textarea
+    id: comments
+    attributes:
+      label: Дополнительная информация и зависимости
+      description: Нужны ли для работы этого мода другие моды? Есть ли в нем сложные термины или особенности? Есть ли в этом моде уже русская локализация?
+      placeholder: "Например: Требует библиотеку CUCoreLib. Добавляет новые виды переломов и медикаментов. Локализация есть, но машинная."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Проверка перед отправкой
+      options:
+        - label: Я проверил список уже переведенных модов и открытые Issues - дубликатов нет.
+          required: true
+        - label: В моде действительно есть английский текст, который нужно перевести (это не просто ретекстур или фикс без текста).
+          required: true
