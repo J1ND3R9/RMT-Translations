@@ -1,3 +1,8 @@
+@font-face {
+    font-family: "Manrope";
+    src: url(Manrope-Light.ttf);
+}
+
 :root {
     --bg: #080A0D;
     --surface: #0F1217;
@@ -20,7 +25,7 @@
     --planned-fg: #FF5A64;
 
     --radius: 6px;
-    --font: "Golos Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    --font: "Manrope", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
 }
 
 ::selection {
