@@ -1,0 +1,27 @@
+name: Проверка JSON файлов
+
+on:
+    pull_request:
+        paths:
+            - "Translations/**"
+            - ".github/scripts/validate.js"
+
+jobs:
+    validate-json:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Скачать PR
+              uses: actions/checkout@v4
+
+            - name: Настройка Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: "20"
+                  cache: 'npm'
+
+            - name: Установить зависимости
+              run: npm ci
+
+            - name: Проверка JSON и полей meta.json
+              run: node .github/scripts/validate.js
