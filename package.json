@@ -1,0 +1,24 @@
+{
+  "name": "rmt-translations",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/J1ND3R9/RMT-Translations.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/J1ND3R9/RMT-Translations/issues"
+  },
+  "homepage": "https://github.com/J1ND3R9/RMT-Translations#readme",
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}
