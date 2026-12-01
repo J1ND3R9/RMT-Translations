@@ -1,0 +1,351 @@
+{
+  "format": 1,
+  "mod": "org.bepinex.plugins.qol_unknown",
+  "name": "QoL Unknown",
+  "authors": "Floydba",
+  "alert": {
+    "<color=#54a5dc>Please restart the game for QoL module settings changes to take effect!": "<color=#54a5dc>Пожалуйста, перезапусти игру, чтобы изменения в настройках QoL вступили в силу!", // из: QoLSettingsMenu.ShowRestartAlert (итератор)
+    "Autocraft cancelled. An already-sent craft may still finish.": "Автокрафт отменен. Создание объекта, которое уже было запущено, может завершиться.", // из: CraftingModule.HandleCraftClick
+    "Autocraft stopped waiting for the host's answer.": "Автокрафт перестал ждать ответа от хоста.", // из: CraftRunner.ExecuteMultiplayer (итератор)
+    "Autocraft stopped waiting for the previous craft's answer.": "Автокрафт перестал ждать ответа от предыдущего крафта.", // из: CraftRunner.ExecuteMultiplayer (итератор)
+    "Autocraft stopped: ingredients never became ready.": "Автокрафт остановлен: ингредиенты так и не были подготовлены.", // из: CraftRunner.ExecuteMultiplayer (итератор)
+    "Cannot save while dead!": "Невозможно сохраниться когда ты мёртв!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Cannot save while ragdolled!": "Невозможно сохраниться когда в рэгдоле!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Client snapshot metadata could not be saved!": "Не удалось сохранить метаданные снимка клиента!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Client snapshot save failed while writing the slot!": "Не удалось сохранить снимок клиента при записи в слот!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Client snapshot save failed!": "Не удалось сохранить снимок клиента!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Clients can only restore MP item snapshots.": "Клиенты могут восстанавливать только снимки предметов МП.", // из: SaveSaveMenuPatcher.DoLoadCore
+    "Could not save the layer transition. Descent was cancelled to protect your save.": "Не удалось сохранить переход между слоями. Спуск был отменён, чтобы защитить файл сохранения.", // из: LayerTransitionPatcher.RegenerateWorld_Prefix -> WorldGeneration.RegenerateWorld
+    "Could not stage QoL save for multiplayer host.": "Не удалось подготовить сохранение QoL для хоста МП.", // из: SaveSaveMenuPatcher.BeginHostMultiplayerLoad
+    "Could not stage this save for loading. The existing save was left untouched.": "Не удалось подготовить это сохранение для загрузки. Исходное сохранение осталось без изменений.", // из: SaveSaveMenuPatcher.DoLoadCore
+    "Disable multiplayer before loading QoL saves.": "Отключи мультиплеер перед загрузкой QoL сохранений.", // из: MultiplayerCompat.NotifyLoadBlocked
+    "Discord Presence editor unavailable: canvas not found.": "", // из: DiscordPresenceEditor.Open
+    "Heal request completed.": "Запрос на Heal выполнен.", // из: MultiplayerCompat.HandleClientHealResultMessage
+    "Heal request failed.": "Запрос на Heal отклонён.", // из: MultiplayerCompat.HandleClientHealResultMessage
+    "Inventory restore failed.": "Восстановление инвентаря не удалось.", // из: MultiplayerCompat.HandleClientInventoryRestoreRequestMessage, MultiplayerCompat.HandleClientInventoryRestoreResultMessage
+    "Inventory restored.": "Инвентарь восстановлен.", // из: MultiplayerCompat.HandleClientInventoryRestoreResultMessage
+    "Load failed unexpectedly. The current save was left intact where possible.": "Произошел непредвиденный сбой при загрузке. Текущее сохранение, по возможности, осталось нетронутым.", // из: SaveSaveMenuPatcher.DoLoad
+    "MP save bundle is missing or corrupt.": "Пакет сохранений МП отсутствует или поврежден.", // из: SaveSaveMenuPatcher.BeginHostMultiplayerLoad
+    "Multiplayer save failed while writing the slot!": "Не удалось сохранить игру в мультиплеере при записи в слот!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Multiplayer save failed!": "Не удалось сохранить игру в мультиплеере!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Save data was written, but its metadata could not be saved.": "Данные сохранения были записаны, но их метаданные сохранить не удалось.", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Save failed unexpectedly. Your previous slot data was left intact where possible.": "При сохранении произошел непредвиденный сбой. Данные в предыдущем слоте, по возможности, остались без изменений.", // из: SaveSaveMenuPatcher.DoSave  
+    "Save failed while writing the slot!": "Ошибка сохранения при записи в слот!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Save failed!": "Ошибка сохранения!", // из: SaveSaveMenuPatcher.DoSaveCore
+    "Slot is empty!": "Слот пустой!", // из: SaveSaveMenuPatcher.DoLoadCore
+    "Spawn request completed.": "Запрос на спавн выполнен.", // из: MultiplayerCompat.HandleClientSpawnResultMessage
+    "Spawn request failed.": "Запрос на спавн отклонён." // из: MultiplayerCompat.HandleClientSpawnResultMessage
+  },
+  "talk": {
+    "..what's that noise?": "...что это за звук?" // из: SoundCannonIndicator.TrySpeakWarning
+  },
+  "text": {
+    "Everything will be okay.": "Всё будет хорошо.", // из: PauseMenuDialoguePatcher..cctor; hardcoded может не сработать: статический конструктор (уже выполнен)
+    "You're almost there. Just a couple more steps.": "Ты почти у цели. Осталось сделать ещё пару шагов.", // из: PauseMenuDialoguePatcher..cctor; hardcoded может не сработать: статический конструктор (уже выполнен)
+    "There's really no hard limit to how long these pause menu names can be and to be quite honest I'm rather curious to see how far we can go. Adolphus W. Green (1844–1917) started as the Principal of the Groton School in 1864. By 1865, he became second assistant librarian - oh wait nevermind there' a limit.": "Прикинь, здесь нет лимитов на текст! Давай-ка сделаем стресс-тест: Скажи-ка, дядя, ведь недаром: Москва, спалённая пожаром, Французу отдана? Ведь были ж схватки боевые, да, говорят, ещё какие! Недаром помнит вся Россия - про день Бородина!... А нет, лимиты есть, сори.", // из: PauseMenuDialoguePatcher..cctor; hardcoded может не сработать: статический конструктор (уже выполнен)
+    "Pause and hydrate. It'll help.": "Сделай паузу и попей воды. Это поможет.", // из: PauseMenuDialoguePatcher..cctor; hardcoded может не сработать: статический конструктор (уже выполнен)
+    "right foot": "правой лапе",
+    "right forearm": "правом предплечье",
+    "right hand": "правой кисти",
+    "right shins": "правой голени",
+    "right thigh": "правом бедре",
+    "left foot": "левой лапе",
+    "left forearm": "левом предплечье",
+    "left hand": "левой кисти",
+    "left shins": "левом голени",
+    "left thigh": "левом бедре",
+    "thorax": "груди",
+    "head": "голове",
+    "abdomen": "животе",
+    "upper right arm": "правом плече",
+    "upper left arm": "левом плече",
+    "Effect %": "Эффекты %", // из: QoLModSettings.RegisterStandardSettings
+    "1.5-tile water no longer pushes you.": "Вода размером 1,5 плитки больше не будет тебя отталкивать", // из: QoLModuleManager.SetupRegistry
+    "Adds a UI button for sorting.": "Добавляет кнопку для сортировки в UI", // из: QoLModuleManager.SetupRegistry
+    "Additional Recipe Options": "Дополнительные варианты рецептов", // из: QoLModuleManager.SetupRegistry, QoLModSettings.RegisterStandardSettings
+    "Adds a save file selection menu on pause": "Добавляет меню выбора сохранения на паузе", // из: QoLModuleManager.SetupRegistry
+    "Adds a timer to the pause menu.": "Добавляет таймер на паузе", // из: QoLModuleManager.SetupRegistry
+    "Adds additional interactions with the Shift/Interaction key": "Добавляет дополнительные взаимодействия с Shift", // из: QoLModuleManager.SetupRegistry
+    "Adds bulk crafting and automatic crafting of intermediaries": "Добавляет массовый и автокрафт промежуточных предметов", // из: QoLModuleManager.SetupRegistry
+    "Adds scroll wheel support to containers.": "Добавляет поддержку колесика мыши для контейнеров", // из: QoLModuleManager.SetupRegistry, QoLModSettings.RegisterStandardSettings
+    "Audio Safety": "Безопасность для ушей", // из: QoLModuleManager.SetupRegistry
+    "Adjusts the LOS shader to not outline blocks in the dark": "Изменяет шейдер LOS, чтобы не обводить блоки в темноте", // из: QoLModuleManager.SetupRegistry
+    "Automatically saves the game at regular intervals.": "Автоматически сохраняет игру через промежутки времени", // из: QoLModuleManager.SetupRegistry
+    "Autosave": "Автосейв", // из: SaveSlotRegistry.DefaultName, QoLModuleManager.SetupRegistry
+    "Bulk Crafting": "Улучшение крафта", // из: QoLModuleManager.SetupRegistry
+    "Container Scroll": "Скролл контейнера", // из: QoLModuleManager.SetupRegistry, QoLModSettings.RegisterStandardSettings
+    "Container Stacking": "Стакинг в контейнер", // из: QoLModuleManager.SetupRegistry
+    "Crafting Preview": "Превью крафта", // из: QoLModuleManager.SetupRegistry
+    "Ctrl Item Labels": "Названия предметов на Ctrl", // из: QoLModuleManager.SetupRegistry
+    "Enables/disables layer modifier adjustments.": "Переключает корректировки модификаторов слоев", // из: QoLModuleManager.SetupRegistry
+    "Enhances crafting preview and allows recipe lookup on click": "Улучшает превью создания предметов", // из: QoLModuleManager.SetupRegistry
+    "Groups duplicate items in containers. Hover to expand.": "Группирует одинаковые предметы в контейнерах", // из: QoLModuleManager.SetupRegistry
+    "Inventory Keybinds": "Клавиши инвентаря", // из: QoLModuleManager.SetupRegistry
+    "Layer Modifiers": "Модификаторы слоёв", // из: QoLModuleManager.SetupRegistry
+    "Line of Sight Fix": "LOS Фикс", // из: QoLModuleManager.SetupRegistry
+    "Quick Stash": "Быстрый стак", // из: QoLModuleManager.SetupRegistry
+    "Quickly move the item under the cursor into an available inventory slot, wearable slot, or carried container.": "Быстро перемещает предмет, находящийся под курсором, в свободную ячейку инвентаря, слот одежды или переносимый контейнер.",
+    "Inventory Interaction Modifier": "Взаимодействие с инвентарём",
+    "Hold while dragging items to swap containers or move compatible tools and batteries into containers.": "Удерживай при перетаскивании предметов, чтобы поменять их местами между контейнерами или ипереместить совместимые инструменты и батареи в контейнеры.",
+    "In-depth Saving": "Глубокое сохранение", // из: QoLModuleManager.SetupRegistry
+    "Saves world changes*. Experimental.": "Сохраняет изменения мира*. Экспериментальная функция.", // из: QoLModuleManager.SetupRegistry
+    "Reduces loud and high-pitched sounds.": "Снижает громкие и высокочастотные звуки.", // из: QoLModuleManager.SetupRegistry
+    "Rich Presence integration.": "Интеграция Rich Presence.", // из: QoLModuleManager.SetupRegistry
+    "Save Menu": "Меню сохранений", // из: QoLModuleManager.SetupRegistry
+    "Sort Button": "Кнопка сортировки", // из: QoLModuleManager.SetupRegistry
+    "Timer": "Таймер", // из: QoLModuleManager.SetupRegistry
+    "Use the Quick Stash keybind to insta-pickup items.": "Используй хоткей чтобы мгновенно подбирать предметы", // из: QoLModuleManager.SetupRegistry
+    "Water Physics": "Физика воды", // из: QoLModuleManager.SetupRegistry
+    "V6 Titanium Generation": "Генерация ильменита V6", // из: QoLModSettings.RegisterStandardSettings
+    "Use best tool by efficiency": "Использовать лучший предмет по эффективности", // из: QoLModSettings.RegisterStandardSettings
+    "Updates the autosave slot when using save-and-exit.": "Обновляет слот автосохранения при использовании \"сохранить и выйти\"", // из: QoLModSettings.RegisterStandardSettings
+    "UI Scale": "Размер UI", // из: QoLModSettings.RegisterStandardSettings
+    "Starting INT": "Начальный INT", // из: QoLModSettings.RegisterStandardSettings
+    "Starting RES": "Начальная RES", // из: QoLModSettings.RegisterStandardSettings
+    "Starting STR": "Начальная STR", // из: QoLModSettings.RegisterStandardSettings
+    "Skip exit animation": "Пропускать анимацию выхода", // из: QoLModSettings.RegisterStandardSettings
+    "Skill point allocation": "Распределение очков навыков", // из: QoLModSettings.RegisterStandardSettings
+    "Shows the QoL FPS counter overlay.": "Показывает счётчик FPS из QoL.", // из: QoLModSettings.RegisterStandardSettings
+    "Scales screen effect intensity.": "Масштабирует интенсивность эффектов на экране.", // из: QoLModSettings.RegisterStandardSettings
+    "Reduces flashing and strobing effects.": "Уменьшает эффекты мерцания и стробоскопические эффекты.", // из: QoLModSettings.RegisterStandardSettings
+    "Prevents the radline from appearing, even if already active.": "Предотвращает появление линии радиации, даже если она уже активна.", // из: QoLModSettings.RegisterStandardSettings
+    "Prevents vomit and blood vomit visuals, particles, and text. Stat loss is preserved.": "Убирает визуальные эффекты, частицы и текст, связанные с рвотой (в том числе кровавой). Последствия при этом сохраняются.", // из: QoLModSettings.RegisterStandardSettings
+    "Prevents certain creatures from causing world damage, excluding the elder thornback.": "Предотвращает нанесение ущерба миру определёнными существами (за исключением древнего шипохвоста).", // из: QoLModSettings.RegisterStandardSettings
+    "Prevent Creature Griefing": "Предотвращение грифинга существами", // из: QoLModSettings.RegisterStandardSettings
+    "Pauses the game when the application loses focus.": "Приостанавливает игру, когда приложение теряет фокус.", // из: QoLModSettings.RegisterStandardSettings
+    "Pause on application unfocus": "Пауза при потере фокуса", // из: QoLModSettings.RegisterStandardSettings
+    "Off": "Выкл.", // из: QoLModSettings.RegisterStandardSettings
+    "Makes lockpicking faster and shortens keypad codes to 5-9 digits.": "Ускоряет взлом замков и сокращает коды на кодовых панелях до 5–9 цифр.", // из: QoLModSettings.RegisterStandardSettings
+    "Makes Ilmenite generate in earlier layers, similar to V6.": "Ильменит теперь генерируется на более ранних уровнях — как в V6.", // из: QoLModSettings.RegisterStandardSettings
+    "Keep achievements with console commands": "Достижения при использовании консольных команд", // из: QoLModSettings.RegisterStandardSettings
+    "Items and Blocks": "Предметы и Плитки", // из: QoLModSettings.RegisterStandardSettings
+    "Items": "Предметы", // из: QoLModSettings.RegisterStandardSettings
+    "Intensity": "Интенсивность", // из: QoLModSettings.RegisterStandardSettings
+    "Real-time Nano-tech scanner": "Сканер нанотехнологий в реальном времени", // из: QoLModSettings.RegisterStandardSettings
+    "Changes the nano-tech scanner arrow to point toward the chip from your position, flipping when you pass it.": "Меняет направление стрелки на сканере нанохетнологий так, чтобы она указывала на чип относительно твоего местоположения.", // из: QoLModSettings.RegisterStandardSettings
+    "Instantly returns to the main menu on exit without playing the exit animation.": "При выходе мгновенно возвращает в главное меню, не воспроизводя анимацию выхода.", // из: QoLModSettings.RegisterStandardSettings
+    "Hold + or - to smoothly zoom the camera in or out (numpad supported). Disables pixel snapping.": "Удерживай + или - для плавного приближения или отдаления камеры (поддерживается нумпад). Отключает привязку к пикселям.", // из: QoLModSettings.RegisterStandardSettings
+    "Tints inventory slots a light color based on item category (tool, medicine, food, etc.). Manual color-codes and favourites keep their color.": "Цвета ячеек инвентаря определяются светлым цветом в зависимости от категории предмета (инструмент, лекарство, еда и т. д.). Цвета, заданные вручную, и избранные предметы сохраняют свой цвет.", // из: QoLModSettings.RegisterStandardSettings
+    "Shows the bookmark and uncrafted recipe buttons in the crafting menu.": "Отображает кнопки добавления в закладки и отображения еще не созданных рецептов в меню крафта.", // из: QoLModuleManager.SetupRegistry, QoLModSettings.RegisterStandardSettings
+    "Faster minigames": "Быстрые мини-игры", // из: QoLModSettings.RegisterStandardSettings
+    "Enables the QoL skill allocation adjustments for starting stats.": "Переключает распределение навыков для начальных характеристик от QoL", // из: QoLModSettings.RegisterStandardSettings
+    "Enable zoom in/out": "Включить приближение", // из: QoLModSettings.RegisterStandardSettings
+    "Emetophobia": "Эметофобия", // из: EmetophobiaPatcher.get_Enabled, EmetophobiaPatcher.SetEnabled, QoLModSettings.RegisterStandardSettings
+    "Disables line of sight in unchipped. Woah.": "Выключает линию обзора будучи нечипированным. Вау.", // из: QoLModSettings.RegisterStandardSettings
+    "Disable unchipped line of sight": "Выключить линию обзора у нечипированного", // из: QoLModSettings.RegisterStandardSettings
+    "Disable radline": "Выключить линию радиации", // из: QoLModSettings.RegisterStandardSettings
+    "Deletes the autosave slot once the death screen is reached.": "Удаляет слот автосохранения при достижении экрана смерти.", // из: QoLModSettings.RegisterStandardSettings
+    "Delete autosave on death": "Удалять автосохранение при смерти", // из: QoLModSettings.RegisterStandardSettings
+    "Crafting selects the most efficient tool rather than the first one found.": "При крафте предметов выбирается наиболее эффективный инструмент, а не первый попавшийся.", // из: QoLModSettings.RegisterStandardSettings
+    "Controls the maximum brightness of in-world lights. Similar to the V6 brightness slider (with a higher range).": "Регулирует максимальную яркость источников света в пространстве. Аналогично ползунку яркости в версии V6 (но с более широким диапазоном).", // из: QoLModSettings.RegisterStandardSettings
+    "Blocks": "Блоки", // из: QoLModSettings.RegisterStandardSettings
+    "Autosave on exit": "Сохранение при выходе", // из: QoLModSettings.RegisterStandardSettings
+    "Anti-Epilepsy": "Анти-Эпилепсия", // из: QoLModSettings.RegisterStandardSettings
+    "Automatically color-code items by type": "Присваивает предметам цвет в зависимости от типа", // из: QoLModSettings.RegisterStandardSettings
+    "Adjusts UI scale across menus and overlays.": "Регулирует масштаб интерфейса в меню и оверлеях.", // из: QoLModSettings.RegisterStandardSettings
+    "Individual Entity Density": "Частота отдельных существ", // из: QoLModSettings.RegisterCustomSettings
+    "Individual Sound Overrides": "Громкость отдельных звуков", // из: QoLModSettings.RegisterCustomSettings
+    "Individual Structure Density": "Частота отдельных структур", // из: QoLModSettings.RegisterCustomSettings
+    "Layer Modifier Frequency": "Частота модификаторов слоёв", // из: QoLModSettings.RegisterCustomSettings
+    "Stack Liquid Containers": "Стакать емкости с жидкостью", // из: QoLModSettings.RegisterCustomSettings
+    "Hold Key to Expand Stacks": "Удерживай клавишу для разворачивания стака", // из: QoLModSettings.RegisterCustomSettings
+    "Download Locale": "Скачать локаль", // из: QoLModSettings.RegisterCustomSettings
+    "Groups same-type bottles and canteens into a single container slot even when their fill levels differ. Hover the stack to reveal each container.": "Объединяет однотипные бутылки и фляги в одну ячейку инвентаря, даже если уровень их наполнения различается. Наведи курсор на стопку, чтобы увидеть содержимое каждой ёмкости.", // из: QoLModSettings.RegisterCustomSettings
+    "Downloads and installs additional locale files from the locale repository. Warning: WILL RESET THE LAYER IF USED IN-GAME": "Загружает и устанавливает дополнительные файлы локализации из репозитория локализаций. Предупреждение: при использовании во время игры слой будет сброшен.", // из: QoLModSettings.RegisterCustomSettings
+    "Adjust any entity's spawn multiplier.": "Настрой множитель появления для любой сущности.", // из: QoLModSettings.RegisterCustomSettings
+    "Adjust any structure's spawn multiplier.": "Настрой множитель появления для любой структуры.", // из: QoLModSettings.RegisterCustomSettings
+    "Adjust the frequency of layer modifiers.": "Настрой частоту модификаторов слоёв.", // из: QoLModSettings.RegisterCustomSettings
+    "Adjust the volume of any specific sound": "Настрой громкость для отдельных звуков.", // из: QoLModSettings.RegisterCustomSettings
+    "Adds a checkbox and a keybind. With the checkbox on, a stack only opens while you hold that key instead of on plain hover.": "Добавляет флажок и хоткей. Когда флажок включен, стаки открываются только при удержании этой клавиши, а не просто при наведении курсора", // из: QoLModSettings.RegisterCustomSettings
+    "Allows achievements to keep unlocking after using console/cheat commands, instead of disabling them for the rest of the session.": "Позволяет продолжать получать достижения после использования консоли или чит-команд — вместо того, чтобы отключать их до конца сессии.", // из: QoLModSettings.RegisterStandardSettings
+    "Safe layer spawn": "Безопасный спавн на слое", // из: QoLModSettings.RegisterStandardSettings
+    "Locates a safe open spawn point upon starting a new layer.": "При начале нового уровня находит безопасную, открытую точку спавна." // из: QoLModSettings.RegisterStandardSettings
+  },
+  "hooks": [
+    {
+      "method": "QoL_Unknown.DiscordManager:LimbToName",
+      "result": true
+    },
+    {
+      "method": "QoL_Unknown.PauseMenuDialoguePatcher:GetPauseQuote_Postfix",
+      "args": [ "__result" ]
+    }
+  ],
+  "hardcoded": {
+    "\n\nClick to activate mods.": "\n\nНажми чтобы активировать моды.", // из: SaveSlotListView.UpdateRow
+    "\n\nTokens: ": "\n\nТокены: ", // из: DiscordPresenceEditor.BuildPanel
+    "\nIn-game time: ": "\nВремя в игре: ", // из: SaveMenuPatcher.BuildSlotTooltip
+    "\nUpdate available! click to open Nexus page": "\nОбновление доступно! Нажми чтобы открыть Nexus", // из: ModManagementSettings.PrepareSpawnedRow
+    "  <color=#7CFF7C>Queued: ": "  <color=#7CFF7C>Очередь: ", // из: ModManagementSettings.PrepareSpawnedRow
+    " (Installed)": " (Установлен)", // из: QoLModSettings.BindLocaleRow (лямбда)
+    " .. Hollow .. ": " .. Пустой .. ", // из: DiscordManager.LargestDanger
+    " <color=#FFEA00>\nPlease restart your game for changes to take effect!": " <color=#FFEA00>\nПерезапусти игру для применения изменений!", // из: QoLSettingsMenu.SetupCustomMenu (лямбда)
+    " Bookmarked recipes appear at the top of the list.": "Добавленные в закладки рецепты отображаются в начале списка.", // из: CraftFavourites.UpdateButton
+    " and satisfied.": " и удовлетворённым.", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    " and well-fed.": " и сытым.", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    " dislocation...": " вывих...", // из: DiscordManager.LargestDanger
+    " expedition with Experiment #": " экспедиция за Эксперимента #", // из: SaveMenuPatcher.BuildSlotTooltip
+    " fracture...": " перелом...", // из: DiscordManager.LargestDanger
+    " limbs": "", // из: DiscordManager.PopulateBodyRuleValues  
+    " limbs are": " конечностей", // из: DiscordManager.LargestDanger
+    " run time</size>\n<size=60%><color=grey>": " время забега</size>\n<size=60%><color=grey>", // из: SaveSlotListView.UpdateRow
+    ")\n(Click here to open the github release)": ")\n(Нажми чтобы открыть релиз на GitHub)", // из: UpdateChecker.CreateUpdateUIDelayed (итератор)
+    ".\n\nSeed: ": ".\n\nСид: ", // из: SaveMenuPatcher.BuildSlotTooltip
+    "<color=#66ccff>[MP Client]</color>": "<color=#66ccff>[МП Клиент]</color>", // из: SaveSlotListView.UpdateRow
+    "<color=#66ccff>[MP Host]</color>": "<color=#66ccff>[МП Хост]</color>", // из: SaveSlotListView.UpdateRow
+    "<size=70%><color=grey>Empty</color></size>": "<size=70%><color=grey>Пусто</color></size>", // из: SaveSlotListView.UpdateRow
+    "A limb is": "конечности", // из: DiscordManager.LargestDanger
+    "Being tranquilized.!": "Под транквилизатором!", // из: DiscordManager.BuildTutorialState
+    "Bleeding Out!! {0:0.00}L/m bleed rate.": "Истекает кровью!! Со скоростью {0:0.00} л/мин.", // из: DiscordManager.LargestDanger
+    "Bookmark": "Заметка", // из: CraftFavourites.PlayerCamera_Start_Postfix -> PlayerCamera.Start
+    "Cardiac Arrest!! {0:0}% brain health.": "Остановка сердца!! {0:0}% здоровья мозга.", // из: DiscordManager.LargestDanger
+    "Cardiac arrest. No pulse detected.": "Остановка сердца. Пульса нет.", // из: DiscordManager.LargestDanger
+    "Chipless. Status unknown.": "Нечипированный. Статус неизвестен.", // из: DiscordManager.LargestDanger
+    "Click and type to rename this slot.": "Нажми чтобы переименовать слот", // из: SaveSlotListView.CreateNameField
+    "Click to activate mods.": "Нажми чтобы активировать моды.", // из: SaveSlotListView.CreateRow, SaveSlotListView.UpdateRow
+    "Click to bookmark this recipe.": "Нажми чтобы добавить рецепт в заметки.", // из: CraftFavourites.UpdateButton
+    "Click to continue...\n Or, click RMB/Esc to instantly close.": "Нажми чтобы продолжить...\nИли нажми ПКМ/Esc чтобы закрыть.", // из: PreRunScriptPatcher.GetString_Prefix -> Locale.GetString
+    "Click to load, right click to save current list as preset": "Нажми чтобы загрузить, ПКМ чтобы сохранить текущий список как пресет.", // из: ModManagementSettings.RefreshPresetButtons
+    "Click to unbookmark this recipe.": "Нажми чтобы убрать рецепт из закладок.", // из: CraftFavourites.UpdateButton
+    "Close": "Закрыть", // из: MainMenuSavePanel.BuildCloseButton, DiscordPresenceEditor.BuildPanel
+    "Close Game": "Закрыть игру", // из: ModManagementSettings.RefreshMenuAffordances
+    "Closes the game and applies any queued mod toggles. Relaunch to load the new set.": "Закрывает игру и применяет все запланированные изменения в списке активных модов. Чтобы загрузить новый набор, запустите игру снова.", // из: ModManagementSettings.RefreshMenuAffordances
+    "Comatose! {0:0}% brain health.": "В коме! {0:0}% здоровья мозга.", // из: DiscordManager.LargestDanger
+    "Connection Error": "Ошибка подключения", // из: QoLModSettings.BindLocaleRow (лямбда)
+    "Continue": "Продолжить", // из: SaveMenuPatcher.BuildSlotTooltip
+    "Continue MP Host": "Продолжить МП Хост", // из: SaveMenuPatcher.BuildSlotTooltip
+    "Continue vanilla run": "Продолжить стандартный забег", // из: MainMenuSavePanel.BuildContinueButton
+    "Corrupt": "Повреждён", // из: SaveSlotListView.UpdateRow
+    "Crafting": "Создание предметов", // из: CraftingModule.UpdateFillerCraftText
+    "Crafting {0}x": "Скрафтить {0}x", // из: CraftingModule.UpdateFillerCraftText
+    "Currently attempting the basics course": "Сейчас проходит обучение по базе", // из: DiscordManager.BuildTutorialState
+    "Currently attempting the crafting course": "Сейчас проходит обучение по крафту", // из: DiscordManager.BuildTutorialState
+    "Currently attempting the first aid course": "Сейчас проходит обучение по первой помощи", // из: DiscordManager.BuildTutorialState
+    "Dead": "Мёртв", // из: DiscordPresenceSettings.ExpandTokens
+    "Deceased (": "Покойник (", // из: DiscordManager.BuildPresenceContext
+    "Deceased (Tutorial)": "Покойник (Туториал)", // из: DiscordManager.BuildPresenceContext
+    "Delete": "Удалить", // из: SaveSlotListView.CreateRow
+    "Depth: Unknown..": "Глубина: Неизвестно...", // из: DiscordPresenceSettings.Render, DiscordPresenceSettings.ExpandTokens, DiscordManager.BuildPresenceContext
+    "Preparing to descend...": "Готовится к спуску...", // из: DiscordPresenceSettings.Render, DiscordManager.BuildPresenceContext
+    "Descending the {0} ({1}m)": "Спускается с: {0} ({1}м)", // из: DiscordManager.BuildPresenceContext
+    "Dessicated! {0:0}% thirst.": "Высушен! {0:0}% жажды.", // из: DiscordManager.LargestDanger
+    "Details": "Подробнее", // из: SaveSlotListView.CreateRow, DiscordPresenceEditor.BuildPanel
+    "Died at {0}m": "Умер на глубине {0}м", // из: DiscordManager.BuildPresenceContext
+    "Died in tutorial": "Умер в обучении", // из: DiscordManager.BuildPresenceContext
+    "Disable": "Выключить", // из: ModManagementSettings.PrepareSpawnedRow
+    "Disabled": "Выключено", // из: ModManagementSettings.PrepareSpawnedRow
+    "Disables/enables all layer modifiers.": "Переключает модификаторы слоёв", // из: LayerModifierPatcher.RegisterCommands_Postfix -> ConsoleScript.RegisterAllCommands
+    "Displays only items that have not been crafted before.": "Отображаются только те предметы, которые ранее не были скрафчены.", // из: UncraftedCraftFilter.PlayerCamera_Start_Postfix -> PlayerCamera.Start
+    "Displays the current world seed.": "Отобразить текущий сид.", // из: SaveSystemPatcher.RegisterCommands_Postfix -> ConsoleScript.RegisterAllCommands
+    "Downloading ": "Скачивание", // из: QoLModSettings.BindLocaleRow (лямбда)
+    "Drowning!! {0:0}% oxygen remaining.": "Тонет!! осталось {0:0}% кислорода.", // из: DiscordManager.LargestDanger
+    "Enable": "Включить", // из: ModManagementSettings.PrepareSpawnedRow
+    "Enabled": "Включено", // из: ModManagementSettings.PrepareSpawnedRow
+    "Experiencing a stroke. ({0:0}% severity).": "Переносит инсульт. (тяжесть {0:0}%).", // из: DiscordManager.LargestDanger
+    "Face Buttons:": "Лицевые кнопки:", // из: ControllerBindings.ListBindings
+    "Failed to reach GitHub": "Не получилось достучаться до GitHub", // из: QoLModSettings.BindLocaleRow (лямбда)
+    "Feeling a bit thirsty": "Немного хочет пить", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Feeling hungry": "Хочет кушать", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Feeling peckish": "Перекусил бы", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Feeling very thirsty": "Очень, очень сильно хочет пить", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Feeling {0} sick. ({1}% sickness)": "Испытывает {0} тошноту. ({1}% тошноты)", // из: DiscordManager.LargestDanger
+    "Feeling {0}... ({1:F1} happiness)": "Чувствует себя {0}... ({1:F1} настроения)", // из: DiscordManager.LargestDanger
+    "Feeling {0}{1} ({2:F1} happiness)": "Чувствует себя {0}{1} ({2:F1} настроения)", // из: DiscordManager.LargestDanger
+    "Fetching List...": "Получаем список...", // из: QoLModSettings.BindLocaleRow
+    "Fibrillation crisis! {0:0}% severity.": "Тяжлая фибрилляция! (тяжесть {0:0}%).", // из: DiscordManager.LargestDanger
+    "Fibrillation worsening... ({0:0}% severity).": "Ухудшение фибрилляции... (тяжесть {0:0}%).", // из: DiscordManager.LargestDanger
+    "Healing a ": "Лечит на ", // из: DiscordManager.LargestDanger
+    "Heatstroke! {0:F1}C body temp.": "Тепловой удар! Температура тела {0:F1}C", // из: DiscordManager.LargestDanger
+    "Hypertensive crisis! {0:0} mmHg.": "Гипертонический криз! {0:0} мм рт. ст.", // из: DiscordManager.LargestDanger
+    "Hypotensive! {0:0} mmHg.": "Гипотензия! {0:0} мм рт. ст.", // из: DiscordManager.LargestDanger
+    "Hypothermic! {0:F1}C body temp.": "Гипотермия! Температура тела {0:F1}C", // из: DiscordManager.LargestDanger
+    "Hypovolemic! {0:F2}L blood amount.": "Гиповолемический! {0:F2} л крови.", // из: DiscordManager.LargestDanger
+    "In septic shock! {0:0}% severity.": "При септическом шоке! (тяжесть {0:0}%).", // из: DiscordManager.LargestDanger
+    "In shock from {0}% pain!": "В шоке от {0}% боли!", // из: DiscordManager.LargestDanger
+    "In the Main Menu": "В меню", // из: DiscordPresenceSettings.Render, DiscordManager.BuildPresenceContext
+    "In the sandbox": "В песочнице", // из: DiscordManager.BuildTutorialState
+    "In the tutorial": "В обучении", // из: DiscordManager.BuildTutorialState
+    "In {0}% pain. Ouch!": "Испытывает {0}% боли. Ай!", // из: DiscordManager.LargestDanger
+    "Installed ": "Установлено", // из: QoLModSettings.BindLocaleRow (лямбда)
+    "Irradiated! {0:0}% severity.": "Облучён! (тяжесть {0:0}%).", // из: DiscordManager.LargestDanger
+    "Keeps the Ctrl-held item labels steady and shows up to 64 nearby items instead of 16.": "Фиксирует подписи предметов при удерживании Ctrl и отображает до 64 предметов поблизости вместо 16.", // из: QoLModuleManager.SetupRegistry
+    "Load": "Загрузить", // из: SaveSlotListView.CreateRow
+    "Load Save": "Загрузить сохранение", // из: MainMenuSavePanel.Build
+    "Locked": "Закрыто", // из: ModManagementSettings.PrepareSpawnedRow
+    "Lung failure! {0:0} thorax health.": "Отказ лёгких! {0:0} здоровье груди.", // из: DiscordManager.LargestDanger
+    "Minor": "Лёгкие", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Mod Presets {0}": "Пресеты {0}", // из: ModManagementSettings.RefreshPresetButtons
+    "Moderate": "Средние", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Mods": "Моды", // из: SaveSlotListView.CreateRow, ModManagementSettings.RegisterSettings, ModManagementSettings.GetCategoryIndex
+    "Mods: ": "Моды: ", // из: ModManagementSettings.DescribeMods
+    "Mods: none": "Моды: нет", // из: ModManagementSettings.DescribeMods
+    "No expedition data in Slot {0}.": "Нет данныхз об экспедиции в Слоте {0}", // из: SaveMenuPatcher.BuildSlotTooltip
+    "No settings match this search.": "По этому запросу настроек не найдено.", // из: SettingsMenuSearchController.CreateSearchUi
+    "OPTION\nMENU": "МЕНЮ\nНАСТРОЕК", // из: QoLSettingsMenu.BuildSettingsUI
+    "Open Nexus": "Nexus", // из: ModManagementSettings.EnsureOpenNexusButton, ModManagementSettings.CreateOpenNexusButton
+    "Packs loose items into the lightest containers. Hold Shift to also sort hands and mouth.": "Упаковывает разрозненные предметы в самые лёгкие контейнеры. Удерживай клавишу Shift, чтобы также упорядочить содержимое рук и рта.", // из: InventorySortButtonPatcher.PlayerCamera_Start_Postfix -> PlayerCamera.Start
+    "Parched of water!": "Изнывает от жажды!", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Play": "Играть", // из: QoLModSettings.CreatePlayButton
+    "Profound hypotension! {0:0} mmHg.": "Выраженная гипотензия! {0:0} мм рт. ст.", // из: DiscordManager.LargestDanger
+    "QoL\nSettings": "QoL\nНастройки", // из: QoLSettingsMenu.SetupCustomMenu (итератор)
+    "QoL is out of date! (": "QoL устарел! (", // из: UpdateChecker.CreateUpdateUIDelayed (итератор)
+    "RUNNING FROM AN ELDER THORNBACK!!": "УБЕГАЕТ ОТ ДРЕВНЕГО ШИПОХВОСТА!!", // из: DiscordManager.LargestDanger
+    "Removing shrapnel from the ": "Убирает осколки на ", // из: DiscordManager.LargestDanger
+    "Rename": "Переименовать", // из: SaveSlotListView.CreateNameField
+    "Resume the run the game itself last saved.": "Продолжить забег с момента последнего сохранения.", // из: MainMenuSavePanel.BuildContinueButton
+    "Resume your ": "Продолжить свой ", // из: SaveMenuPatcher.BuildSlotTooltip
+    "Return to the run settings.": "Вернуться к настройкам забега.", // из: MainMenuSavePanel.BuildCloseButton
+    "Right click to delete": "ПКМ чтобы удалить", // из: PreRunScriptPatcher.CreatePresetControl
+    "SAVE SLOTS": "СОХРАНЕНИЯ", // из: SaveSaveMenuPatcher.BuildSaveUI
+    "Save": "Сохранить", // из: SaveSlotListView.CreateRow
+    "Saved MP client snapshot to Slot {0}": "Сохранено МП клиенту в Слот {0}", // из: SaveSaveMenuPatcher.DoSaveCore; часть строки -> alert
+    "Saved MP host bundle to Slot {0}": "Сохранено МП пакет хоста в Слот {0}", // из: SaveSaveMenuPatcher.DoSaveCore; часть строки -> alert
+    "Saved to Slot {0}": "Сохранено в Слот {0}", // из: SaveSaveMenuPatcher.DoSaveCore; часть строки -> alert
+    "Search settings...": "Поиск настроек...", // из: SettingsMenuSearchController.CreateSearchUi
+    "Seed": "Сид", // из: SaveMenuPatcher.CreateSeedInput
+    "Select Language...": "Выбери язык...", // из: QoLModSettings.BindLocaleRow (лямбда)
+    "Sets the starting stat value used by the QoL skill allocation patch. Leave blank to use the character's default stats.": "Задает начальное значение характеристики, используемое QoL патчем. Оставь поле пустым, чтобы использовать стандартные характеристики вида.", // из: QoLModSettings.RegisterStartingStat
+    "Severe": "Тяжёлые", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "Severe hypertension! {0:0} mmHg.": "Тяжёлая гипертензия! {0:0} мм рт. ст.", // из: DiscordManager.LargestDanger
+    "Show Options": "Показать настройки", // из: QoLSettingsMenu.SetupCustomMenu (лямбда)
+    "Slot {0}": "Слот {0}", // из: SaveSlotRegistry.DefaultName
+    "Sort": "Сортировать", // из: InventorySortButtonPatcher.PlayerCamera_Start_Postfix -> PlayerCamera.Start
+    "Start a deterministic seeded run": "Запустить сидированный забег", // из: SaveMenuPatcher.CreateSeedInput
+    "Starving! {0:0}% fullness.": "Голоден! {0:0}% сытости.", // из: DiscordManager.LargestDanger
+    "Taking a nap... {0:0}% energy..": "Решил вздремнуть... {0:0}% энергии..", // из: DiscordManager.LargestDanger
+    "Tending a ": "Терпит на ", // из: DiscordManager.LargestDanger
+    "Treating {0:0.00}L/m of bleeding...": "Лечит {0:0.00} л/мин кровотечения...", // из: DiscordManager.LargestDanger
+    "Triggers:": "Триггеры:", // из: ControllerBindings.ListBindings
+    "True to set all to 0%, False to set to default": "True — установить всё на 0%, False — установить значения по умолчанию", // из: LayerModifierPatcher.RegisterCommands_Postfix -> ConsoleScript.RegisterAllCommands
+    "Tutorial": "Обучение", // из: DiscordManager.BuildPresenceContext
+    "Type to rename": "Переименовать", // из: PreRunScriptPatcher.NormalizePresetName, PreRunScriptPatcher.CustomSettingsHeaderRenameHandler.Configure, PreRunScriptPatcher.CustomSettingsHeaderRenameHandler.BeginRename (+1)
+    "Uncrafted only": "Только нескрафченные", // из: UncraftedCraftFilter.PlayerCamera_Start_Postfix -> PlayerCamera.Start
+    "Unknown": "Неизвестно", // из: SaveSlotListView.UpdateRow, SaveMenuPatcher.BuildSlotTooltip, StructureSpawnPatcher.GenerateObjectAtPos_Prefix -> WorldGeneration.GenerateObjectAtPos (+1)
+    "Valid actions: ": "Доступные действия: ", // из: ControllerBindings.ListActions
+    "Variables": "Переменные", // из: DiscordPresenceEditor.BuildPanel
+    "Waiting...": "Ждём...", // из: QoLModSettings.BindLocaleRow
+    "a bit": "небольшую", // из: DiscordManager.LargestDanger, DiscordManager.PopulateBodyRuleValues
+    "m deep": "м глубина", // из: SaveSlotListView.UpdateRow
+    "{0:0}% exhausted... phew..": "{0:0}% вымотан... уф..", // из: DiscordManager.LargestDanger
+    "{0}\nSaved: {1} enabled / {2} mods": "{0}\nСохранено: включено {1} из {2} модов", // из: ModManagementSettings.RefreshPresetButtons
+    "{0} brain damage! ({1:0}% brain health)": "{0} повреждения мозга! ({1:0}% здоровье мозга)", // из: DiscordManager.LargestDanger
+    "{0} {1} infected! ({2}% infection)": "{1} заражение {0}! ({2}% инфекции)", // из: DiscordManager.LargestDanger
+    "{0}.. ({1:0} hunger)": "{0}.. ({1:0} голод)", // из: DiscordManager.LargestDanger
+    "{0}.. ({1:0} thirst)": "{0}.. ({1:0} жажда)", // из: DiscordManager.LargestDanger
+    "suicidal": "отчаянно",
+    "depressed": "депрессивно",
+    "down": "подавленно",
+    "Near-starving": "Голодает",
+    "ecstatic": "в восторге",
+    "happy": "счастливым",
+    "content": "довольным",
+    "extremely": "очень сильную",
+    "very": "сильную",
+    "severely": "Ужасное",
+    "badly": "Серьезное",
+    "mildly": "Запущенное",
+    "Hide Visibility": "Спрятать", // из: WearableVisibilityPatcher.EnsureButton
+    "Hidden items will not show on the player character when worn on the body.": "Спрятанные предметы не будет видно на персонаже." // из: WearableVisibilityPatcher.EnsureButton
+
+  }
+}
