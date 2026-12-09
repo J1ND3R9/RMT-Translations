@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "mod": "com.gouxi.woundlicking",
+  "name": "First Lick",
+  "authors": "Floydba",
+  "locale": {
+    "other": {
+      "licking": "Зализать"
+    }
+  },
+  "hardcoded": {
+    "lick you wound": "Зализать свою рану", // из: WoundBubblePatch.Postfix -> WoundView.UpdateView
+    "lick your wound to seal it": "Залижи свою рану, чтобы она лучше затянулась." // из: LickWoundMinigame.GuideLocaleKey
+  }
+}

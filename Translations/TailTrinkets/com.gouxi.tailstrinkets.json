@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "mod": "com.gouxi.tailstrinkets",
+  "name": "Tails Trinkets",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "ropeglowfruit": "Светоплод на верёвочке", // glowfruit and rope
+      "ropeglowfruitdsc": "Светоплод прикреплённый к верёвке. Его можно подвесить у основания хвоста. Создаёт мягкое зелёное свечение и не занимает руки.", // A glowplant fruit lashed into a loop of rope so it can hang off the base of your tail. Soft green light, no hands needed, and it rots away eventually like the fruit it is.
+      "stringandballoon": "Воздушный шарик с ниткой", // string and balloon
+      "stringandballoondsc": "Воздушный шарик на ниточке! Можно привязать к хвосту. Никаких полезных функций не выполняет, разве что немного усиляет прыжок.", // A balloon on a bit of string, tied to your tail. Does nothing useful, might slightly boost your jump, which is the point.
+      "tailbell": "Нахвостный колокольчик", // tail bell
+      "tailbelldsc": "Маленький колокольчик с креплением на хвост. Благодаря ему о твоём существовании узнают до того, как тебя увидят.", // A small bell tied to the tail. Whoever wears it gets announced before they arrive.
+      "tailbelt": "Нахвостник", // tail belt
+      "tailbeltbloodcrystalshard": "Нахвостник с кровяным кристаллом", // tail belt /w bloodcrystalshard
+      "tailbeltbloodcrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным кровяным кристаллом. Он постепенно увеличивает объём твоей крови до нормального уровня.", // A leather belt for the base of your tail, with a yellow crystal hanging from it. The crystal seeps blood into anything it touches, slowly bringing you back up to normal.
+      "tailbeltdigestioncrystalshard": "Нахвостник с пищеварительным кристаллом", // tail belt /w digestioncrystalshard
+      "tailbeltdigestioncrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным пищеварительным кристаллом. Он высасывает яд и уменьшает тошноту.", // A leather belt for the base of your tail, with a purple crystal hanging from it. It feels as if it's taking matter out of your body, easing sickness and venom.
+      "tailbeltdsc": "Кожаный ремень для крепления на основание хвоста. Просто ремень и ничего более.", // A leather belt that loops around the base of your tail. Nothing more than a belt.
+      "tailbeltemissivecrystalshard": "Нахвостник со светящимся кристаллом", // tail belt /w emissivecrystalshard
+      "tailbeltemissivecrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным светящимся кристаллом. Хорошо освещает твой путь!", // A leather belt for the base of your tail, with a glimmering crystal hanging from it. Glows brightly, for a time, lighting the way for you.
+      "tailbeltgravbag": "Нахвостник с грависумкой", // tail gravbag
+      "tailbeltgravbagdsc": "Кожаный ремень для основания хвоста с прикреплённым экспериментальным контейнером, генерирующим отрицательную гравитацию. Она нейтрализует вес всего, что в ней находится, но имеет тенденцию взрываться, когда батарея почти разряжена.", // A leather belt with an experimental gravity bag hanging from it. Cancels out the weight of whatever the bag holds, and tends to go off when the battery dies.
+      "tailbeltoxygencrystalshard": "Нахвостник с кислородным кристаллом", // tail belt /w oxygencrystalshard
+      "tailbeltoxygencrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным кислородным кристаллом. Он ускоряет восстановление твоей выносливости.", // A leather belt for the base of your tail, with a pale crystal hanging from it. It bubbles away slowly, releasing oxygen into anything around it and speeding up your recovery.
+      "tailbeltreliefcrystalshard": "Нахвостник с болеутоляющим кристаллом", // tail belt /w reliefcrystalshard
+      "tailbeltreliefcrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным болеутоляющим кристаллом. Он снимает болевые ощущения.", // A leather belt for the base of your tail, with a dull red crystal hanging from it. You feel a little numb wearing it, and the pain fades while it's on.
+      "tailbeltroselight": "Нахвостник с фонарем розы", // Tail belt /w roselight
+      "tailbeltroselightdsc": "Кожаный ремень для основания хвоста с подвешенным фонарем розы. Она очень мило и ярко светится.", // A leather belt for the base of your tail, with a rose light growing out of it. It glows a soft pink and dies slowly, still attached to you.
+      "tailbeltsoothingcrystalshard": "Нахвостник с утешающим кристаллом", // tail belt /w soothingcrystalshard
+      "tailbeltsoothingcrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным утешающим кристаллом. Он постепенно повышает настроение.", // A leather belt for the base of your tail, with a green crystal hanging from it. It has a calming aura that slowly lifts your mood.
+      "tailbeltturbulentcrystalshard": "Нахвостник с турбулентным кристаллом", // tail belt /w turbulentcrystalshard
+      "tailbeltturbulentcrystalsharddsc": "Кожаный ремень для основания хвоста с подвешенным турбулентным кристаллом. Он увеличивает высоту прыжка.", // A leather belt for the base of your tail, with a blue crystal hanging from it. It vibrates with energy, and you jump noticeably higher while it's on.
+      "tailcharger": "Нахвостная динамо-машина", // Tail charger
+      "tailchargerdsc": "Ручная динамо-машина, прикреплённая к основанию твоего хвоста. Рукоятка свободно свисает и при ходьбе раскручивается, заряжая установленную в нём батарею.", // A crank charger strapped to the base of your tail. With the handle left dangling it winds itself as you walk, topping up whatever battery is sitting in it.
+      "tailfoodbox": "Нахвостный ланчбокс", // Tail foodbox
+      "tailfoodboxdsc": "Контейнер для еды, который крепится к основанию твоего хвоста. Позволяет держать при себе запас еды на один-два приёма, освобождая при этом руки.", // A food box hanging from a belt for the base of your tail. Keeps a meal or two on you, and off your hands.
+      "tailhairchip": "Нахвостная заколка", // Tail hairclip
+      "tailhairchipdsc": "Милая заколка для кончика твоего хвоста. Честно говоря, с ней ты выглядишь симпатично~", // A hairclip sized for the tip of your tail. Quite pretty looking, honestly.
+      "taillantern": "Нахвостный фонарь", // tail lantern
+      "taillanterndsc": "Кожаный ремень для основания хвоста с подвешенным фонарём.", // A leather belt for the base of your tail, with a small lantern hanging from it. Hands-free light that follows you around.
+      "tailleash": "Нахвостная цепочка", // tail leash
+      "tailleashdsc": "Два искусно выполненных кожаных ремня для основания хвоста с украшенными золотыми пряжками. Между двумя кольцами свисает золотая цепь.", // Two elaborate leather belts worn at the base of the tail, studded with gold buckles. A gold chain hangs between the two rings.
+      "taillightbulb": "Нахвостная лампочка", // Tail lightbulb
+      "taillightbulbdsc": "Обычная лампочка без плафона для основания хвоста. Работает от батарейки. Её можно безопасно носить в пасти ;)", // A bare lightbulb wired at the base of your tail. Runs off a battery, this one is safe for your mouth.
+      "tailmaterialpouch": "Нахвостная сумка для материалов", // Tail material pouch
+      "tailmaterialpouchdsc": "Брезентовый подсумок на ремнях для основания хвоста. В него помещаются только материалы для ремела, да и то меньше чем обычно.", // A canvas pouch on straps, sized for the base of your tail. It only ever swallows crafting materials, smaller than normal one.
+      "tailmp3player": "Нахвостный MP3-плеер", // Tail mp3 player
+      "tailmp3playerdsc": "Музыкальный плеер, прикреплённый к кончику твоего хвоста. В комплекте: список различных композиций, регулятор громкости и аккумулятор.", // A music player strapped to the tip of your tail. Comes with a song list, a volume knob and a battery that doesn't care what you think of the track.
+      "tailpouch": "Нахвостная сумка", // tail pouch
+      "tailpouchdsc": "Небольшая кожаная сумочка на ремешках для основания хвоста. Эдакий кармашек.", // A small leather pouch on straps, sized for the base of your tail. It's like a pocket pocket.
+      "tailscanner": "Нахвостный автоматический сканер местности", // Tail automatic terrainscanner
+      "tailscannerdsc": "Сканер местности для основания хвоста. Он непрерывно сканирует пространство и отслеживает твоё местоположение. Если решишь им воспользоваться, тебе явно понадобится больше чем одна средняя батарея.", // A terrain scanner strapped to the base of your tail, it keeps scanning and traces your location. You'll want more than one medium battery if you decide to use it
+      "tailscarf": "Нахвостный шарф", // tail scarf
+      "tailscarfdsc": "Холщовый шарф, обмотанный вокруг основания хвоста. Защищает от самого сильного холода, и выглядит лучше, чем можно было подумать.", // A canvas scarf wrapped around the base of the tail. Keeps the worst of the cold off, and looks better than it sounds.
+      "tailtourniquetmedkit": "Нахвостный жгут с аптечкой", // Tail tourniquet /w medkit
+      "tailtourniquetmedkitdsc": "Жгут для основания хвоста с прикреплённой аптечкой. Медицинские принадлежности, до которых легко дотянутся.", // A tourniquet strapped around the base of the tail, with a medkit hanging off it. Medical supplies you can reach without putting anything down.
+      "tailwaterbottle": "Нахвостная бутылка воды", // tail waterbottle
+      "tailwaterbottledsc": "Небольшая бутылка воды на ремешках для основания хвоста. Способ носить воду не занимая руки." // A small waterbottle on straps, sized for the base of your tail. hands-free water storage
+    }
+  },
+  "hardcoded": {
+    "Now Playing": "Играет", // из: Mp3Controller.BuildUI
+    "Volume": "Громк." // из: Mp3Controller.BuildUI
+  }
+}

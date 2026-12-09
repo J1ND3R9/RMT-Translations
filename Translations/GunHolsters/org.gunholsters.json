@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "mod": "org.gunholsters",
+  "name": "Gun Holsters",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "gun_sling": "Оружейный ремень", // Gun Sling
+      "gun_slingdsc": "Плечевой ремень для одного ружья или винтовки. Уменьшает вес переносимого оружия в нём на 15%.", // A shoulder sling for one Shotgun or Rifle. Reduces carried weapon weight by 15%.
+      "machete_sheath": "Ножны для мачете", // Machete Sheath
+      "machete_sheathdsc": "Усиленный брезентовый чехол с петлями для крепления на пояс. Предназначен для мачете и снижает его переносимый вес в них на 10%.", // A reinforced canvas sheath with suspension loops for a Belt. Holds a Machete and reduces its carried weight by 10%.
+      "thighholster_black": "Кобура (чёрная)", // Pistol Holster (Black)
+      "thighholster_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
+      "thighholster_desert": "Кобура (песочная)", // Pistol Holster (Tan)
+      "thighholster_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
+      "thighholster_green": "Кобура (оливковая)", // Pistol Holster (Olive)
+      "thighholster_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
+      "thighholster_strapped_black": "Набедренная кобура (чёрная)", // Pistol Holster (Strapped Black)
+      "thighholster_strapped_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
+      "thighholster_strapped_desert": "Набедренная кобура (песочная)", // Pistol Holster (Strapped Tan)
+      "thighholster_strapped_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
+      "thighholster_strapped_green": "Набедренная кобура (оливковая)", // Pistol Holster (Strapped Olive)
+      "thighholster_strapped_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%." // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
+    }
+  },
+  "alert": {
+    "Both holster positions are occupied or unavailable.": "Оба места для кобур заняты или недоступны.", // из: Plugin.ChooseHolsterSide
+    "Check the sheath contents.": "Проверь содержимое ножен.", // из: Plugin.QuickSingleItemGear
+    "Check the sling contents.": "Проверь содержимое ремня.", // из: Plugin.QuickSingleItemGear
+    "Finish handling the weapon before stowing it.": "Прекрати действия с оружием, прежде чем убрать его.", // из: Plugin.QuickHolster
+    "Holster contents are ambiguous.": "Содержимое кобуры... неизвестно?", // из: Plugin.QuickHolster
+    "Holster side: Left Arrow / Right Arrow. Esc cancels.": "Сторона кобуры: стрелка влево / стрелка вправ. Esc - отмена.", // из: Plugin.ChooseHolsterSide
+    "Quick equipment moves require active Together inventory support.": "Для хоткеев требуется включенная поддержка инвентаря в Together.", // из: Plugin.Update
+    "Select an empty hand to draw from the sling.": "Выбери свободную руку чтобы взять оружие из ремня.", // из: Plugin.QuickSingleItemGear
+    "Select an empty hand to draw the Machete.": "Выбери свободную руку чтобы достать мачете.", // из: Plugin.QuickSingleItemGear
+    "Select an empty, usable hand to draw from the sheath.": "Выбери пустую, рабочую руку, чтобы достать мачете из ножен.", // из: Plugin.BeforeSingleItemGearDrag
+    "Select an empty, usable hand to draw from the sling.": "Выбери пустую, рабочую руку, чтобы достать оружие из ремня.", // из: Plugin.BeforeSingleItemGearDrag
+    "That item does not fit the Gun Sling.": "Этот предмет не подходит к оружейному ремню.", // из: Plugin.QuickSingleItemGear
+    "The holster-side hand is unavailable.": "Рука со стороны кобуры недоступна.", // из: Plugin.QuickHolster
+    "The holster-side hand must be empty.": "Рука со стороны кобуры должна быть свободной.", // из: Plugin.QuickHolster
+    "The selected hand is unavailable.": "Выбранная рука недоступна.", // из: Plugin.QuickSingleItemGear
+    "The sheath only fits a Machete.": "Эти ножны подходят только для мачете.", // из: Plugin.QuickSingleItemGear
+    "Together declined the equipment move.": "Together отклонил запрос.", // из: TogetherIntegration.AfterReceipt
+    "Wear a Belt to equip the Machete Sheath.": "Надень пояс, чтобы закрепить на нём ножны для мачете.", // из: Plugin.BeforeWear
+    "Wear a Belt to use the Machete Sheath.": "Чтобы воспользоваться ножнами для мачете, надень ремень.", // из: Plugin.QuickSingleItemGear
+    "You need a belt or Trauma Rig for this holster.": "Для кобуры требуется ремень или тактическая разгрузка.", // из: Plugin.ChooseHolsterSide
+    "You need a belt or Trauma Rig to use this holster.": "Для использования кобуры требуется ремень или тактическая разгрузка." // из: Plugin.QuickHolster
+  }
+}
