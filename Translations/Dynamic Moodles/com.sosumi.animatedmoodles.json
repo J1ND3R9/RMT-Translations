@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "mod": "com.sosumi.animatedmoodles",
+  "name": "Dynamic Moodles",
+  "authors": "RaniAn",
+  "locale": {
+    "main": {},
+    "buildings": {},
+    "moodles": {},
+    "other": {
+      "gamesetdynmoodles.change_speed": "Скорость смены", // Change Speed
+      "gamesetdynmoodles.change_speeddsc": "Скорость смены уровня.", // Tier change speed.
+      "gamesetdynmoodles.change_style": "Анимация смены уровня", // Tier Change Animation
+      "gamesetdynmoodles.change_style0": "Толчок", // Punch
+      "gamesetdynmoodles.change_style1": "Покачивание", // Wiggle
+      "gamesetdynmoodles.change_style10": "Кувырок", // Tumbler
+      "gamesetdynmoodles.change_style11": "Ваниль", // Vanilla
+      "gamesetdynmoodles.change_style12": "Ваниль+", // VanillaPlus
+      "gamesetdynmoodles.change_style2": "Отскок", // Bounce
+      "gamesetdynmoodles.change_style3": "Вспышка", // FlashGlow
+      "gamesetdynmoodles.change_style4": "Переворот", // Flip
+      "gamesetdynmoodles.change_style5": "Пульс", // Heartbeat
+      "gamesetdynmoodles.change_style6": "Дрожь", // Shudder
+      "gamesetdynmoodles.change_style7": "Вращение с прыжком", // SpinHop
+      "gamesetdynmoodles.change_style8": "Сплющивание с отдачей", // SquashRebound
+      "gamesetdynmoodles.change_style9": "Маятник", // FlapClock
+      "gamesetdynmoodles.change_styledsc": "Смена уровня.", // Tier transition.
+      "gamesetdynmoodles.crit_pulse_speed": "Скорость пульсации критического", // Critical Pulse Speed
+      "gamesetdynmoodles.crit_pulse_speeddsc": "Множитель скорости пульсации и вспышек для критических мудлов.", // Pulse and flash speed multiplier for critical moodles.
+      "gamesetdynmoodles.critical_flash": "Критическое свечение", // Critical Glow
+      "gamesetdynmoodles.critical_flash0": "Нет", // None
+      "gamesetdynmoodles.critical_flash1": "Узкий ореол", // TightHalo
+      "gamesetdynmoodles.critical_flash2": "Пульсация значка", // BadgePulse
+      "gamesetdynmoodles.critical_flash3": "Смаз", // Smudge
+      "gamesetdynmoodles.critical_flashdsc": "Стиль свечения критического мудла.", // Critical glow style.
+      "gamesetdynmoodles.critical_style": "Стиль критического", // Critical Style
+      "gamesetdynmoodles.critical_style0": "Ваниль", // Vanilla
+      "gamesetdynmoodles.critical_style1": "Сердцебиение", // LubDub
+      "gamesetdynmoodles.critical_style2": "Вздох", // Gasp
+      "gamesetdynmoodles.critical_style3": "Дрожь", // Shiver
+      "gamesetdynmoodles.critical_style4": "Тревожный прыжок", // AlarmHop
+      "gamesetdynmoodles.critical_style5": "Вздрагивание", // Flinch
+      "gamesetdynmoodles.critical_style6": "Мягкая пульсация", // GentlePulse
+      "gamesetdynmoodles.critical_style7": "Нет", // None
+      "gamesetdynmoodles.critical_styledsc": "Анимация критического мудла.", // Critical moodle animation.
+      "gamesetdynmoodles.enabled": "Включить анимации", // Enable Animations
+      "gamesetdynmoodles.enableddsc": "Главный переключатель.", // Master switch.
+      "gamesetdynmoodles.entry_speed": "Скорость появления", // Entry Speed
+      "gamesetdynmoodles.entry_speeddsc": "Скорость появления.", // Entry speed.
+      "gamesetdynmoodles.entry_style": "Анимация появления", // Entry Animation
+      "gamesetdynmoodles.entry_style0": "Выскакивание", // Pop
+      "gamesetdynmoodles.entry_style1": "Подъём", // Rise
+      "gamesetdynmoodles.entry_style10": "Штамп", // Stamp
+      "gamesetdynmoodles.entry_style11": "Карточка", // CardSnap
+      "gamesetdynmoodles.entry_style12": "Ваниль", // Vanilla
+      "gamesetdynmoodles.entry_style13": "Ваниль+", // VanillaPlus
+      "gamesetdynmoodles.entry_style2": "Падение", // Drop
+      "gamesetdynmoodles.entry_style3": "Выезд справа", // SlideRight
+      "gamesetdynmoodles.entry_style4": "Пружина", // Elastic
+      "gamesetdynmoodles.entry_style5": "Переворот", // Flip
+      "gamesetdynmoodles.entry_style6": "Спираль", // Spiral
+      "gamesetdynmoodles.entry_style7": "Резкий зум", // SnapZoom
+      "gamesetdynmoodles.entry_style8": "Растворение", // Fade
+      "gamesetdynmoodles.entry_style9": "Сжатие", // Squeeze
+      "gamesetdynmoodles.entry_styledsc": "Появление мудлов.", // Moodle appearance.
+      "gamesetdynmoodles.exit_shift_delay": "Задержка сдвига после исчезновения", // Exit Shift Delay
+      "gamesetdynmoodles.exit_shift_delaydsc": "Задержка перед сдвигом мудлов после исчезновения одного из них.", // Delay before moodles slide after one disappears.
+      "gamesetdynmoodles.exit_speed": "Скорость исчезновения", // Exit Speed
+      "gamesetdynmoodles.exit_speeddsc": "Скорость исчезновения.", // Exit speed.
+      "gamesetdynmoodles.exit_style": "Анимация исчезновения", // Exit Animation
+      "gamesetdynmoodles.exit_style0": "Сжатие", // Shrink
+      "gamesetdynmoodles.exit_style1": "Всплытие", // FloatUp
+      "gamesetdynmoodles.exit_style10": "Ваниль", // Vanilla
+      "gamesetdynmoodles.exit_style11": "Ваниль+", // VanillaPlus
+      "gamesetdynmoodles.exit_style2": "Уход вниз", // FadeDown
+      "gamesetdynmoodles.exit_style3": "Выезд влево", // SlideLeft
+      "gamesetdynmoodles.exit_style4": "Раскрутка", // SpinOut
+      "gamesetdynmoodles.exit_style5": "Сплющивание", // Squish
+      "gamesetdynmoodles.exit_style6": "Призрак", // Ghost
+      "gamesetdynmoodles.exit_style7": "Растворение", // Fade
+      "gamesetdynmoodles.exit_style8": "Падение", // Fall
+      "gamesetdynmoodles.exit_style9": "Погружение", // SinkDown
+      "gamesetdynmoodles.exit_styledsc": "Исчезновение мудлов.", // Moodle dismissal.
+      "gamesetdynmoodles.layout_mode": "Режим раскладки", // Layout Mode
+      "gamesetdynmoodles.layout_mode0": "Простая", // Simple
+      "gamesetdynmoodles.layout_mode1": "Соты", // Honeycomb
+      "gamesetdynmoodles.layout_mode2": "Нет (без рядов)", // None (No Rows)
+      "gamesetdynmoodles.layout_modedsc": "Раскладка по рядам.", // Row layout.
+      "gamesetdynmoodles.max_per_row": "Максимум в ряду", // Max Per Row
+      "gamesetdynmoodles.max_per_rowdsc": "Мудлов в ряду до переноса.", // Moodles per row before wrapping.
+      "gamesetdynmoodles.pulldown_delay": "Задержка опускания", // Pull-Down Delay
+      "gamesetdynmoodles.pulldown_delaydsc": "Дополнительная пауза перед опусканием верхних мудлов.", // Extra breath before upper moodles drop down.
+      "gamesetdynmoodles.refresh_rate": "Частота обновления мудлов", // Moodle Refresh Rate
+      "gamesetdynmoodles.refresh_ratedsc": "Как часто пересчитываются мудлы (в ванили 0,50 с).", // How often moodles are re-evaluated (vanilla is 0.50s).
+      "gamesetdynmoodles.rowwrap_delay": "Задержка оповещения сдвига", // Shift Telegraph Delay
+      "gamesetdynmoodles.rowwrap_delaydsc": "Пауза перед движением сдвигаемых мудлов.", // Telegraph delay before shifted moodles move.
+      "gamesetdynmoodles.shift_box": "Обводка рамки сдвига", // Shift Box Outline
+      "gamesetdynmoodles.shift_boxdsc": "Подсветка рамки при переносе ряда.", // Box highlight on row wrap.
+      "gamesetdynmoodles.shift_stagger": "Задержка сдвига", // Shift Drag Delay
+      "gamesetdynmoodles.shift_staggerdsc": "Задержка для каждого сдвигаемого мудла.", // Drag delay per shifted moodle.
+      "gamesetdynmoodles.shift_style": "Анимация сдвига ряда", // Row Shift Animation
+      "gamesetdynmoodles.shift_style0": "Плавная пружина", // SmoothSpring
+      "gamesetdynmoodles.shift_style1": "Прыжок", // Hop
+      "gamesetdynmoodles.shift_style2": "Скольжение", // Glide
+      "gamesetdynmoodles.shift_style3": "Резкий отскок", // SnapBounce
+      "gamesetdynmoodles.shift_style4": "Дуга", // ArcDrop
+      "gamesetdynmoodles.shift_style5": "Упругое скольжение", // ElasticSlide
+      "gamesetdynmoodles.shift_style6": "Ваниль", // Vanilla
+      "gamesetdynmoodles.shift_styledsc": "Движение при сдвиге ряда.", // Row move motion.
+      "gamesetdynmoodles.sort_mode": "Режим сортировки", // Sort Mode
+      "gamesetdynmoodles.sort_mode0": "Естественная", // Natural
+      "gamesetdynmoodles.sort_mode1": "По интенсивности", // Intensity
+      "gamesetdynmoodles.sort_mode2": "По группам", // Grouped
+      "gamesetdynmoodles.sort_modedsc": "Порядок сортировки мудлов.", // Moodle sorting order.
+      "gamesetdynmoodles.staggered_entry": "Каскадное появление", // Staggered Entry
+      "gamesetdynmoodles.staggered_entrydsc": "Появление мудлов по очереди, когда их несколько." // Stagger entries when multiple appear.
+    }
+  },
+  "hardcoded": {
+    "Dynamic Moodles": "Динамические мудлы", // Dynamic Moodles — название категории настроек
+    "<color=orange>Unknown action '": "<color=orange>Неизвестное действие '", // часть строки: Unknown action '<...>'. Use add, remove, rand, or clear.
+    "'. Use add, remove, rand, or clear.</color>": "'. Используйте add, remove, rand или clear.</color>", // часть строки: Unknown action '<...>'. Use add, remove, rand, or clear.
+    "<color=red>MoodleManager not active. Must be inside a game world.</color>": "<color=red>MoodleManager не активен. Нужно находиться в игровом мире.</color>", // <color=red>MoodleManager not active. Must be inside a game world.</color>
+    "<color=red>No moodle icons found in MoodleManager.</color>": "<color=red>В MoodleManager не найдено иконок мудлов.</color>", // <color=red>No moodle icons found in MoodleManager.</color>
+    "testmoodle add|remove|rand|clear [count]": "testmoodle add|remove|rand|clear [количество]", // текст: Command:.ctor#description
+    "Usage: testmoodle add|remove|rand|clear [count]": "Использование: testmoodle add|remove|rand|clear [количество]", // Usage: testmoodle add|remove|rand|clear [count]
+    "No active test moodles. Use 'testmoodle add [count]' first.": "Нет активных тестовых мудлов. Сначала используйте 'testmoodle add [количество]'.", // No active test moodles. Use 'testmoodle add [count]' first.
+    "Randomized <color=green>{0}</color> test moodle(s) to trigger change animations.": "Рандомизировано <color=green>{0}</color> тестовых мудл(ов) для проверки анимации смены.", // Randomized <color=green>{0}</color> test moodle(s) to trigger change animations.
+    "Added <color=green>{0}</color> test moodle(s). Total: {1}": "Добавлено <color=green>{0}</color> тестовых мудл(ов). Всего: {1}", // Added <color=green>{0}</color> test moodle(s). Total: {1}
+    "No test moodles to remove.": "Нет тестовых мудлов для удаления.", // No test moodles to remove.
+    "Removed <color=orange>{0}</color> test moodle(s). Remaining: {1}": "Удалено <color=orange>{0}</color> тестовых мудл(ов). Осталось: {1}", // Removed <color=orange>{0}</color> test moodle(s). Remaining: {1}
+    "Cleared all <color=orange>{0}</color> test moodle(s).": "Удалены все <color=orange>{0}</color> тестовых мудл(ов)." // Cleared all <color=orange>{0}</color> test moodle(s).
+  },
+  "moodle": {
+    "Test {0} #{1}": "Тест {0} #{1}" // Test {0} #{1}; текст: MoodleManager:AddMoodle#name
+  }
+}

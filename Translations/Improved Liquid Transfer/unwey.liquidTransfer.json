@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "mod": "unwey.liquidTransfer",
+  "name": "Improved Liquid Transfer",
+  "authors": "RaniAn",
+  "locale": {
+    "other": {
+      "gamesetunwey_fluidcontrols": "Перенос жидкостей: Показывать управление",
+      "gamesetunwey_fluidcontrolsdsc": "Показывает подсказку по дополнительному управлению переносом жидкостей. По умолчанию выключено.",
+      "gamesetunwey_fluidaudio": "Перенос жидкостей: Звуки интерфейса",
+      "gamesetunwey_fluidaudiodsc": "Включает или выключает звуковое сопровождение интерфейса."
+    }
+  },
+  "hardcoded": {
+    "<size=60%><color=yellow>←→KEYS </color>&<color=yellow> MWHEEL</color>\n<color=yellow>SHIFT</color> x5 / <color=yellow>CTRL</color> x10\n<color=yellow>ENTER</color> Confirm</size>": "\n<size=60%><color=yellow>← Стрелки →</color>\nили\n<color=yellow>↑ Колесо мыши ↓</color>\n<color=yellow>SHIFT</color> x5 / <color=yellow>CTRL</color> x10\n<color=yellow>ENTER</color> Подтвердить</size>"
+  }
+}

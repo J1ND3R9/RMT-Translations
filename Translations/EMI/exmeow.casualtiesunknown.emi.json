@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "mod": "exmeow.casualtiesunknown.emi",
+  "name": "EMI",
+  "authors": "RaniAn",
+  "locale": {
+    "main": {},
+    "buildings": {},
+    "moodles": {},
+    "other": {}
+  },
+  "hardcoded": {
+    "RECIPE": "РЕЦЕПТ", // RECIPE
+    "TREE": "ДЕРЕВО", // TREE
+    "CATALOG": "КАТАЛОГ", // CATALOG
+    "RESOURCES": "РЕСУРСЫ", // RESOURCES
+    "QUALITIES": "СВОЙСТВА", // QUALITIES
+    "Search resources or IDs": "Поиск ресурсов или ID", // Search resources or IDs
+    "CLEAR SEARCH": "ОЧИСТИТЬ ПОИСК", // CLEAR SEARCH
+    "BACK": "НАЗАД", // BACK
+    "PRODUCER RECIPES": "РЕЦЕПТЫ ПРОИЗВОДСТВА", // PRODUCER RECIPES
+    "USAGE RECIPES": "РЕЦЕПТЫ ПРИМЕНЕНИЯ", // USAGE RECIPES
+    "NO MATCHING RECIPES": "НЕТ ПОДХОДЯЩИХ РЕЦЕПТОВ", // NO MATCHING RECIPES
+    "NO CANDIDATES": "НЕТ ВАРИАНТОВ", // NO CANDIDATES
+    "FAVORITED": "В ИЗБРАННОМ", // FAVORITED
+    "NOT FAVORITED": "НЕ В ИЗБРАННОМ", // NOT FAVORITED
+    "RESELECT FAVORITE": "ВЫБЕРИТЕ ИЗБРАННОЕ ЗАНОВО", // RESELECT FAVORITE
+    "CANNOT FAVORITE REPAIR RECIPE": "РЕЦЕПТ РЕМОНТА НЕЛЬЗЯ В ИЗБРАННОЕ", // CANNOT FAVORITE REPAIR RECIPE
+    "QUALITY CHOICE LOCKED": "ВЫБОР СВОЙСТВА ЗАБЛОКИРОВАН", // QUALITY CHOICE LOCKED
+    "RECIPE LOCKED": "РЕЦЕПТ ЗАБЛОКИРОВАН", // RECIPE LOCKED
+    "RESET": "СБРОС", // RESET
+    "NO PINNED RECIPE": "НЕТ ИЗБРАННОГО РЕЦЕПТА", // NO PINNED RECIPE
+    "SELECT MATERIAL": "ВЫБРАТЬ МАТЕРИАЛ", // SELECT MATERIAL
+    "SELECT RECIPE": "ВЫБРАТЬ РЕЦЕПТ", // SELECT RECIPE
+    "CHANGE MATERIAL": "СМЕНИТЬ МАТЕРИАЛ", // CHANGE MATERIAL
+    "USE QUALITY REQUIREMENT": "ИСПОЛЬЗОВАТЬ ТРЕБОВАНИЕ СВОЙСТВА", // USE QUALITY REQUIREMENT
+    "STOP HERE": "ОСТАНОВИТЬСЯ ЗДЕСЬ", // STOP HERE
+    "COLLAPSE": "СВЕРНУТЬ", // COLLAPSE
+    "EXPAND": "РАЗВЕРНУТЬ", // EXPAND
+    "OPEN": "ОТКРЫТЬ", // OPEN
+    "HIDE": "СКРЫТЬ", // HIDE
+    "USES DURABILITY": "ТРАТИТ ПРОЧНОСТЬ", // USES DURABILITY
+    "Made using the selected recipe": "Сделано по выбранному рецепту", // Made using the selected recipe
+    "CYCLE BOUNDARY": "ГРАНИЦА ЦИКЛА", // CYCLE BOUNDARY
+    "NO PRODUCER": "НЕТ ПРОИЗВОДСТВА", // NO PRODUCER
+    "FINAL PRODUCT": "КОНЕЧНЫЙ ПРОДУКТ", // FINAL PRODUCT
+    "ingredients": "ингр.", // ingredients
+    "CLOSE": "ЗАКРЫТЬ", // CLOSE
+    "REMAINING MATERIALS": "ОСТАЛОСЬ МАТЕРИАЛОВ", // REMAINING MATERIALS
+    "ALL MATERIALS AVAILABLE": "ВСЕ МАТЕРИАЛЫ В НАЛИЧИИ", // ALL MATERIALS AVAILABLE
+    "quality": "свойство", // quality
+    "View the original recipe list": "Просмотр оригинального списка рецептов", // View the original recipe list
+    "View the crafting tree for the pinned recipe": "Просмотр дерева крафта для избранного рецепта", // View the crafting tree for the pinned recipe
+    "Browse all items, liquids, qualities, and related recipes": "Просмотр всех предметов, жидкостей, свойств и связанных рецептов", // Browse all items, liquids, qualities, and related recipes
+    "Browse all items and liquids": "Просмотр всех предметов и жидкостей", // Browse all items and liquids
+    "Browse crafting qualities and their candidate resources": "Просмотр свойств крафта и подходящих к ним ресурсов", // Browse crafting qualities and their candidate resources
+    "Filter resources by localized name or internal ID": "Фильтрация ресурсов по названию или внутреннему ID", // Filter resources by localized name or internal ID
+    "Clear the current resource filter": "Сброс текущего фильтра ресурсов", // Clear the current resource filter
+    "Return to the previous catalog view": "Вернуться к предыдущему экрану каталога", // Return to the previous catalog view
+    "Unfavorite the corresponding recipe in the catalog": "Уберите соответствующий рецепт из избранного в каталоге", // Unfavorite the corresponding recipe in the catalog
+    "Unfavorite the corresponding choice in the quality catalog": "Уберите соответствующий выбор из избранного в каталоге свойств", // Unfavorite the corresponding choice in the quality catalog
+    "Clear material and recipe selections in the tree": "Сбросить выбор материалов и рецептов в дереве крафта", // Clear material and recipe selections in the tree
+    "Close the current selection window": "Закрыть текущее окно выбора", // Close the current selection window
+    "Keep the quality requirement without choosing a material": "Оставить требование по свойству без выбора конкретного материала", // Keep the quality requirement without choosing a material
+    "Choose another material for this quality requirement": "Выбрать другой материал для этого требования по свойству", // Choose another material for this quality requirement
+    "Keep this material as a leaf and stop expanding its recipe": "Оставить материал конечной точкой и не раскрывать его рецепт", // Keep this material as a leaf and stop expanding its recipe
+    "Hide descendants of every node using this recipe without changing the plan": "Скрыть все ветви, использующие этот рецепт, не меняя план крафта", // Hide descendants of every node using this recipe without changing the plan
+    "Show descendants of every node using this recipe": "Показать все ветви, использующие этот рецепт", // Show descendants of every node using this recipe
+    "Open the latest release page in a browser": "Открыть страницу последнего релиза в браузере", // Open the latest release page in a browser
+    "Hide this update notice until the game restarts": "Скрыть это уведомление до перезапуска игры", // Hide this update notice until the game restarts
+    "The current crafting plan cannot be completed": "Текущий план крафта невыполним", // The current crafting plan cannot be completed
+    "The current crafting plan may fail": "Текущий план крафта может завершиться ошибкой", // The current crafting plan may fail
+    " (requires INT level ": " (требуется уровень ИНТ ", //  (requires INT level 
+    "! New version available: ": "! Доступна новая версия: ", // ! New version available: 
+    "Needs ": "Нужно ", // Needs 
+    " in one container": " в одной ёмкости", //  in one container
+    " use required": " использование", //  use required
+    " uses required": " использований", //  uses required
+    "Tool": "Инструмент", // Tool
+    "Item": "Предмет", // Item
+    " with ": " со свойством ", //  with 
+    "Liquid with ": "Жидкость со свойством ", // Liquid with 
+    " quality required": " свойства (требуется)", //  quality required
+    " quality required)": " свойства)", //  quality required)
+    " quality per mL": " свойства на мл", //  quality per mL
+    "Quality ": "Свойство: ", // Quality 
+    "INT ": "ИНТ ", // INT 
+    " candidate": " вариант", //  candidate
+    " candidates": " вариантов", //  candidates
+    "Choose a material for ": "Выберите материал для ", // Choose a material for 
+    "Choose a producer for ": "Выберите рецепт производства для " // Choose a producer for 
+  }
+}
