@@ -13,6 +13,8 @@ using System.IO.Compression;
 using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.Json.Nodes;
+using System.Text;
+using System.Security.Cryptography;
 
 string root = Path.GetFullPath(args.Length > 0 ? args[0] : ".");
 string output = Path.GetFullPath(args.Length > 1 ? args[1] : "_site");
@@ -148,6 +150,7 @@ foreach (string dir in modDirs)
         string zipName = id + ".zip";
         WriteZip(Path.Combine(downloadsDir, zipName), id, dir, files);
         entry["download"] = "downloads/" + zipName;     // относительный путь: сайт живёт по адресу /<репо>/
+        entry["hash"] = ContentHash(dir, files);
     }
 
     var authorKeys = new JsonArray();
@@ -242,6 +245,19 @@ string? LastChanged(List<string> files)
     }
     catch (System.ComponentModel.Win32Exception) { /* git не найден — ниже дата файла */ }
     return files.Max(f => File.GetLastWriteTimeUtc(f)).ToString("yyyy-MM-dd");
+}
+
+string ContentHash(string dir, IEnumerable<string> files)
+{
+    using var sha = SHA256.Create();
+    string Hex(byte[] data) => BitConverter.ToString(sha.ComputeHash(data)).Replace("-", "").ToLowerInvariant();
+
+    var lines = files
+        .Select(f => new { Full = f, Rel = f.Substring(dir.Length + 1).Replace('\\', '/') })
+        .OrderBy(f => f.Rel, StringComparer.Ordinal)
+        .Select(f => f.Rel + "\t" + Hex(File.ReadAllBytes(f.Full)));
+
+    return Hex(Encoding.UTF8.GetBytes(string.Join("\n", lines)));
 }
 
 // В архиве лежит папка мода целиком (CasualtyPsychology/…): игрок распаковывает его в
