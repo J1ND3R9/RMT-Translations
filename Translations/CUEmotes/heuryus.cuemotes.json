@@ -1,0 +1,122 @@
+{
+  "format": 1,
+  "mod": "heuryus.cuemotes",
+  "name": "CU Emotes",
+  "authors": "Floydba, Nich",
+  "locale": {
+    "other": {
+      "cuemotes_accept_failed": "Не удалось принять:\n{0}", // Accept failed: {0}
+      "cuemotes_accepted_coming": "Принято, {0} уже идёт\n(двинься, чтобы отменить)", // Accepted, {0} is coming (move to cancel)
+      "cuemotes_almost_dry": "Ты почти сухой, остальное высохнет само", // You're almost dry, the rest will dry on its own
+      "cuemotes_already_dry": "Ты уже сухой", // You're already dry
+      "cuemotes_cant_accept": "Нельзя принять:\n{0}", // Can't accept: {0}
+      "cuemotes_cant_emote": "Нельзя выполнить эмоцию:\n{0}", // Can't emote: {0}
+      "cuemotes_cant_offer": "Нельзя предложить: {0}", // Can't offer: {0}
+      "cuemotes_drier": "Ты стал суше", // You feel drier
+      "cuemotes_duo_cancelled": "Парная эмоция отменена", // Duo emote cancelled
+      "cuemotes_duo_interrupted": "Парная эмоция прервана:\n{0}", // Duo emote interrupted: {0}
+      "cuemotes_need_player": "Нужен другой игрок (кооператив)", // Needs another player (co-op)
+      "cuemotes_offer_accept": "ПКМ: принять", // right-click: accept
+      "cuemotes_offer_accept_key": "ПКМ или {0}: принять", // right-click or {0}: accept
+      "cuemotes_offer_waiting": "Ждём, пока кто-нибудь примет\n(ПКМ или {0})...", // Waiting for someone to accept (right-click or {0})…
+      "cuemotes_offer_waiting_nokey": "Ждём, пока кто-нибудь примет (ПКМ)...", // Waiting for someone to accept (right-click)…
+      "cuemotes_other_attacked": "другой игрок атаковал", // the other player attacked
+      "cuemotes_other_fell": "другой игрок упал", // the other player fell
+      "cuemotes_other_inventory": "другой игрок открыл инвентарь", // the other player opened the inventory
+      "cuemotes_other_jumped": "другой игрок прыгнул", // the other player jumped
+      "cuemotes_other_moved": "другой игрок двинулся", // the other player moved
+      "cuemotes_other_threw": "другой игрок бросил предмет", // the other player threw an item
+      "cuemotes_other_unconscious": "другой игрок потерял сознание", // the other player passed out
+      "cuemotes_part_back_arm": "задняя рука", // back arm
+      "cuemotes_part_back_hand": "задняя лапа", // back hand
+      "cuemotes_part_back_leg": "задняя нога", // back leg
+      "cuemotes_part_front_arm": "передняя рука", // front arm
+      "cuemotes_part_front_hand": "передняя лапа", // front hand
+      "cuemotes_part_front_leg": "передняя нога", // front leg
+      "cuemotes_part_head": "голова", // head
+      "cuemotes_part_torso": "торс", // torso
+      "cuemotes_player_n": "игрок {0}", // player {0}
+      "cuemotes_reason_already_accepted": "уже принято, ждём ответа", // already accepted, waiting for a reply
+      "cuemotes_reason_already_shaking": "ты уже отряхиваешься", // already shaking off
+      "cuemotes_reason_asleep": "ты спишь", // asleep
+      "cuemotes_reason_attacking": "ты атакуешь", // attacking
+      "cuemotes_reason_busy": "ты уже в парной эмоции", // already in a two-player emote
+      "cuemotes_reason_climbing": "ты карабкаешься", // climbing
+      "cuemotes_reason_exercising": "ты тренируешься", // exercising
+      "cuemotes_reason_hands_full": "лапы заняты", // hands full
+      "cuemotes_reason_hands_missing": "нет лап", // hands missing
+      "cuemotes_reason_holding": "{0} держит предмет", // {0} is holding an item
+      "cuemotes_reason_in_air": "ты в воздухе", // in the air
+      "cuemotes_reason_in_shock": "ты в шоке", // in shock
+      "cuemotes_reason_in_water": "ты в воде", // in water
+      "cuemotes_reason_missing": "отсутствует: {0}", // {0} missing
+      "cuemotes_reason_move_closer": "подойди ближе", // move closer
+      "cuemotes_reason_movement_blocked": "движение заблокировано", // movement blocked
+      "cuemotes_reason_moving": "ты двигаешься", // moving
+      "cuemotes_reason_no_character": "персонаж не найден", // character not found
+      "cuemotes_reason_no_fur": "нет шерсти, чтобы отряхиваться", // no fur to shake
+      "cuemotes_reason_no_limb": "нет свободной конечности", // no limb available
+      "cuemotes_reason_offerer_unable": "другой игрок больше не может это выполнить", // the other player can no longer do it
+      "cuemotes_reason_old_version": "версия другого игрока не поддерживает предложения", // the other player's version can't accept offers
+      "cuemotes_reason_on_ground": "ты на земле", // on the ground
+      "cuemotes_reason_too_late": "слишком поздно", // too late
+      "cuemotes_reason_too_upset": "ты слишком отчаялся, чтобы сесть", // too desperate to sit
+      "cuemotes_reason_unconscious": "ты без сознания", // unconscious
+      "cuemotes_reason_wait": "подожди {0} сек", // wait {0} s
+      "cuemotes_sit_rest": "Отдых: выносливость восстанавливается быстрее", // At rest: stamina recovers faster
+      "cuemotes_update_available": "Доступен CU Emotes {1} (у тебя {0})", // CU Emotes {1} is available (you have {0})
+      "cuemotes_versions": "CU Emotes: разные версии (у тебя {0}, у игрока {1}: {2})", // CU Emotes: different versions (you {0}, player {1}: {2})
+      "cuemotes_wheel_cancel_offer": "(отменить предложение)", // (cancel offer)
+      "cuemotes_wheel_offer": "(предложить)", // (offer)
+      "cuemotes_wheel_page": "страница {0}/{1} - колёсико мыши", // page {0}/{1} - mouse wheel
+      "cuemotes_wheel_stop": "(остановить)", // (stop)
+      "cuemotes_wheel_title": "Эмоции" // Emotes
+    }
+  },
+  "alert": {
+    "Mannequin: no character nearby (console: spawncharacter 1 cursor)": "Манекен: рядом нет персонажа (В консоль: spawncharacter 1 cursor)",
+    "Mannequin: the emote could not start (see the log)": "Манекен: не удалось запустить эмоцию (см. логи)"
+  },
+  "text": {
+    "Clap": "Аплодировать",
+    "Sit down": "Сесть",
+    "Hug": "Обнять",
+    "Up top!": "Дай пять!",
+    "Head pat": "Погладить",
+    "Dance": "Танцевать",
+    "Shake off": "Отряхнуться",
+    "Groove": "Качаться в такт",
+    "Shrug": "Пожать плечами",
+    "Thumbs up": "Палец вверх",
+    "Wave": "Помахать",
+    "High five": "Дать пять",
+    // Реплики с эмоций
+    // Обнимашки
+    "I needed that.": "Мне это было нужно.",
+    "Mmh.": "Мм.",
+    "We'll make it.": "Мы справимся.",
+    // Погладить
+    "That feels nice.": "Это приятно.",
+    "Thanks.": "Спасибо.",
+    "Hehe.": "Хе-хе.",
+    // Поздороваться
+    "Hi!": "Привет!",
+    "Hey.": "Эй.",
+    "Hello there.": "Хэй там! Привет!",
+    // Дай пять
+    "Nice!": "Здорово!",
+    "Yeah!": "Да!"  
+  },
+  "hooks": [
+    {
+      "method": "CUEmotes.EmoteDefinition:NomPour",
+      "result": true
+    },
+    {
+      "method": "CUEmotes.EmotePlayer:Dire",
+      "args": [
+        "phrase"
+      ]
+    }
+  ]
+}

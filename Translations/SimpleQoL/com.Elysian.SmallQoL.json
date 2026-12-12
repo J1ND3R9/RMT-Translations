@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "mod": "com.Elysian.SmallQoL",
+  "name": "Simple QoL",
+  "authors": "Nich",
+  "hardcoded": {
+    "Adds a fixed-brightness light near the character's chest.": "Добавляет источник света с фиксированной яркостью в районе груди персонажа.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Adds pulsing Spike trap lights only to traps overlapping a dried bush. Hides them when the bush is removed or the trap moves away.": "Добавляет красную подсветку для ловушек, которые спрятаны под сухими кустами.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Always face the mouse": "Всегда направлять взгляд на курсор", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Auto-merge scrap metal": "Автоматическое объединение металлолома", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Automatically combines scrap metal toward 90%, allowing results up to 97%.": "Автоматически объединяет металлолом с прочностью ниже 90%, но не будет срабатывать, если результат окажется выше 97%.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Ceiling turret detection preview": "Отображать зону видимости потолочной турели", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Chest light": "Подсветка груди", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Climb assist range": "Радиус захвата", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Climb grab assist": "Помощь при захвате", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Container capacity hints": "Подсказки о вместимости контейнеров", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Enables dropping the item under the mouse with the assigned key.": "Позволяет сбрасывать предметы, наведя на них курсор и нажав назначенную клавишу.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Grabs the nearest climbable while pressing up, following your left or right input. A released rope is ignored for 0.3 seconds.": "При нажатии на клавишу \"Вверх\" персонаж хватается за ближайший объект, по которому можно карабкаться, ориентируясь на направление вашего движения (влево или вправо). После схода с веревки функция не работает в течений 0.3 сек.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Hidden trap warning lights": "Подсветка спрятанных ловушек", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Hide Healing and Metamorphic crystal flashes": "Скрыть эффекты кристаллов \"Исцеления\" и \"Метаморфозы\"", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Hide tooltip during liquid transfer": "Скрыть подсказки во время переливания жидкости", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Hides the screen flash and afterimage from Healing and Metamorphic crystals without changing their effects.": "Скрывает резкие эффекты и вспышки от кристаллов \"Исцеления\" и \"Метаморфозы\" (кристалы с девятого слоя). \nНе меняет их механику и предназначение.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Ignore attack recoil": "Убрать отдачу от атак", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Liquid amount snapping": "Округлять объем жидкости при переливе", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Liquid snap amount": "Шаг округления объема жидкости", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Liquid snap key": "Кнопка округления объема жидкости", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Picks up all items within the configured range.": "Подбирает все предметы в пределах заданного радиуса по нажатию заданной кнопки.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Prevents corpses, traps, turrets, enemies, and other look targets from overriding the mouse direction.": "Предотвращает ситуации, в которых трупы, ловушки, турели, враги и другие объекты могли \"отвлекать\" персонажа и заставлять его смотреть на них, а не на курсор.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Prevents favorited items from being dropped by Quick drop.": "Отключает выброс для \"Избранных\" предметов при использовании функции быстрого сброса.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Prevents the local player from being pushed backward when attacking walls, tiles, or glass shards.": "Отключает отталкивание игрока при ударе по плиткам и осколкам стекла. \n\nРаботает локально для включившего эту функцию игрока.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Prevents unrelated world tooltips from covering the liquid transfer interface.": "Предотвращает перекрытие интерфейса переливания жидкости другими интерфейсами игры.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Prioritizes matching specialized containers, then containers with the best encumbrance reduction.": "В первую очередь подбирает предмет в специализированный контейнер, а после - в наиболее эффективный по снижению веса.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Protect favorite items": "Защита для \"Избранных\" предметов", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Quick all pickup": "Быстрое поднятие предметов", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Quick all pickup key": "Кнопка быстрого поднятия предметов", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Quick all pickup range": "Зона быстрого поднятия предметов", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Quick drop item": "Быстрый дроп предметов", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Quick drop key": "Кнопка быстрого дропа", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Rapid hand-crank charging": "Быстрая динамо-зарядка", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Rapidly charges with the hand crank while preserving 50% stamina.": "Автоматически заряжает батарейку в динамо-заряднике, пока выносливость не упадет до 50%.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Rounds the transfer amount to the configured step while holding the assigned key.": "Округляет объем жидкости при переливаний до заданного шага при удержании назначенной клавиши.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Sets the climb assist distance from 1.5 to 3.0 units in 0.1-unit increments.": "Задает расстояние работы функций \"Помощь при захвате\".", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Sets the liquid transfer step from 1 to 25 mL in 1 mL increments.": "Задает шаг округления объема жидкости при переливаний.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Sets the nearby pickup range from 1 to 5 meters.": "Задает расстояние работы функций \"Быстрое поднятие предметов\"", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Show crystal properties on hover": "Показывать свойство кристалла при наведении", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Show other players' workout timers": "Показывать таймеры физических упражнений других игроков", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows a crystal's actual properties in its tooltip without examining it.": "Показывает свойства кристаллов с девятого слоя при наведений на них курсором без каких-либо действий.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows a red line up to the first solid wall or the turret's 200-unit range. Updates when walls change.": "Показывает, куда целится турель, в виде красного лазера.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows estimated workout times above other players. Does not affect your own timer.": "Отображает примерное время выполнения физических упражнений других игроков. На ваш собственный таймер это не влияет.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows excess weight on one line and outlines the lightest single item whose removal would make room. Display only.": "При недостатке места в контейнере отображает самый легкий из возможных предметов для дропа, который можно было бы заменить новым.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows nearby ceiling turrets' firing arcs and gauges. The faded edge is not a safe-distance limit. In Together multiplayer, the host's gauge shows detection time only, and clients see it only when a turret fires.": "Отображает зону действия потолочной турели и индикатор обнаружения. Прозрачный край не отображает безопасную зону действия турели. \n\nМультиплеер: индикатор у хоста показывает силу обнаружения, в то время как у клиента только момент стрельбы.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Shows time to the next STR/RES level above exercising characters. Remote estimates require recent synchronized XP.": "Отображает примерное время до повышения уровня STR/RES над персонажем во время физических упражнений. \n\nДля удаленных расчетов требуются актуальные, синхронизированные данные об опыте (XP).", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Sort by efficiency": "Сортировка по эффективности", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Suppress blueprint screen": "Не открывать крафт-меню при изучении чертежа", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther, PersistentSettingsFeature.Initialize
+    "Turret firing warning beam": "Лазер турелей", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Using a blueprint will no longer open the crafting screen.": "При изучений чертежей меню крафта больше не будет открываться.", // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+    "Workout time estimate": "Таймер физических упражнений" // из: LocaleGetOtherPatch.Postfix -> Locale.GetOther
+  }
+}

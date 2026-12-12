@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "mod": "ICEneco.ICEnecoCustomItemAPI",
+  "name": "Galaxy Gray Technology Company",
+  "authors": "Nich",
+  "locale": {
+    "main": {
+      "galaxybag": "Супергалактическая сумка", // Super Galaxy Bag
+      "galaxybagdsc": "Говорят, супергалактическая сумка вмещает целую вселенную! А ещё у неё есть антигравитационные свойства!", // Super Galaxy Bag is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxybandage": "Супергалактический бинт", // Super Galaxy Bandage
+      "galaxybandagedsc": "Одного этого бинта хватит, чтобы превратить в мумий тебя и всех встречных на пути. Останавливает кровотечение, лечит переломы, восстанавливает мышцы и помогает коже заживать. Защищает от инфекций.", // Super Galaxy Bandage - One roll can turn you and your teammates into mummies.Used to slow bleeding, immobilize fractures, restore muscle health, and aid skin healing. Resists infection.
+      "galaxybelt": "Супергалактический пояс", // Super Galaxy Belt
+      "galaxybeltdsc": "Говорят, супергалактический пояс вмещает целую вселенную! А ещё у него есть антигравитационные свойства!", // Super Galaxy Belt is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxybloodbag": "Галактический пакет крови", // galaxy BloodBag
+      "galaxybloodbagdsc": "Пакет для крови на 10 литров с волшебным свойством: он остаётся идеально чистым и лёгким, даже если наполнить его полностью. Также дезинфицирует любые части тела и раны.\n\nВливает жидкость не разом, как обычный пакет, а как шприц, со скоростью 100mL/s, чтобы ты не наблюдал, как савиан вливает в себя весь пакет за один раз.", // A 10L blood bag that won't be randomly contaminated by incoming water, which can be used for injection, at a rate of 100ml per second (because the blood drawing in this game is done all at once, so I disabled it; otherwise you would see exp drain itself in one go).
+      "galaxycanteen": "Галактическая фляга", // galaxy Canteen
+      "galaxycanteendsc": "Воду можно набирать прямо с земли, а ёмкость просто огромная! Фляга на 10 л, за один раз выпивается 100 мл.", // Water can be filled from the ground, with an extremely large capacity!Each time, A 10L canteen, drink 100 ml each time.
+      "galaxyjug": "Галактический кувшин для воды", // galaxy water jug
+      "galaxyjugdsc": "Воду можно набирать прямо с земли, а ёмкость невероятно огромная! Кувшин на 15 л, за один раз выпивается 100 мл.", // Water can be filled from the ground, with an extremely large capacity! However, it is not as large as the Galaxy Water Bottle because it is transparent!A 5L water jug, drink 100 ml each time.
+      "galaxylaserdrill": "Галактический лазерный бур", // galaxy Laser Drill
+      "galaxylaserdrilldsc": "Портативный бур, разработанный компанией Galaxy Gray Technology, мощнее обычных лазерных буров примерно в пять раз. Бурит на большем расстоянии и лучше справляется со сталью.", // A portable drill head developed by Galaxy Gray Technology Company has a power approximately five times that of ordinary laser drill heads. It can drill at a greater distance and is more effective on steel.
+      "galaxylegpouch": "Супергалактическая набедренная сумка", // Super Galaxy Leg Pouch
+      "galaxylegpouchdsc": "Говорят, супергалактическая набедренная сумка вмещает целую вселенную! А ещё у неё есть антигравитационные свойства!", // Super Galaxy Leg Pouch is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxymaterialpouch": "Супергалактическая сумка для материалов", // Super Galaxy Material Pouch
+      "galaxymaterialpouchdsc": "Говорят, супергалактическая сумка для материалов вмещает целую вселенную! А ещё у неё есть антигравитационные свойства!", // Super Galaxy Material Pouch is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxymedkit": "Супергалактическая аптечка", // Super Galaxy Medkit
+      "galaxymedkitdsc": "Говорят, супергалактическая аптечка вмещает целую вселенную! А ещё у неё есть антигравитационные свойства!", // Super Galaxy Medkit is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxymultitool": "Галактический мультитул", // Galaxy Multi Tool
+      "galaxymultitooldsc": "Мощный и пугающий универсальный набор инструментов: умеет забивать, резать, поджигать, нагревать...\nСам подзаряжается и чинится. С ним можно выкинуть все остальные инструменты для крафтов.\n\n<color=\"red\">Может использоваться в панели здоровья для ампутации сильно заражённых инфекцией конечностей.", // Powerful and terrifying multi-functional tool kit, capable of hammering, cutting, igniting, heating...\nIt can also automatically recharge and repair. With it, you can discard all other processing devices.\n\n<color="red">It can amputate severely infected limbs on the medical panel.
+      "galaxynutrientbar": "Галактический питательный батончик", // galaxy Nutrientbar
+      "galaxynutrientbardsc": "Белка в шесть раз больше, чем в говядине! Со вкусом курицы так ещё и хрустящий! Один укус - и ты сыт на целый день! \nПри укусе даёт +10 сытости", // Protein content is six times that of beef! Chicken flavor, crunchy! One bite can satisfy you for an entire day! + 10 increased satiety
+      "galaxypack": "Супергалактический рюкзак", // Super Galaxy Pack
+      "galaxypackdsc": "Говорят, супергалактический рюкзак вмещает целую вселенную! А ещё у него есть антигравитационные свойства!", // Super Galaxy Pack is said to be able to hold an entire universe! And it also has anti-gravity properties!
+      "galaxywaterball": "Галактический водяной шарик", // galaxy Waterball
+      "galaxywaterballdsc": "Шарики с питательными веществами: внешняя плёнка тает при контакте со слюной.\n+10 влаги; +1 сытости." // The water balls that contain nutrients will have their outer film melt when exposed to saliva; +10 moisture; +1 satiety.
+    },
+    "other": {
+      "cqcutting": "Резка", // Cutting
+      "cqfirestarter": "Розжиг", // Firestarter
+      "cqhammering": "Забивание", // Hammering
+      "cqheatsource": "Источник тепла", // Heatsource
+      "cqniangjiutaozhuang": "Баркит", // barKit хз где оно и что это
+      "cqelbowcannon_firesource": "Источник огня"
+    }
+  },
+  "alert": {
+    "This limb is not Mangled or severely infected.": "Эта конечность не изувечена и не сильно инфицирована."
+  }
+}
