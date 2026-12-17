@@ -492,11 +492,265 @@
       "casualtiestogether_setting_ui_discordrpc_publicjoin": "Разрешить вход через Discord всем желающим",
       "casualtiestogether_setting_ui_discordrpc_allowjoin_desc": "Кнопка входа в Discord RPC отображается только в том случае, если ты находишься на публичном сервере или являешься хостом публичного сервера, защищенного паролем.",
       "casualtiestogether_setting_ui_showvoicechatoverhead": "Скрыть значок ГС над головой",
-      "casualtiestogether_setting_ui_showvoicechatoverhead_desc": "Если отключено, ты всё равно сможешь видеть движения рта."
+      "casualtiestogether_setting_ui_showvoicechatoverhead_desc": "Если отключено, ты всё равно сможешь видеть движения рта.",
+      "casualtiestogether_plrint_feed_on": "Покушать",
+      "casualtiestogether_plrint_feed_on_tooltip": "Попросить кусь чтобы покушать.",
+      "casualtiestogether_plrint_bite_ask": "Дать Дюне укусить?",
+      "casualtiestogether_plrint_hug": "Обнять",
+      "casualtiestogether_plrint_hug_tooltip": "Небольшие обнимашки. Немного поднимает настроение.",
+      "casualtiestogether_plrint_hug_ask": "Обнимашки?",
+      "casualtiestogether_plrint_profile": "Профиль",
+      "casualtiestogether_plrint_trust": "Trust", // ??
+      "casualtiestogether_plrint_untrust": "Untrust", // ??
+      "casualtiestogether_plrint_profile_waiting": "Ждём настроек.",
+      "casualtiestogether_plrint_pat": "Погладить",
+      "casualtiestogether_plrint_pat_tooltip": "Погладить его по голове!",
+      "casualtiestogether_pat_far": "Слишком далеко для поглаживаний.",
+      "casualtiestogether_hug_far": "Слишком далеко для обнимашек.",
+      "casualtiestogether_hug_soon": "Слишком рано.",
+      "casualtiestogether_hug_busy": "Уже в объятиях!",
+      "casualtiestogether_mmct_profile": "Профиль",
+      "casualtiestogether_mmct_profile_whitelist": "Auto-allow Whitelist", // ??
+      "casualtiestogether_mmct_profile_strangers": "Чужие:",
+      "casualtiestogether_mmct_profile_trusted": "Доверенные:",
+      "casualtiestogether_mmct_allow_always": "Всегда",
+      "casualtiestogether_mmct_allow_unconscious": "Только без сознания",
+      "casualtiestogether_mmct_allow_infected": "Только заражённых",
+      "casualtiestogether_mmct_allow_never": "Никогда",
+      "casualtiestogether_mmct_allow_prompt": "Prompt", // ??
+      "casualtiestogether_plrint_drawblood_ask": "Разрешить взять у тебя кровь?",
+      "casualtiestogether_mmct_profile_pickup": "Разрежить чужакам поднимать тебя",
+      "casualtiestogether_mmct_profile_feed": "Разрежить чужакам есть / брать твою кровь",
+      "casualtiestogether_mmct_profile_inject": "Разрешить",
+      "casualtiestogether_mmct_profile_topical": "Разрешить игрокам делать тебе инъекции",
+      "casualtiestogether_mmct_profile_push": "Разрешить игрокам толкать тебя",
+      "casualtiestogether_mmct_profile_throw": "Разрешить игрокам бросать тебя",
+      "casualtiestogether_mmct_profile_dunebite": "Разрешить Дюне кусать тебя",
+      "casualtiestogether_mmct_profile_hug": "Разрешить игрокам обнимать тебя",
+      "casualtiestogether_mmct_profile_pat": "Разрешить игрокам гладить тебя",
+      "casualtiestogether_mmct_profile_amputate": "Разрешить игрокам ампутировать твои конечности",
+      "casualtiestogether_mmct_profile_playstyle": "Предпочитаемый стиль игры",
+      "casualtiestogether_mmct_profile_sleep": "Включить сон",
+      "casualtiestogether_mmct_sleep_enabled": "Включено",
+      "casualtiestogether_mmct_sleep_disabled": "Отключено",
+      "casualtiestogether_mmct_sleep_host": "Выбор хоста",
+      "casualtiestogether_mmct_profile_banned": "Забаненные игроки",
+      "casualtiestogether_mmct_profile_nobodybanned": "Никто не забанен",
+      "casualtiestogether_mmct_profile_unban": "Разбан",
+      "casualtiestogether_mmct_profile_editreason": "Изменить причину",
+      "casualtiestogether_mmct_profile_bantitle": "Бан",
+      "casualtiestogether_mmct_profile_banreason": "Причина (необяз.)",
+      "casualtiestogether_mmct_profile_bancancel": "Отмена",
+      "casualtiestogether_mmct_profile_banconfirm": "Забанить",
+      "casualtiestogether_mmct_trusted": "Доверенный",
+      "casualtiestogether_mmct_trusted_players": "Доверенные игроки",
+      "casualtiestogether_mmct_trusted_nobody": "Никого нет в доверенных",
+      "casualtiestogether_mmct_trusted_remove": "Удалить",
+      "casualtiestogether_mmct_trusted_editnotes": "Изменить заметку",
+      "casualtiestogether_mmct_trusted_title": "Доверять", // ??
+      "casualtiestogether_mmct_trusted_notes": "Заметка (необяз.)",
+      "casualtiestogether_mmct_plr_trust": "Доверять", // ?
+      "casualtiestogether_mmct_gamemodes_column": "Режимы в МП",
+      "casualtiestogether_mmct_gamemodes_columndsc": "В разработке!",
+      "casualtiestogether_mmct_gamemodes_title": "Режимы в мультиплеере",
+      "casualtiestogether_mmct_gamemodes_imposter": "Поиск самозванца (без нарушений АП!)",
+      "casualtiestogether_mmct_gamemodes_prophunt": "Проп Хант",
+      "casualtiestogether_mmct_gamemodes_pvpteams": "ПвП [Команды]",
+      "casualtiestogether_mmct_gamemodes_pvpffa": "ПвП [Каждый сам за себя]", // Нужно проверить
+      "casualtiestogether_mmct_gamemodes_needhost": "Нужно создать лобби перед выбором режима.",
+      "casualtiestogether_mmct_maps_official": "Официальные карты",
+      "casualtiestogether_mmct_maps_official_empty": "Официальных карт ещё нет :(",
+      "casualtiestogether_mmct_maps_custom": "Кастомные отладочные карты",
+      "casualtiestogether_mmct_maps_custom_empty": "Нету сохранённых отладочных карт",
+      "casualtiestogether_mmct_maps_default": "Стандарт",
+      "casualtiestogether_rule_cat_lobby": "Лобби и присоединение",
+      "casualtiestogether_rule_cat_hud": "Нэймтеги и HUD",
+      "casualtiestogether_rule_cat_text": "Текстовый чат",
+      "casualtiestogether_rule_cat_voice": "Голос и аудио",
+      "casualtiestogether_rule_cat_death": "Смерть и возрождение",
+      "casualtiestogether_rule_cat_coop": "Командная работа и самостоятельность", // Carrying = буквально кэрить, но это более дотерский сленг.
+      "casualtiestogether_rule_cat_pvp": "ПвП и команды",
+      "casualtiestogether_rule_cat_health": "Здоровье и восстановление",
+      "casualtiestogether_rule_cat_world": "Мир и прогрессия",
+      "casualtiestogether_rule_cat_saving": "Сохранения",
+      "casualtiestogether_rule_cat_cheats": "Читы и отладка",
+      "casualtiestogether_rule_cat_dedicated": "Выделенный сервер",
+      "casualtiestogether_rule_cat_other": "Другое",
+      "casualtiestogether_mmct_rules_expand_all": "Раскрыть все",
+      "casualtiestogether_mmct_rules_collapse_all": "Закрыть все",
+      "casualtiestogether_mmct_rules_changed": "изменено",
+      "casualtiestogether_mmct_rules_on": "вкл",
+      "casualtiestogether_mmct_rules_off": "выкл",
+      "casualtiestogether_mmct_rules_reset_one": "R",
+      "casualtiestogether_mmct_sconfig_headless": "Без графики",
+      "casualtiestogether_mmct_sconfig_headless_tooltip": "Запустить выделенный сервер без граф. интерфейса. Подключение к нему будет из этого окна.\nМеню мультиплеера останется закрытым, пока сервер не будет готов.",
+      "casualtiestogether_rule_name_RagdollImpact": "Удары рэгдулом",
+      "casualtiestogether_rule_desc_RagdollImpact": "Когда игрок находится в рэгдуле и движется быстрее, чем при ходьбе, его конечности задевают других игроков, как падающие ящики. Удары Милки слабее, а Дюны сильнее. Удерживание клавиши \"Поднять\" делает тебя неуязвимым к этому, поэтому захват остаётся безопасным. Игрок, которого переносят, не будет никого задевать пока его не сбросят.",
+      "casualtiestogether_rule_desc_DebugWorldSaveSystem": "Включение этой функции активирует автосохранения, в том числе сохранение инвентарей игроков между сессиями. Не рекомендуется для пользовательских серверов или карт. Вместо этого рекомендуется использовать команды \"map debug save/load\".",
+      "casualtiestogether_rule_name_TraderReviveAsSpecies": "Вербовка торговца меняет вид",
+      "casualtiestogether_rule_desc_TraderReviveAsSpecies": "При вербовке торговца возрождённый персонаж становится тем же видом, что и торговец. Если включен параметр RespawnKeepSkills, то игрок сохраняет свои новыки. Если же он выключен, игрок получает базовые навыки, свойственные данному виду.",
+      "casualtiestogether_chip_chipped": "С чипом",
+      "casualtiestogether_chip_unchipped": "Без чипа",
+      "casualtiestogether_rule_name_ThrowFriends": "Бросить переносимых игроков",
+      "casualtiestogether_rule_desc_ThrowFriends": "UwU",
+      "casualtiestogether_gameset_casualtiestogether_throwfriend": "МП Бросок",
+      "casualtiestogether_rule_name_AllowGloballyBannedPlayers": "Разрешить вход глобально-забаненных",
+      "casualtiestogether_rule_desc_AllowGloballyBannedPlayers": "Разрешить игрокам из глобального списка забаненных присоединяться к этому лобби. По умолчанию отключено.",
+      "casualtiestogether_rule_name_TeammateListUsesRange": "Список товарищей с диапозоном",
+      "casualtiestogether_rule_desc_TeammateListUsesRange": "Когда включено, список товарищей становится серым, когда они находятся за пределами дальности меню здоровья. Отключение этой функции сделает список активном на любом расстоянии.",
+      "casualtiestogether_rule_name_TeammateListDisabled": "Отлкючить список товарищей",
+      "casualtiestogether_rule_desc_TeammateListDisabled": "Когда включено никто не может открыть список товарищей и использовать связанные с ним хоткеи.",
+      "casualtiestogether_setting_general_suppress_achievements": "Отключить уведомления о получении достижений",
+      "casualtiestogether_setting_general_banlist": "Включить глобальный список банов",
+      "casualtiestogether_setting_general_highpriority": "Высокий приоритет процесса",
+      "casualtiestogether_setting_general_highpriority_desc": "Требуется перезапуск для применения настройки.",
+      "casualtiestogether_setting_showplayerprofileicon": "Показать иконки игроков",
+      "casualtiestogether_setting_skins_share": "Видно другим",
+      "casualtiestogether_setting_skins_share_desc": "Поделись выбранным скином с другими игроками!",
+      "casualtiestogether_setting_skins_download": "Видеть скины других",
+      "casualtiestogether_setting_skins_download_desc": "Позволяет скачивать и применять скины, которыми делятся другие игроки.",
+      "casualtiestogether_setting_ui_showplrstatus": "Показывать иконки статусов игроков",
+      "casualtiestogether_mmsb_sort_ping": "Пинг",
+      "casualtiestogether_gameset_casualtiestogether_dunebite": "МП Дюна кусь",
+      "casualtiestogether_gameset_mpmute": "Мут",
+      "casualtiestogether_gameset_mpmutedsc": "Заглушить окно. Эта настройка не сохраняется. На сервере без графики оно включается автоматически.",
+      "casualtiestogether_nsfw_filter_blocked_title": "Фильтрация контента",
+      "casualtiestogether_nsfw_filter_blocked_alert": "NSFW контент (названия, описания и т.п.) запрещены в мультиплеере. Пожалуйста, не пытайся обойти фильтр контента, иначе тебе будет запрещено хостить.",
+      "casualtiestogether_species_forced": "Хост поменял твой вид на",
+      "casualtiestogether_prompt_tomainmenu": "В меню",
+      "casualtiestogether_prompt_tomainmenu_client": "Покинуть сервер?",
+      "casualtiestogether_prompt_tomainmenu_server": "Вы уверены?",
+      "casualtiestogether_language_name": "Английский",
+      "casualtiestogether_mmst_language": "Язык",
+      "casualtiestogether_mmst_language_follow_game": "Язык игры",
+      "casualtiestogether_mmst_language_unsaved": "Не сохранено",
+      "casualtiestogether_mmst_language_saved": "Сохранено",
+      "casualtiestogether_mmst_language_desc": "Здесь написано что это меняет язык только мультиплеера и не трогает игру, но RMT переопределяет эту настройку. У тебя будет включен русский язык мультиплеера пока у тебя стоит русская локализация игры :)",
+      "casualtiestogether_vote_kick_announce": "{0} голосует за кик {1}.",
+      "casualtiestogether_vote_mute_tc_announce": "{0} голосует за мут текстового чата {1}.",
+      "casualtiestogether_vote_kick_title": "Голосование за кик",
+      "casualtiestogether_vote_kick_body": "Кикнуть {0}?",
+      "casualtiestogether_vote_mute_vc_title": "Голосование за мут голоса",
+      "casualtiestogether_vote_mute_vc_body": "Замутить голосовой чат {0}?",
+      "casualtiestogether_vote_mute_tc_title": "Голосование за мут текста",
+      "casualtiestogether_vote_mute_tc_body": "Замутить текстовый чат {0}?",
+      "casualtiestogether_vote_kick_kicked_reason": "Кикнут голосованием (ЗА {0}%).",
+      "casualtiestogether_chat_disconnected_by_user": "Disconnected by the user.",
+      "casualtiestogether_kick_reason_default": "Кикнут!",
+      "casualtiestogether_kick_reason_custom": "Кикнут: {0}",
+      "casualtiestogether_ban_reason_default": "Забанен!",
+      "casualtiestogether_ban_reason_custom": "Забанен: {0}",
+      "casualtiestogether_vote_default_title": "Голосование",
+      "casualtiestogether_vote_default_text": "Голосовать здесь",
+      "casualtiestogether_chat_muted_by_server": "Сервер замутил твой текстовый чат!",
+      "casualtiestogether_chat_invalid_message": "СЕРВЕР: Недопустимое сообщение в чате.",
+      "casualtiestogether_chat_invalid_whisper_target": "СЕРВЕР: Получатель личного сообщения не найден.",
+      "casualtiestogether_latejoin_spectator_alert": "Ты присоединился во время забега. Сервер перевел тебя в режим наблюдателя.",
+      "casualtiestogether_voicechat_mic_init_failed": "Не удалось инициализировать микрофон {0} раз(а). Теперь микрофон отключен.",
+      "casualtiestogether_mmct_hosting_steam_lobby": "Создание лобби в Steam: {0}, {1}",
+      "casualtiestogether_tutorial_not_done_alert": "Обучение для мультиплеера пока реализовано не полностью.\nСорянчик!",
+      "casualtiestogether_serverdeny_amputation": "СЕРВЕР: Ампутация отменена. Пожалуйста, попробуй еще раз.",
+      "casualtiestogether_client_cant_start_game": "Только сервер может начать игру.",
+      "casualtiestogether_worldgen_announced_regen": "Объявлено о перегенерации мира.",
+      "casualtiestogether_host_continue_run_status": "Хост нажал Продолжить. Все проверки пройдены!",
+      "casualtiestogether_savesystem_loading_mp_save": "Попытка загрузить сохранение мультиплеера.",
+      "casualtiestogether_client_starting_game_by_server": "Запуск игры по запросу сервера.",
+      "casualtiestogether_gotomainmenu_local": "Отключение. Возврат в главное меню.",
+      "casualtiestogether_gotomainmenu_announce": "Объявляется о возврате в главное меню.",
+      "casualtiestogether_left_server_local": "Покинул сервер.",
+      "casualtiestogether_deny_server_broke": "Ошибка сервера.",
+      "casualtiestogether_deny_corrupt_payload": "Corrupt payload.",
+      "casualtiestogether_deny_version_mismatch": "Версия несовпадает.",
+      "casualtiestogether_deny_hash_mismatch": "Хэши игровых файлов не совпадают.",
+      "casualtiestogether_deny_wrong_password": "Неверный пароль.",
+      "casualtiestogether_deny_invalid_color": "Недопустимый цвет.",
+      "casualtiestogether_deny_connection_rejected": "Соединение отклонено",
+      "casualtiestogether_deny_game_in_progress": "Игра уже идёт.",
+      "casualtiestogether_kick_default_reason": "Кикнут.",
+      "casualtiestogether_plr_kicked": "Кикнут {0}",
+      "casualtiestogether_kick_notice": "{0}: {1}",
+      "casualtiestogether_auto_exit_all_left": "Автоматический возврат в главное меню, поскольку все покинули сервер.",
+      "casualtiestogether_auto_exit_all_died": "Автоматический возврат в главное меню, поскольку все погибли.",
+      "casualtiestogether_serverdeny_piggyback": "СЕРВЕР: Запрос на \"залесть на спину\" отклонен.",
+      "casualtiestogether_serverdeny_carry": "СЕРВЕР: Запрос на перенос отклонен.",
+      "casualtiestogether_hud_spectator_mode": "Режим наблюдателя активен",
+      "casualtiestogether_hud_interaction_menu": "Меню взаимодействия с игроком активно: {0}",
+      "casualtiestogether_hud_vc_volume": "Громкость голосового чата: {0}",
+      "casualtiestogether_hud_vc_active": "Голосовой чат активен.",
+      "casualtiestogether_steam_init_failed": "Не удалось инициализировать Steam:\n{0}",
+      "casualtiestogether_steam_initialized": "Steamworks инициализирован!",
+      "casualtiestogether_steam_lobbyenter_failed": "Не удалось войти в лобби. Ответ: {0}",
+      "casualtiestogether_steam_lobbyenter_iofailure": "Steam: ошибка ввода-вывода при входе в лобби: {0}",
+      "casualtiestogether_steam_lobbyenter_rejected_noexists": "Steam: Не удается войти в лобби. Лобби не существует!",
+      "casualtiestogether_steam_lobbyenter_rejected": "Steam: Вход в лобби отклонен: {0}",
+      "casualtiestogether_steam_onlobbyenter": "Steam: Вход в лобби.",
+      "casualtiestogether_steam_onlobbyenter_id": "Steam: Вход в лобби {0}.",
+      "casualtiestogether_global_banned": "Забанен глобально. Подавай апелляцию в Discord.",
+      "casualtiestogether_global_banned_host": "Лобби создано забаненным пользователем.",
+      "casualtiestogether_global_ban_list_missing": "Глобальный список забаненных игроков не загружен. Публичные лобби недоступны.",
+      "casualtiestogether_steam_banned": "Забанен!",
+      "casualtiestogether_steam_removed_owner": "Тебя удалили из лобби, несмотря на то, что ты владелец.\nПытаемся создать лобби заново...",
+      "casualtiestogether_steam_removed": "Тебя удалили из лобби.",
+      "casualtiestogether_steam_owner_left": "Владелец лобби вышел. Покидаем лобби...",
+      "casualtiestogether_steam_kick_default": "Тебя кикнули из лобби.",
+      "casualtiestogether_steam_kicked": "Steam: Кикнут: {0}",
+      "casualtiestogether_steam_no_lobbies": "Steam: Лобби не найдены.",
+      "casualtiestogether_steam_onlobbycreated_iofailure": "Steam: ошибка ввода-вывода при создании лобби: {0}",
+      "casualtiestogether_steam_create_lobby_failed_nonet": "Steam: Не удалось создать лобби. Нет подключения к интернету.",
+      "casualtiestogether_steam_create_lobby_failed": "Steam: Не удалось создать лобби: {0}",
+      "casualtiestogether_steam_lobby_created": "Steam: Лобби создано :3",
+      "casualtiestogether_steam_joinrequest_in_game": "Не удается присоединиться к лобби: ты уже в игре.",
+      "casualtiestogether_steam_joinrequest": "Запрос на присоединение к лобби Steam: {0}",
+      "casualtiestogether_steam_connection_closed": "Steam: Соединение закрыто: {0}",
+      "casualtiestogether_steam_creating_lobby": "Steam: Создание лобби...",
+      "casualtiestogether_steam_created_no_transport": "Лобби было создано, но транспорт Steamworks недоступен.",
+      "casualtiestogether_net_name_too_short": "Имя слишком короткое.",
+      "casualtiestogether_net_invalid_name": "Недопустимое имя.",
+      "casualtiestogether_net_invalid_ipport": "Неверный формат IP:PORT.",
+      "casualtiestogether_net_invalid_server_name": "Недопустимое имя сервера.",
+      "casualtiestogether_net_lnl_client_start_failed": "LiteNetLib: КЛИЕНТ: Сбой при вызове NetManager.Start().",
+      "casualtiestogether_net_lnl_server_start_failed": "LiteNetLib: СЕРВЕР: Сбой при вызове NetManager.Start().",
+      "casualtiestogether_net_wanttoconnect_wtf": "TransportLiteNetLib.OnWantToConnect: Непредвиденная ошибка подключения.",
+      "casualtiestogether_net_started": "Успешно запущено: {0}",
+      "casualtiestogether_net_connected": "Подключено! :3",
+      "casualtiestogether_net_unknown_host": "Неизвестный хост",
+      "casualtiestogether_net_timed_out": "Время истекло",
+      "casualtiestogether_net_connection_rejected": "В подключении отказано: {0}",
+      "casualtiestogether_net_disconnected": "Отключено: {0}",
+      "casualtiestogether_net_disconnected_detail": "Отключено: {0} : {1} : {2}",
+      "casualtiestogether_craft_deny_missing": "Нельзя скрафтить: нет ингредиентов",
+      "casualtiestogether_craft_deny_unreachable": "Нельзя скрафтить: вне досягаемости",
+      "casualtiestogether_craft_deny_taken": "Нельзя скрафтить: требуемый предмет недоступен",
+      "casualtiestogether_craft_deny_unconscious": "Нельзя скрафтить: без сознания",
+      "casualtiestogether_craft_deny_badrecipe": "Нельзя скрафтить: неверный запрос",
+      "casualtiestogether_craft_deny_spawnfailed": "Нельзя скрафтить: не удалось получить результат",
+      "casualtiestogether_craft_deny_stillsyncing": "Нельзя скрафтить: ингредиенты синхронизируются",
+      "casualtiestogether_craft_deny_default": "Нельзя скрафтить",
+      "casualtiestogether_au_checking": "Проверка обновлений",
+      "casualtiestogether_au_update_found": "Найдено обновление! {0} -> {1}",
+      "casualtiestogether_au_versions": "Локальная версия: {0}  Удаленная версия: {1}",
+      "casualtiestogether_au_github_unreachable": "GitHub недоступен.",
+      "casualtiestogether_au_latest": "У вас последняя версия.",
+      "casualtiestogether_au_outdated": "Ваша версия мультиплеер мода устарела.",
+      "casualtiestogether_au_prerelease": "Ты используете сборку пре-релиз.",
+      "casualtiestogether_au_github_unreachable_version": "GitHub недоступен при получении версии.",
+      "casualtiestogether_au_stage_success": "Обновление готово.",
+      "casualtiestogether_au_downloading": "Скачивание",
+      "casualtiestogether_au_github_unreachable_long": "Похоже, GitHub недоступен. Проверь интернет-соединение и статус работы GitHub'а!",
+      "casualtiestogether_au_unpacking": "Распаковка",
+      "casualtiestogether_au_unzip_failed": "Не удалось распаковать обновление. Возможно, файл загрузки поврежден. Пожалуйста, попробуй еще раз.",
+      "casualtiestogether_au_staged": "Обновление готово! Перезапусти игру для применения.",
+      "casualtiestogether_vote_mute_vc_announce": "{0} начал голосование за отключение голоса {1}.",
+      "casualtiestogether_steam_socket_success": "Клиентский сокет успешно создан.",
+      "casualtiestogether_vote_caller_server": "Сервер",
+      "casualtiestogether_vote_kick_result": "Результат голосования о кике: {0}% \"за\".",
+      "casualtiestogether_vote_mute_vc_result": "Результат голосования за мут голоса: {0}% \"за\".",
+      "casualtiestogether_vote_mute_tc_result": "Результат голосования за мут текста: {0}% \"за\"."
     }
   },
   "alert": {
-    "Achievements disabled (multiplayer cheat/save).": "Достижения отключены (мультиплеер чит/сохранение)" // из: AchievementBreakSync.ApplyLocal
+    "Achievements disabled (multiplayer cheat/save).": "Достижения отключены (мультиплеер чит/сохранение)", // из: AchievementBreakSync.ApplyLocal
+    "Can't bite while puking.": "Нельзя кусаться, когда тебя рвёт." // из: NetBody.DuneBiteSession.Request, NetBody.DuneBiteSession.Ask, NetBody.DuneBiteSession.ApplyBite
   },
   "talk": {
     "Fri-end tas-ty....": "Дру-уг вкус-ный...", // из: NetBody.DuneBiteSession..cctor
@@ -504,71 +758,8 @@
     "Th-ank...": "Спа-сибо..." // из: NetBody.DuneBiteSession..cctor
   },
   "hardcoded": {
-    "— ms": "- мс", // из: UIServerBrowser.FormatPing
     "yipeee!!!  *falls off a cliff*": "ураааа!! *падает с обрыва*", // из: Multiplayer._PickGameWindowTitle
-    "u got kicked for some reson": "тя кикнули по какой-то причине, лол", // из: KSteam.OnLobbyChatMsg
-    "temperature: ": "температура: ", // из: NetBody.DoMouseHoverTooltip
     "thats a weird terraria": "какая-то странная террария...", // из: Multiplayer._PickGameWindowTitle
-    "You can do that only in a Steam lobby!": "Это можно сделать только в лобби Steam!", // из: Con.ConFailIfNotInSteamLobby
-    "You can't start the game, server can.": "Ты не можешь запустить игру — это может сделать сервер.", // из: PreRunScript_StartTutorial_MultiplayerPatch.Prefix -> PreRunScript.StartTutorial, ScavGameStartPatch.Prefix -> PreRunScript.WaitLoad
-    "You caused an error!! Fuck off!!!": "Из-за тебя возникла ошибка!! Съебался нахуй!!!", // из: Net.ValidateNewClientHandshake
-    "You don't have a team.": "У тебя нет команды :(", // из: Chat.CheckForCommandInMessageInput
-    "You're muted by the server!": "Ты замьючен на сервере!", // из: Chat.Server_PlayerChatMessageSend
-    "You're outside play area!": "Ты находишься за пределами игровой зоны!", // из: BattleRoyale.SlowUpdate
-    "You're outside play area!\n": "ы находишься за пределами игровой зоны!\n", // из: BattleRoyale.SlowUpdate
-    "Wrong password.": "Неверный пароль.", // из: Multiplayer.ValidateClientConnectIntroductionPacket
-    "Winner Winner Chicken Dinner! ": "Победа-победа вместо обеда!", // из: BattleRoyale.OnPlayerDeath, BattleRoyale.SUpdate
-    "Went back to main menu because disconnected.": "Возврат в главное меню из-за разрыва соединения.", // из: Multiplayer.GoBackToMainMenuIfImClientAndInGame
-    "Welcome to fortnite.": "Добро пожаловать в Фортнайт.", // из: BattleRoyale.GameStartSequence (итератор)
-    "Visit https://casutogether.com/ to browse community made skins or make your own!": "Зайди на https://casutogether.com/ чтобы просматривать скины, созданные сообществом, или создавать свои собственные!", // из: SkinMenuUI.CreatePopup
-    " (empty)": " (пустой)", // из: SkinMenuUI.CreateCard
-    " Head sprites into Head.\n": " Спрайты головы в Head.\n", // из: SkinMenuUI.UseSelectedFolder
-    " sprites into ": " спрайты в ", // из: SkinMenuUI.UseSelectedFolder
-    ": choose a skin folder": ": выбери папку скинов", // из: SkinMenuUI.CreateBrowserWindow
-    "Cannot list drives: ": "Не удается вывести список дисков: ", // из: SkinMenuUI.ShowDrives
-    "Cannot read this folder: ": "Не удается прочитать эту папку: ", // из: SkinMenuUI.PopulateList
-    "Choose the folder that contains Body and Head.": "Выбери папку в которой есть папки Body и Head.", // из: SkinMenuUI.CreateBrowserWindow
-    "Clear cache": "Очистить кэш", // из: SkinMenuUI.CreatePopup
-    "Close": "Закрыть", // из: SkinMenuUI.CreatePopup, SkinMenuUI.CreateBrowserWindow
-    "Default (0)": "Стандарт (0)", // из: SkinMenuUI.CreateCard
-    "Default (0, empty)": "Стандарт (0, пусто)", // из: SkinMenuUI.CreateCard
-    "Drives": "Диски", // из: SkinMenuUI.CreateBrowserWindow
-    "Dune": "Дюна", // из: CharacterSpawn.SaveSpeciesName, Con._RegisterMultiplayerConsoleCommands, SkinMenuUI..cctor (+1)
-    "Expie": "Экспи", // из: Con._RegisterMultiplayerConsoleCommands, SkinMenuUI..cctor
-    "Folder not found: ": "Папка не найдена: ", // из: SkinMenuUI.Navigate, SkinImporter.Check
-    "Go": "К", // из: SkinMenuUI.CreateBrowserWindow
-    "Import failed: ": "Ошибка импорта: ", // из: SkinMenuUI.UseSelectedFolder
-    "Imported ": "Импортировано ", // из: SkinMenuUI.UseSelectedFolder
-    "Invalid path: ": "Неверный путь: ", // из: SkinMenuUI.Navigate
-    "Lock skins": "Заблокировать скины", // из: SkinMenuUI.RefreshLockUi, SkinMenuUI.CreatePopup
-    "Locked. Choose one skin.": "Заблокировано. Выбери один скин.", // из: SkinMenuUI.RefreshLockUi
-    "Milky": "Милки", // из: CharacterSpawn.SaveSpeciesName, Con._RegisterMultiplayerConsoleCommands, SkinMenuUI..cctor (+1)
-    "Moved ": "Перенесено ", // из: SkinMenuUI.UseSelectedFolder
-    "No subfolders.": "Нет подпапок.", // из: SkinMenuUI.PopulateList
-    "Numpad 0 = default, 1-9 = slots.": "Numpad 0 = стандарт, 1-9 = слоты.", // из: SkinMenuUI.CreatePopup
-    "OFF": "ВЫКЛ.", // из: SkinMenuUI.SetToggleLabel
-    "ON": "ВКЛ.", // из: SkinMenuUI.SetToggleLabel
-    "Open a subfolder, or use this folder.": "Открой подпапку или используйте эту папку.", // из: SkinMenuUI.Navigate
-    "Path": "Путь", // из: SkinMenuUI.CreateInputField
-    "Release lock": "Снять блокировку", // из: SkinMenuUI.RefreshLockUi
-    "Select": "Выбери", // из: SkinMenuUI.CreateCard
-    "Select a drive.": "Выбери диск.", // из: SkinMenuUI.ShowDrives
-    "Select a folder first.": "Сначала выбери папку.", // из: SkinMenuUI.UseSelectedFolder
-    "Skin Replacer": "Заменитель скина", // из: SkinMenuUI.CreatePopup
-    "Skin change paused: ": "Смена скина приостановлена: ", // из: SkinMenuUI.RefreshLockUi, SkinMenuUI.UpdateCooldownLabel, SkinMenuUI.TickCooldown
-    //"Skin menu button align: ": "Выравнивание кнопки меню скина: ", // из: UIManager.OnMainMenuLoad
-    "Skins locked by host": "Скин заблокирован хостом", // из: SkinMenuUI.RefreshLockUi
-    "Skins locked by host.": "Скин заблокирован хостом.", // из: SkinMenuUI.UseSelectedFolder, SpriteReplacerPlugin.SwitchToSlot
-    "Skins unlocked": "Скин разблокирован", // из: SkinMenuUI.RefreshLockUi
-    "Switch": "Перекл.", // из: SkinMenuUI.CreateCard
-    "Switch ": "Перекл.  ", // из: SkinMenuUI.CreateBrowserWindow
-    "Use this folder": "Использовать эту папку", // из: SkinMenuUI.CreateBrowserWindow
-    "Visible to others": "Видно другим", // из: SkinMenuUI.RefreshSettingsUi
-    "Visible to others: ON": "Видно другим: ВКЛ.", // из: SkinMenuUI.CreatePopup
-    "View skins of others": "Видно скины других", // из: SkinMenuUI.RefreshSettingsUi
-    "View skins of others: ON": "Видно скины других: ВКЛ.", // из: SkinMenuUI.CreatePopup
-    "Warning: ": "Предупреждение: ", // из: SkinMenuUI.UseSelectedFolder
-    "Warnings (": "Предупреждения (", // из: SkinMenuUI.UseSelectedFolder
     "Casualties: Many": "Также попробуйте Rain World!", // из: Multiplayer._PickGameWindowTitle
     "Casualties: Manyplayer": "Также попробуйте Barotrauma!", // из: Multiplayer._PickGameWindowTitle
     "Casualties: Market Pliers": "Также попробуйте Palworld!", // из: Multiplayer._PickGameWindowTitle
@@ -577,11 +768,9 @@
     "Casualties: Multiplayer": "Casualties: Мультиплеер", // из: Multiplayer._PickGameWindowTitle
     "Casualties: Some": "Casualties: Некоторые", // из: Multiplayer._PickGameWindowTitle
     "Casualties: Some Amount": "Casualties: Некоторое количество", // из: Multiplayer._PickGameWindowTitle
-    "Casualties: Together": "Casualties: Вместе", // из: Multiplayer._PickGameWindowTitle
     "Cooperation behavioral research": "Исследование кооперативного поведения", // из: Multiplayer._PickGameWindowTitle
     "Die with friends": "Умереть с друзьями", // из: Multiplayer._PickGameWindowTitle
     "Just add multiplayer": "Просто добавь мультиплеер", // из: Multiplayer._PickGameWindowTitle
-    "Krokosha's Multiplayer mod": "", // из: Multiplayer._PickGameWindowTitle
     "Manyplayer": "Многоигроков", // из: Multiplayer._PickGameWindowTitle
     "Multiplied": "Митоз", // из: Multiplayer._PickGameWindowTitle
     "Now with MULTIPLAYER": "Теперь с МУЛЬТИПЛЕЕРОМ", // из: Multiplayer._PickGameWindowTitle
@@ -593,6 +782,5 @@
     "fentanyl with friends !!!": "фентанил с друзьями!!!!!", // из: Multiplayer._PickGameWindowTitle
     "furry suffering": "фурри страдают", // из: Multiplayer._PickGameWindowTitle
     "overdose with friends !!!": "передоз с друзьями!!!!!" // из: Multiplayer._PickGameWindowTitle
-
   }
 }
