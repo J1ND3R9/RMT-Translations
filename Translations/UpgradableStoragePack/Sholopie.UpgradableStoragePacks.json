@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "mod": "Sholopie.UpgradableStoragePacks",
+  "name": "Upgradable Storage Packs",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "expandedbelt": "Расширенный пояс", // Expanded belt
+      "expandedbeltdsc": "Усиленный и расширенный кожаный пояс, который надевается поверх живота. Предназначен только для ношения инструментов.", // An reinforced and expanded leather belt that goes over your belly. Can only hold tools.
+      "improvedbackpack": "Улучшенный рюкзак", // Improved Backpack
+      "improvedbackpackdsc": "Большой рюкзак. Это всё. Да.", // A large sized backpack.
+      "improvedbackpackplus": "Улучшенный рюкзак+", // Improved Backpack+
+      "improvedbackpackplusdsc": "Большой рюкзак, а в дополнение к нему рюкзак поменьше.", // A large backpack with a small backpack in addition.
+      "reinforcedlegpouch": "Усиленная набедренная сумка", // Reinforced Leg Pouch
+      "reinforcedlegpouchdsc": "Усиленный кожаный подсумок с ремешками для крепления на бедре. По сути, это просто карман, только побольше!", // An Reinforced leather pouch with straps made to go around the thigh. It's like a pocket pocket just bigger!
+      "reinforcedtraumarig": "Усиленная разгрузка", // Reinforced Trauma Rig
+      "reinforcedtraumarigdsc": "Усовершенствованный усиленный синтетический защитный подсумок, в котором можно разместить различные инструменты, оружие и медикаменты. Кроме того, он обеспечивает защиту груди и торса!", // An advanced reinforced synthetic protective pouch that can hold various tools, weapons and medical gear. Also protects your abdomen and torso!
+      "upgradeMaterialpouch": "Улучшенная сумка для материалов", // Upgraded Material Pouch
+      "upgradeMaterialpouchdsc": "Улучшенная, вместительная и прочная сумка, которая крепится к бедру. В ней предусмотрено множество небольших карманов для хранения материалов для крафта. Она значительно снижает вес переносимых предметов, но подходит только для хранения очень мелких вещей." // An Upgraded large, sturdy pouch that attaches to your thigh, with plenty of small pockets to hold crafting materials. Has a high encumbrance reduction, but only accepts very small items.
+    },
+    "other": {
+      "gamesetSholopie.UpgradableStoragePacks.ExpandedBeltCapacity": "Расширенный пояс: вместимость (треб. рестарт)", // Expanded Belt: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.ExpandedBeltCapacitydsc": "Изменяет максимально переносимый вес в расширенном поясе", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.ExpandedBeltEncumbrance": "Расширенный пояс: снижение веса (треб. рестарт)", // Expanded Belt: Weight Reduction (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.ExpandedBeltEncumbrancedsc": "Изменяет процент уменьшения веса предметов в расширенном поясе", // Reduces felt weight of stored items.
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackCapacity": "Улучшенный рюкзак: вместимость (треб. рестарт)", // Improved Backpack: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackCapacitydsc": "Изменяет максимально переносимый вес в улучшенном рюкзаке", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackEncumbrance": "Улучшенные рюкзаки: снижение веса (треб. рестарт)", // Improved Backpacks: Weight Reduction (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackEncumbrancedsc": "Изменяет процент уменьшения веса предметов в улучшенных рюкзаках", // Reduces felt weight for both Improved Backpacks.
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackPlusCapacity": "Улучшенный рюкзак+: вместимость (треб. рестарт)", // Improved Backpack+: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.ImprovedBackpackPlusCapacitydsc": "Изменяет максимально переносимый вес в улучшенном рюкзаке+", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.LegPouchCapacity": "Усиленная набедренная сумка: вместимость (треб. рестарт)", // Leg Pouch: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.LegPouchCapacitydsc": "Изменяет максимально переносимый вес в усиленной набедренной сумке", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.LegPouchEncumbrance": "Усиленная набедренная сумка: снижение веса (треб. рестарт)", // Leg Pouch: Weight Reduction (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.LegPouchEncumbrancedsc": "Изменяет процент уменьшения веса предметов в усиленной набедренной сумке", // Reduces felt weight of stored items.
+      "gamesetSholopie.UpgradableStoragePacks.MaterialPouchCapacity": "Улучшенная сумка для материалов: вместимость (треб. рестарт)", // Material Pouch: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.MaterialPouchCapacitydsc": "Изменяет максимально переносимый вес в улучшенной сумке для материалов", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.MaterialPouchEncumbrance": "Улучшенная сумка для материалов: снижение веса (треб. рестарт)", // Material Pouch: Weight Reduction (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.MaterialPouchEncumbrancedsc": "Изменяет процент уменьшения веса предметов в улучшенной сумке для материалов", // Reduces felt weight of stored items.
+      "gamesetSholopie.UpgradableStoragePacks.TraumaRigCapacity": "Усиленная разгрузка: вместимость (треб. рестарт)", // Trauma Rig: Capacity (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.TraumaRigCapacitydsc": "Изменяет максимально переносимый вес в разгрузке", // Maximum weight capacity.
+      "gamesetSholopie.UpgradableStoragePacks.TraumaRigEncumbrance": "Усиленная разгрузка: снижение веса (треб. рестарт)", // Trauma Rig: Weight Reduction (Restart)
+      "gamesetSholopie.UpgradableStoragePacks.TraumaRigEncumbrancedsc": "Изменяет процент уменьшения веса предметов в разгрузке" // Reduces felt weight of stored items.
+    }
+  }
+}
