@@ -2,7 +2,7 @@
   "format": 1,
   "mod": "com.cabelo.casualties.rosary",
   "name": "Rosary mod",
-  "authors": "Nich",
+  "authors": "Floydba, Nich",
   "locale": {
     "main": {
       "rosary": "Чётки", // Rosary
@@ -29,7 +29,7 @@
     "Extraordinary. I appear to have been granted an extension.": "Невероятно. Похоже, мне даровали отсрочку.", // из: Lines.Build
     "Fear thou not; for I am with thee:\nbe not dismayed; for I am thy God:\nI will strengthen thee; yea, I will help thee;\nyea, I will uphold thee with the right hand of my righteousness.\n\n- Isaiah 41:10 -": "Не бойся, ибо Я с тобою;\nне смущайся, ибо Я Бог твой;\nЯ укреплю тебя и помогу тебе,\nи поддержу тебя десницею правды Моей.\n\n- Исаия 41:10 -", // из: Plugin.OnGUI
     "Fifty-nine beads and a crucifix: a mnemonic device for a litany I recall perfectly well.": "Пятьдесят девять бусин и распятие: мнемоническое средство для молитвы, которую я прекрасно помню.", // из: Lines.Build
-    "Give it a moment. Prayer isn't a race.": "Стойт ещё немного подождать. Молитва это не гонка.", // из: Lines.Build
+    "Give it a moment. Prayer isn't a race.": "Стоит ещё немного подождать. Молитва это не гонка.", // из: Lines.Build
     "Hail Mary, full of grace...": "Радуйся, Мария, благодати полная...", // из: Lines.Build
     "Heh. They never wiped this part out of me.": "Хех. А эту часть из меня так и не смогли стереть.", // из: Lines.Build
     "I cannot recall the sequence. How utterly vexing.": "Не могу вспомнить последовательность. Какая же досада.", // из: Lines.Build
@@ -41,6 +41,11 @@
     "Okay. One bead at a time.": "Ладно. По одной молитве за раз.", // из: Lines.Build
     "One decade at a time. Breathe.": "По одному десятку молитв за раз. Дыши.", // из: Lines.Build
     "Our Father, who art in heaven...": "Отче наш, сущий на небесах...", // из: Lines.Build
+    "I require a pause. Devotion in excess is merely repetition.": "Мне нужна пауза. Повторенье - мать ученье, но без отдыха это бессмысленно.", // из: Lines.Build
+    "I should rest. I'm already covered; no need to keep asking.": "Нужен отдых. Меня уже оберегают, я больше не буду просить.", // из: Lines.Build
+    "I've said enough for now. I need a break before I can pray again.": "Я сказал досаточно. Мне нужен перерыв перед новой молитвой.", // из: Lines.Build
+    "Dune need rest. Beads wait.": "Дю-на отды-хать. Бусины жд-ать", // из: Lines.Build
+    "Enough for now; the protection holds. I shall not tax it.": "На сегодня хватит. Меня берегут. Не буду молиться в лишний раз.", // из: Lines.Build
     "Pater noster, qui es in caelis...": "Pater noster, qui es in caelis...", // из: Lines.Build
     "Patience. A decade should be savoured, not rushed.": "Терпение. С десяток молитв стоит прочувствовать не торопясь.", // из: Lines.Build
     "Placebo or providence? The distinction seems immaterial at present.": "Эффект плацебо или божественное провидение? Сейчас это не имеет значения.", // из: Lines.Build
@@ -64,7 +69,10 @@
     "You are not alone x{0}": "Ты не одинок x{0}", // из: Plugin.Moodles_Post
     "You are praying a decade. Keep going (one prayer every {0} seconds, or more).": "Ты должен помолиться c десяток раз. Продолжай (по одной молитве раз в {0} сек. или больше)", // из: Plugin.Moodles_Post
     "You prayed, with the bottom of your heart, even when everything was taken away from you and sent to this strange place. You did not lose your faith.\nGuaranteed Last Stand: {0} chance, the oldest fades in about {1} min.": "Ты молился от всего сердца, даже когда у тебя отняли всё и отправили в это ужасное место. Ты не утратил веру. \nГарантированный \"последний шанс\" кол. шансов - {0}, самый старый исчезает примерно через {1} мин.", // из: Plugin.Moodles_Post
-        "You prayed, with the bottom of your heart, even when everything was taken away from you and sent to this strange place. You did not lose your faith.\nGuaranteed Last Stand: {0} chances, the oldest fades in about {1} min.": "Ты молился от всего сердца, даже когда у тебя отняли всё и отправили в это ужасное место. Ты не утратил веру. \nГарантированный \"последний шанс\" кол. шансов - {0}, самый старый исчезает примерно через {1} мин.", // из: Plugin.Moodles_Post
+    "You prayed, with the bottom of your heart, even when everything was taken away from you and sent to this strange place. You did not lose your faith.\nGuaranteed Last Stand: {0} chances, the oldest fades in about {1} min.": "Ты молился от всего сердца, даже когда у тебя отняли всё и отправили в это ужасное место. Ты не утратил веру. \nГарантированный \"последний шанс\" кол. шансов - {0}, самый старый исчезает примерно через {1} мин.", // из: Plugin.Moodles_Post
     "Rosary {0}": "Молитва {0}" // из: Plugin.Moodles_Post
+  },
+  "assets": {
+    "file:last_stand_verse.png": "Assets/last_stand_verse_ru.png"
   }
 }
