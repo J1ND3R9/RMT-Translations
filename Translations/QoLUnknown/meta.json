@@ -1,6 +1,7 @@
 {
     "status": "ready",
-    "modVersion": "1.1.5",
+    "modVersion": "1.1.9",
+    "comment": "Что-то явно упущено, пишите об ошибках.",
     "requiresRmt": "3.0.0",
     "nexus": "https://www.nexusmods.com/scavprototype/mods/7"
 }

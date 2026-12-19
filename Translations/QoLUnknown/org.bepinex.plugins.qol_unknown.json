@@ -34,7 +34,8 @@
     "Save failed!": "Ошибка сохранения!", // из: SaveSaveMenuPatcher.DoSaveCore
     "Slot is empty!": "Слот пустой!", // из: SaveSaveMenuPatcher.DoLoadCore
     "Spawn request completed.": "Запрос на спавн выполнен.", // из: MultiplayerCompat.HandleClientSpawnResultMessage
-    "Spawn request failed.": "Запрос на спавн отклонён." // из: MultiplayerCompat.HandleClientSpawnResultMessage
+    "Spawn request failed.": "Запрос на спавн отклонён.", // из: MultiplayerCompat.HandleClientSpawnResultMessage
+    "Cannot inspect this save slot.": "" // из: SaveInspectorWindow.Open
   },
   "talk": {
     "..what's that noise?": "...что это за звук?" // из: SoundCannonIndicator.TrySpeakWarning
@@ -159,7 +160,18 @@
     "Adds a checkbox and a keybind. With the checkbox on, a stack only opens while you hold that key instead of on plain hover.": "Добавляет флажок и хоткей. Когда флажок включен, стаки открываются только при удержании этой клавиши, а не просто при наведении курсора", // из: QoLModSettings.RegisterCustomSettings
     "Allows achievements to keep unlocking after using console/cheat commands, instead of disabling them for the rest of the session.": "Позволяет продолжать получать достижения после использования консоли или чит-команд — вместо того, чтобы отключать их до конца сессии.", // из: QoLModSettings.RegisterStandardSettings
     "Safe layer spawn": "Безопасный спавн на слое", // из: QoLModSettings.RegisterStandardSettings
-    "Locates a safe open spawn point upon starting a new layer.": "При начале нового уровня находит безопасную, открытую точку спавна." // из: QoLModSettings.RegisterStandardSettings
+    "Locates a safe open spawn point upon starting a new layer.": "При начале нового уровня находит безопасную, открытую точку спавна.", // из: QoLModSettings.RegisterStandardSettings
+    "Bushes draw over traps": "Кусты отображаются поверх ловушек", // из: QoLModSettings.RegisterStandardSettings
+    "Restores the pre-1.1 layering where bushes, vines and animal corpses draw over landmines, gunmines, jump pads and sawblades.": "Восстанавливает порядок отрисовки, действовавший до версии 1.1: кусты, лианы и трупы животных будут отображаться поверх мин, шрапмин, прыжковых платформ и циркулярных пил.", // из: QoLModSettings.RegisterStandardSettings
+    "Mute audio when minimized": "Отключать звук при сворачивании", // из: QoLModSettings.RegisterStandardSettings
+    "Mutes all game audio while the window is minimized or not in focus.": "Отключает весь игровой звук, когда окно свёрнуто или не находится в фокусе.", // из: QoLModSettings.RegisterStandardSettings
+    "Pause time in crafting menu/cutscenes": "Приостановка времени в меню крафтов/кат-сцен", // из: QoLModSettings.RegisterStandardSettings
+    "Freezes game time while the crafting menu is open or a cutscene is playing. Singleplayer only.": "Останавливает игровое время, когда открыто меню создания предметов или воспроизводится кат-сцена. Только для синглплеер.", // из: QoLModSettings.RegisterStandardSettings
+    "In-depth Autosaving": "Глубокое автосохранение", // из: QoLModSettings.RegisterStandardSettings
+    "Autosaves save the full world state. Enabling this may cause stutters for lower end devices. Experimental.": "Автосохранения сохраняют полное состояние мира. Включение этой функции может вызывать фризы на слабых устройствах. Экспериментальная функция.", // из: QoLModSettings.RegisterStandardSettings
+    "Log nondescript can contents": "Лог содержимого невзрачной банки", // из: QoLModSettings.RegisterStandardSettings
+    "Prints the nondescript can's liquids and their intensity to the console when you drink from it.": "Выводит на консоль содержимое и интенсивность жидкости в невзрачной банке, когда ты пьешь из нее." // из: QoLModSettings.RegisterStandardSettings
+
   },
   "hooks": [
     {
@@ -168,10 +180,13 @@
     },
     {
       "method": "QoL_Unknown.PauseMenuDialoguePatcher:GetPauseQuote_Postfix",
-      "args": [ "__result" ]
+      "args": [
+        "__result"
+      ]
     }
   ],
   "hardcoded": {
+    "\n\n<color=#AAAAAA>Right-click to {0} contents ({1})</color>": "\n\n<color=#AAAAAA>ПКМ чтобы {0} содержимое ({1})</color>", // из: SaveInspectorWindow.InventoryTileHover.RefreshTooltip
     "\n\nClick to activate mods.": "\n\nНажми чтобы активировать моды.", // из: SaveSlotListView.UpdateRow
     "\n\nTokens: ": "\n\nТокены: ", // из: DiscordPresenceEditor.BuildPanel
     "\nIn-game time: ": "\nВремя в игре: ", // из: SaveMenuPatcher.BuildSlotTooltip
@@ -345,7 +360,6 @@
     "badly": "Серьезное",
     "mildly": "Запущенное",
     "Hide Visibility": "Спрятать", // из: WearableVisibilityPatcher.EnsureButton
-    "Hidden items will not show on the player character when worn on the body.": "Спрятанные предметы не будет видно на персонаже." // из: WearableVisibilityPatcher.EnsureButton
-
+    "Hidden items will not show on the player character when worn on the body.": "Спрятанные предметы не будут видны на персонаже." // из: WearableVisibilityPatcher.EnsureButton
   }
 }
