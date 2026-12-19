@@ -5,45 +5,81 @@
   "authors": "Floydba",
   "locale": {
     "main": {
-      "gun_sling": "Оружейный ремень", // Gun Sling
-      "gun_slingdsc": "Плечевой ремень для одного ружья или винтовки. Уменьшает вес переносимого оружия в нём на 15%.", // A shoulder sling for one Shotgun or Rifle. Reduces carried weapon weight by 15%.
-      "machete_sheath": "Ножны для мачете", // Machete Sheath
-      "machete_sheathdsc": "Усиленный брезентовый чехол с петлями для крепления на пояс. Предназначен для мачете и снижает его переносимый вес в них на 10%.", // A reinforced canvas sheath with suspension loops for a Belt. Holds a Machete and reduces its carried weight by 10%.
-      "thighholster_black": "Кобура (чёрная)", // Pistol Holster (Black)
-      "thighholster_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
-      "thighholster_desert": "Кобура (песочная)", // Pistol Holster (Tan)
-      "thighholster_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
-      "thighholster_green": "Кобура (оливковая)", // Pistol Holster (Olive)
-      "thighholster_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // A reinforced thigh holster with two spare magazine pockets. Attaches to a belt or Trauma Rig. Reduces carried weight of its contents by 40%.
-      "thighholster_strapped_black": "Набедренная кобура (чёрная)", // Pistol Holster (Strapped Black)
-      "thighholster_strapped_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
-      "thighholster_strapped_desert": "Набедренная кобура (песочная)", // Pistol Holster (Strapped Tan)
-      "thighholster_strapped_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
-      "thighholster_strapped_green": "Набедренная кобура (оливковая)", // Pistol Holster (Strapped Olive)
-      "thighholster_strapped_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%." // A reinforced thigh holster with two spare magazine pockets. Fastens directly around the thigh; no belt required. Reduces carried weight of its contents by 30%.
+      "gun_sling": "Оружейный ремень", // Оружейный ремень
+      "gun_slingdsc": "Плечевой ремень для одного ружья или винтовки. Уменьшает вес переносимого оружия в нём на 15%.", // Плечевой ремень для одного ружья или винтовки. Уменьшает вес переносимого оружия в нём на 15%.
+      "machete_sheath": "Ножны для мачете", // Ножны для мачете
+      "machete_sheathdsc": "Усиленный брезентовый чехол с петлями для крепления на пояс. Предназначен для мачете и снижает его переносимый вес в них на 10%.", // Усиленный брезентовый чехол с петлями для крепления на пояс. Предназначен для мачете и снижает его переносимый вес в них на 10%.
+      "thighholster_black": "Кобура (чёрная)", // Кобура (чёрная)
+      "thighholster_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.
+      "thighholster_desert": "Кобура (песочная)", // Кобура (песочная)
+      "thighholster_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.
+      "thighholster_green": "Кобура (оливковая)", // Кобура (оливковая)
+      "thighholster_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.", // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к поясу или тактической разгрузке. Снижает вес переносимого снаряжения в ней на 40%.
+      "thighholster_strapped_black": "Набедренная кобура (чёрная)", // Набедренная кобура (чёрная)
+      "thighholster_strapped_blackdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.
+      "thighholster_strapped_desert": "Набедренная кобура (песочная)", // Набедренная кобура (песочная)
+      "thighholster_strapped_desertdsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.", // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.
+      "thighholster_strapped_green": "Набедренная кобура (оливковая)", // Набедренная кобура (оливковая)
+      "thighholster_strapped_greendsc": "Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%." // Усиленная набедренная кобура с двумя карманами для запасных магазинов. Крепится к бедру, ремень не требуется. Снижает вес переносимого снаряжения в ней на 30%.
+    },
+    "other": {
+      "gamesetorg.gunholsters.menu_DrawVolume": "Громкость извлечения пистолета", // Pistol draw volume
+      "gamesetorg.gunholsters.menu_DrawVolumedsc": "Настрой громкость звука извлечения пистолета из кобуры.", // Adjust the sound of drawing a pistol.
+      "gamesetorg.gunholsters.menu_EnableHolsterAnimations": "Анимации снаряжения", // Draw and stow animations
+      "gamesetorg.gunholsters.menu_EnableHolsterAnimationsdsc": "Включает анимации, когда ты достаёшь или убираешь снаряжение. Прежде чем воспользоваться предметом, дождись окончания анимации.", // Animate equipment transfers. Wait for the draw to finish before using the item.
+      "gamesetorg.gunholsters.menu_EnableQuickAction": "Быстрые действия", // Quick actions
+      "gamesetorg.gunholsters.menu_EnableQuickActiondsc": "Позволяет использовать горячие клавиши, чтобы доставать и убирать снаряжение. Перемещать предметы в инвентаре можно в любое время.", // Use shortcuts to draw or put away equipment. You can always move items in the inventory.
+      "gamesetorg.gunholsters.menu_HolsterSize": "Размер кобуры", // Holster size
+      "gamesetorg.gunholsters.menu_HolsterSizedsc": "Настраивает размер отображаемых на экране кобур, как надетых, так и лежащих на земле.", // Resize worn and dropped pistol holsters on your screen.
+      "gamesetorg.gunholsters.menu_HolsterVolume": "Громкость возврата пистолета в кобуру", // Pistol holster volume
+      "gamesetorg.gunholsters.menu_HolsterVolumedsc": "Настраивает громкость звука, с которым ты убираешь пистолет в кобуру.", // Adjust the sound of putting a pistol away.
+      "gamesetorg.gunholsters.menu_QuickHolster": "Правая кобура", // Right holster
+      "gamesetorg.gunholsters.menu_QuickHolsterdsc": "Достать или убрать пистолет правой лапой. Для назначения комбинации клавиш удерживай Ctrl, Shift или Alt. Esc - отменить, Backspace - убрать привязку.", // Draw or put away a pistol with your right hand. Hold Ctrl, Shift or Alt for a combination. Esc cancels. Backspace clears.
+      "gamesetorg.gunholsters.menu_QuickLeftHolster": "Левая кобура", // Left holster
+      "gamesetorg.gunholsters.menu_QuickLeftHolsterdsc": "Достать или убрать пистолет левой лапой. Для назначения комбинации клавиш удерживай Ctrl, Shift или Alt. Esc - отменить, Backspace - убрать привязку.", // Draw or put away a pistol with your left hand. Hold Ctrl, Shift or Alt for a combination. Esc cancels. Backspace clears.
+      "gamesetorg.gunholsters.menu_QuickSheath": "Ножны для мачете", // Machete sheath
+      "gamesetorg.gunholsters.menu_QuickSheathdsc": "Достать мачете или убрать его в ножны. В первую очередь используется лапа с противоположной от ножен стороны. Для назначения комбинации клавиш удерживай Ctrl, Shift или Alt. Esc - отменить, Backspace - убрать привязку.", // Draw or put away a machete. The hand opposite the sheath takes priority. Hold Ctrl, Shift or Alt for a combination. Esc cancels. Backspace clears.
+      "gamesetorg.gunholsters.menu_QuickSling": "Оружейный ремень", // Gun sling
+      "gamesetorg.gunholsters.menu_QuickSlingdsc": "Достать или убрать длинноствольное оружие выбранной лапой. Для назначения комбинации клавиш удерживай Ctrl, Shift или Alt. Esc - отменить, Backspace - убрать привязку.", // Use the selected hand to draw or put away a long gun. Hold Ctrl, Shift or Alt for a combination. Esc cancels. Backspace clears.
+      "gamesetorg.gunholsters.menu_SheathDrawVolume": "Громкость извлечения мачете", // Machete draw volume
+      "gamesetorg.gunholsters.menu_SheathDrawVolumedsc": "Настраивает громкость звука извлечения мачете из ножен.", // Adjust the sound of drawing a machete.
+      "gamesetorg.gunholsters.menu_SheathStowVolume": "Громкость возврата мачете в ножны", // Machete sheath volume
+      "gamesetorg.gunholsters.menu_SheathStowVolumedsc": "Настраивает громкость звука, с которым ты убираешь мачете в ножны.", // Adjust the sound of putting a machete away.
+      "gamesetorg.gunholsters.menu_ShowStoredPistol": "Показывать пистолеты в кобурах", // Show holstered pistols
+      "gamesetorg.gunholsters.menu_ShowStoredPistoldsc": "Показывает пистолеты как в надетых кобурах, так и в лежащих на земле. При отключении этой настройки анимации пистолетов тоже отключаются.", // Show pistols in worn and dropped holsters. Turning this off also skips pistol animations.
+      "gamesetorg.gunholsters.menu_StoredPistolOffsetX": "Положение пистолета по горизонтали", // Horizontal pistol position
+      "gamesetorg.gunholsters.menu_StoredPistolOffsetXdsc": "Сдвигает пистолет в кобуре вперёд или назад. Значение 0 вернёт его в исходное положение.", // Move a holstered pistol forward or back. Zero restores the original position.
+      "gamesetorg.gunholsters.menu_StoredPistolOffsetY": "Высота пистолета", // Pistol height
+      "gamesetorg.gunholsters.menu_StoredPistolOffsetYdsc": "Приподнимает пистолет или опусти его глубже в кобуру. Значение 0 вернёт его в исходное положение.", // Raise the pistol or seat it deeper in the holster. Zero restores the original position.
+      "gamesetorg.gunholsters.menu_UseGameSoundMixer": "Использовать настройки звука игры", // Use game audio settings
+      "gamesetorg.gunholsters.menu_UseGameSoundMixerdsc": "Громкость звуков быстрых действий будет зависеть от настроек звука игры." // Let the game's sound mixer control quick action sounds.
     }
   },
   "alert": {
-    "Both holster positions are occupied or unavailable.": "Оба места для кобур заняты или недоступны.", // из: Plugin.ChooseHolsterSide
-    "Check the sheath contents.": "Проверь содержимое ножен.", // из: Plugin.QuickSingleItemGear
-    "Check the sling contents.": "Проверь содержимое ремня.", // из: Plugin.QuickSingleItemGear
-    "Finish handling the weapon before stowing it.": "Прекрати действия с оружием, прежде чем убрать его.", // из: Plugin.QuickHolster
-    "Holster contents are ambiguous.": "Содержимое кобуры... неизвестно?", // из: Plugin.QuickHolster
-    "Holster side: Left Arrow / Right Arrow. Esc cancels.": "Сторона кобуры: стрелка влево / стрелка вправ. Esc - отмена.", // из: Plugin.ChooseHolsterSide
-    "Quick equipment moves require active Together inventory support.": "Для хоткеев требуется включенная поддержка инвентаря в Together.", // из: Plugin.Update
-    "Select an empty hand to draw from the sling.": "Выбери свободную руку чтобы взять оружие из ремня.", // из: Plugin.QuickSingleItemGear
-    "Select an empty hand to draw the Machete.": "Выбери свободную руку чтобы достать мачете.", // из: Plugin.QuickSingleItemGear
-    "Select an empty, usable hand to draw from the sheath.": "Выбери пустую, рабочую руку, чтобы достать мачете из ножен.", // из: Plugin.BeforeSingleItemGearDrag
-    "Select an empty, usable hand to draw from the sling.": "Выбери пустую, рабочую руку, чтобы достать оружие из ремня.", // из: Plugin.BeforeSingleItemGearDrag
-    "That item does not fit the Gun Sling.": "Этот предмет не подходит к оружейному ремню.", // из: Plugin.QuickSingleItemGear
-    "The holster-side hand is unavailable.": "Рука со стороны кобуры недоступна.", // из: Plugin.QuickHolster
-    "The holster-side hand must be empty.": "Рука со стороны кобуры должна быть свободной.", // из: Plugin.QuickHolster
-    "The selected hand is unavailable.": "Выбранная рука недоступна.", // из: Plugin.QuickSingleItemGear
-    "The sheath only fits a Machete.": "Эти ножны подходят только для мачете.", // из: Plugin.QuickSingleItemGear
-    "Together declined the equipment move.": "Together отклонил запрос.", // из: TogetherIntegration.AfterReceipt
-    "Wear a Belt to equip the Machete Sheath.": "Надень пояс, чтобы закрепить на нём ножны для мачете.", // из: Plugin.BeforeWear
-    "Wear a Belt to use the Machete Sheath.": "Чтобы воспользоваться ножнами для мачете, надень ремень.", // из: Plugin.QuickSingleItemGear
-    "You need a belt or Trauma Rig for this holster.": "Для кобуры требуется ремень или тактическая разгрузка.", // из: Plugin.ChooseHolsterSide
-    "You need a belt or Trauma Rig to use this holster.": "Для использования кобуры требуется ремень или тактическая разгрузка." // из: Plugin.QuickHolster
+    "A Machete Sheath is already equipped.": "Ножны для мачете уже экипированы.",
+    "Both thighs are occupied or unavailable.": "Оба бедра заняты или недоступны.",
+    "Check the sheath contents.": "Проверь содержимое ножен.",
+    "Check the sling contents.": "Проверь содержимое ремня.",
+    "Hold a machete in a usable hand to put it away.": "Возьми мачете в рабочую руку, чтобы убрать его.",
+    "Holster contents are ambiguous.": "Содержимое кобуры... неизвестно?",
+    "Left thigh occupied or unavailable.": "Левое бедро занято или недоступно.",
+    "Quick equipment moves require active Together inventory support.": "Для хоткеев требуется включенная поддержка инвентаря в Together.",
+    "Right thigh occupied or unavailable.": "Правое бедро занято или недоступно.",
+    "Select an empty hand to draw from the sling.": "Выбери свободную руку чтобы взять оружие из ремня.",
+    "Select an empty, usable hand to draw from the sheath.": "Выбери пустую, рабочую руку, чтобы достать мачете из ножен.",
+    "Select an empty, usable hand to draw from the sling.": "Выбери пустую, рабочую руку, чтобы достать оружие из ремня.",
+    "That item does not fit the Gun Sling.": "Этот предмет не подходит к оружейному ремню.",
+    "The holster-side hand is unavailable.": "Рука со стороны кобуры недоступна.",
+    "The holster-side hand must be empty.": "Рука со стороны кобуры должна быть свободной.",
+    "The sheath only fits a Machete.": "Эти ножны подходят только для мачете.",
+    "Together declined the equipment move.": "Together отклонил запрос.",
+    "Wear a Belt to equip the Machete Sheath.": "Надень пояс, чтобы закрепить на нём ножны для мачете.",
+    "Wear a Belt to use the Machete Sheath.": "Чтобы воспользоваться ножнами для мачете, надень ремень.",
+    "You need a belt or Trauma Rig for this holster.": "Для кобуры требуется ремень или тактическая разгрузка.",
+    "You need a belt or Trauma Rig to use this holster.": "Для использования кобуры требуется ремень или тактическая разгрузка.",
+    "You need a free hand to draw the machete.": "Чтобы вытащить мачете, нужна свободная рука.",
+    "{0} side: Left Arrow / Right Arrow. Esc cancels.": "Сторона {0}: стрелка влево / стрелка вправо. Esc - отмена.", // часть строки -> alert
+    "Holster": "кобуры", // часть строки -> alert
+    "Sheath": "ножен" // часть строки -> alert
   }
 }
