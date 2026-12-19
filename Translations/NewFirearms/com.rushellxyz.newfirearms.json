@@ -24,7 +24,7 @@
       "nf.boxof9mm": "Коробка патронов 9 мм", // Box of 9mm
       "nf.boxof9mmdsc": "Коробка, рассчитанная на хранение до тридцати двух патронов калибра 9 мм. Используется для извлечения патронов.", // An box made to hold up to thirty-two 9mm round. Use to remove round
       "nf.famas": "FAMAS", // FAMAS
-      "nf.famasdsc": "", // A
+      "nf.famasdsc": "UGH...AGHHHH... FRENCH!", // A
       "nf.glock18": "Glock 18", // Glock 18
       "nf.glock18dsc": "9-мм пистолет с возможностью выбора режима стрельбы. По своим функциональным характеристикам он практически идентичен Glock 17, но оснащен функцией автоматического огня и лазерным целеуказателем. Совместим только с малыми магазинами.", // A select-fire 9mm handgun. Functionaly it's exaclty like glock 17 but with option for full-auto and a laser attachment. Can only fit small magazines
       "nf.grenade": "Снаряд для гранатомёта", // Grenade launcher projectile
@@ -87,6 +87,18 @@
       "newfirearms.action.toggle_fire_mode": "Переключить режим огня", // toggle fire mode
       "newfirearms.action.toggle_flashlight": "Переключить фонарик", // toggle flashlight
       "newfirearms.action.toggle_laser": "Переключить лазер", // toggle laser
+      "newfirearms.command.memory.audio": "Аудиоклипы ({0:N0}) - {1:N3} МиБ (оценочно, формат PCM 32-бит, {2:N0} байт); по данным Unity Profiler - {3:N0} байт", // Audio clips ({0:N0}) — {1:N3} MiB estimated 32-bit PCM ({2:N0} bytes), {3:N0} bytes reported by Unity Profiler
+      "newfirearms.command.memory.description": "Отображает объем оперативной памяти, занимаемой текстурами и аудиоклипами, загруженными с диска модами New Firearms и Gun Minigame.", // Show the runtime memory used by textures and audio clips loaded from disk by New Firearms and Gun Minigame.
+      "newfirearms.command.memory.textures": "Текстуры ({0:N0}) - {1:N2} МиБ ({2:N0} байт)", // Textures ({0:N0}) — {1:N2} MiB ({2:N0} bytes)
+      "newfirearms.command.memory.total": "Всего (по данным Unity Profiler) - {0:N2} МиБ ({1:N0} байт)", // Unity Profiler total — {0:N2} MiB ({1:N0} bytes)
+      "newfirearms.command.reload.busy": "Сначала заверши мини-игру", // Release minigame first
+      "newfirearms.command.reload.description": "Перезагружает JSON-файл, спрайты и аудио для оружия с диска: nf_reload [id] [--destroy]. Флаг --destroy удаляет существующие экземпляры оружия, что позволяет вносить структурные изменения. Только для одиночки. Может привести к повреждению сохранения! Только для целей разработки. После выполнения команды перезапусти игру.", // Reload a gun's JSON, sprites and audio from disk: nf_reload [id] [--destroy]. --destroy removes existing guns to allow structural changes. Single-player only. May corrupt your save! For development use only. Restart the game afterwards
+      "newfirearms.command.reload.destroyed": "{0} повторно импортировано; удалено {1} существующих экземпляров оружия (включая загруженные в них боеприпасы). Чтобы проверить новую структуру, заспавни оружие заново.", // Reimported {0}; destroyed {1} existing gun(s), including their loaded ammunition. Spawn a new instance to test the new structure.
+      "newfirearms.command.reload.failed": "Не удалось повторно импортировать {0}: {1}", // Could not reimport {0}: {1}
+      "newfirearms.command.reload.multiplayer": "Не работает в мультиплеере", // Doesn't work in multiplayer
+      "newfirearms.command.reload.structure": "Для обновления уже существующих экземпляров оружия необходимо, чтобы параметры feedType, internalCapacity, ID/порядок боеприпасов, magazineType, hasLaser, needRetract и openBolt оставались неизменными. Используй флаг --destroy, чтобы удалить существующее оружие и применить структурные изменения.", // Live guns require the same feedType, internalCapacity, ammo IDs/order, magazineType, hasLaser, needRetract and openBolt. Use --destroy to remove existing guns and apply structural changes.
+      "newfirearms.command.reload.success": "{0} повторно импортировано; обновлено {1} существующих экземпляров оружия. Загрузка аудио выполняется асинхронно.", // Reimported {0}; refreshed {1} existing gun(s). Audio finishes loading asynchronously.
+      "newfirearms.command.reload.usage": "Использование: nf_reload [зарегистрированный ID оружия] [--destroy]. Если ID не указан, держите оружие NewFirearms в основной руке.", // Usage: nf_reload [registered gun id] [--destroy]. Without an id, hold a NewFirearms gun in your leading hand.
       "newfirearms.command.suicide.description": "У тебя должна быть заряженная пушка. Предотвращает последний шанс.", // You must have a loaded gun. Prevents last stand.
       "newfirearms.command.suicide.noGun": "у тебя нет пушки. ты будешь страдать.", // you dont have a gun. you are gonna suffer.
       "newfirearms.command.suicide.notReady": "Оружие не готово. Попробуй снять предохранитель, хз, лол)", // Gun is not ready. Try remove safety?
@@ -131,6 +143,8 @@
       "newfirearms.firearmhandlingcourselock": "Курс заблокирован.\nПройди \"Пустоши\", чтобы разблокировать.", // Reach layer 4 to unlock
       "newfirearms.magazine.charge": "Заряд батареи: {0:0}%", // Battery charge: {0:0}%
       "newfirearms.thornslinger.description": "Огнестрельное оружие, созданное из плоти и металла. Использует патроны 12-го калибра.", // A firearm made from combined flesh and metal. Accepts 12-gauge shells.
+      "runsetnewfirearms.gunaimspeed": "Скорость наведения оружия", // Gun aim speed
+      "runsetnewfirearms.gunaimspeeddsc": "Как быстро персонаж поворачивает оружие в сторону курсора. Значение 8 соотвествует демо-версии игры, а 25 - финальной.", // How quickly the arms turn a New Firearms weapon toward the aim point. 8 is demo vanilla, 25 is release vanilla
       "runsetnewfirearms.gundmgmult": "Множитель урона огнестрела", // Gun damage multiplier
       "runsetnewfirearms.gundmgmultdsc": "Сколько урона наносит огнестрельное оружие по плиткам и врагам?", // How much damage do guns deal to tiles and enemies?
       "runsetnewfirearms.gundmgmultdsc.mp": "Какой урон наносит огнестрельное оружие по плиткам, врагам и другим игрокам? Урон в PvP дополнительно умножается в соответствии с правилом \"Множитель урона в PvP\".", // How much damage do guns deal to tiles, enemies, and other players? PVP damage is further multiplied by the PVPDamageMultiplier rule.
