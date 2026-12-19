@@ -1,6 +1,6 @@
 {
     "status": "ready",
     "modVersion": "5",
-    "requiresRmt": "3.3.0",
+    "requiresRmt": "3.2.0",
     "nexus": "https://www.nexusmods.com/scavprototype/mods/984"
 }
