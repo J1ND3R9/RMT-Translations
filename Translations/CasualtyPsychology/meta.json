@@ -1,6 +1,7 @@
 {
-    "status": "ready",
-    "modVersion": "0.8.5",
+    "status": "partial",
+    "modVersion": "4.1.0.1",
+    "comment": "Все работает, но диалоги остались старые. Будут в скором времени переписаны!",
     "requiresRmt": "3.1.0",
     "nexus": "https://www.nexusmods.com/scavprototype/mods/730"
 }

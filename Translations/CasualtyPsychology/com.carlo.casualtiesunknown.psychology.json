@@ -20,363 +20,362 @@
   },
   "text": {
     // [dialogue.expie_meets_expie]
-    "Kick that window shut, draft's blowing right down my neck.": "Захлопни окно, а то сквозит прямо за шиворот.", // Trader-Expie
-    "AC vent's just wheezing cold tunnel air anyway.": "Да толку... Вентиляция и так сипит холодом из туннеля.", // Player-Expie
-    "Still looks weird seeing another one of us.": "Всё никак не привыкну видеть ещё одного из наших.", // Trader-Expie
-    "We've got the exact same face, stop staring and show me what's on for sale already.": "У нас одна и та же морда. Хорош пялиться, показывай уже, что продаёшь.", // Player-Expie
+    "Step in already, cold cave air's pouring straight inside.": "Заходи уже, а то из пещеры так и тянет холодом.", // Trader-Expie
+    "That little wall vent's just blowing cold cave air anyway.": "А толку? Из той решёточки в стене всё равно дует холодом из пещеры.", // Player-Expie
+    "Still looks weird seeing another one of us.": "Всё-таки странно видеть ещё одного такого, как я.", // Trader-Expie
+    "Same face as mine. Stop staring and show me what you have.": "Ага, морда один в один как у меня. Хорош пялиться, показывай уже, что продаёшь.", // Player-Expie
     "Yeah, yeah, take a look before the lights flicker out.": "Да-да, смотри, пока свет не вырубился.", // Trader-Expie
-    "Better have clean cloth this time, my damn knees are raw from crawling.": "Надеюсь, в этот то раз есть бинты... Грёбаные колени до мяса стёр, пока ползал.", // Player-Expie
+    "Got any clean cloth? My knees are raw from crawling.": "Чистая тряпка найдётся? Я пока ползал, все колени в кровь стёр.", // Player-Expie
     // [dialogue.expie_meets_expie_depressed]
-    "Don't track that black mud over the floor, please.": "Не таскай эту чёрную грязь по полу, пожалуйста.", // Trader-Expie
-    "Pod smells like old sweat and damp iron, same as out there.": "В капсуле воняет старым потом и сырым железом. Как и снаружи.", // Player-Expie
-    "Nobody's coming down here to sweep up for us, so what's the difference.": "Никто сюда за нами подметать не спустится. Так какая разница.", // Trader-Expie
-    "Guess that makes two of us just rotting in the dark.": "Выходит, мы оба просто гниём в темноте.", // Player-Expie
-    "Drop your tokens in the tin or don't, whatever. Make it quick.": "Давай уже обменяемся, или не обменяемся, плевать. Только быстрее.", // Trader-Expie
+    "Don't track that black mud over the floor, please.": "Не разноси по полу эту чёрную грязь, пожалуйста.", // Trader-Expie
+    "Pod smells like old sweat and damp iron, same as out there.": "В Капсуле воняет застарелым потом и сырым железом. Прямо как снаружи.", // Player-Expie
+    "Nobody is sweeping up after us down here. What's the difference.": "А хотя... Кто тут за нами подметать будет? Какая разница...", // Trader-Expie
+    "Guess that makes two of us just rotting in the dark.": "Выходит, так и гниём тут вдвоём в темноте.", // Player-Expie
+    "Drop your scrap on the floor or don't, whatever. Make it quick.": "Кидай свой хлам на пол... Или не кидай, мне плевать. Только побыстрее.", // Trader-Expie
     // [dialogue.expie_meets_expie_trade]
-    "Tokens check out, barely.": "Вещи в порядке... еле-еле.", // Trader-Expie
-    "One of them's dented from a fall I took earlier, but it's alright.": "Пару помялось, когда я недавно навернулся, но не думаю, что это проблема.", // Player-Expie
-    "Good enough for this ditch, take your stuff before I change my mind.": "Для этой дыры сойдёт. Забирай своё, пока я не передумал.", // Trader-Expie
-    "Try not to freeze when the pod heater cuts out.": "Постарайся не замёрзнуть, когда обогреватель в капсуле вырубится.", // Player-Expie
+    "Scrap checks out, barely.": "Ладно, хлам сойдёт... Хотя еле-еле.", // Trader-Expie
+    "One piece's dented from a fall, should still count.": "Я когда навернулся, одну железку помял. Ты её тоже засчитай.", // Player-Expie
+    "Good enough for this ditch. Take your stuff and go.": "Для этой дыры и так сойдёт. Забирай своё и иди.", // Trader-Expie
+    "Try not to freeze if the pod power cuts out.": "Смотри не замёрзни, если в Капсуле электричество вырубится.", // Player-Expie
     "Try not to trip on any rocks on the way out.": "А ты постарайся не споткнуться о камни на выходе.", // Trader-Expie
     // [dialogue.expie_meets_expie_freeze]
     "Ugh, my damn hands are freezing up again...": "Уугх, грёбаные лапы опять коченеют...", // Player-Expie
-    "Heater coil's barely glowing orange, can't coax anything more outta it.": "Спираль обогревателя еле тлеет. Больше из неё ничего не выжать.", // Trader-Expie
-    "Just sit here till the lights die out then, whatever.": "Ну тогда сидим тут, пока свет не сдохнет. Плевать.", // Player-Expie
-    "Move your tail off the vent intake, you're choking what little warmth we got.": "Убери хвост с воздухозаборника, ты душишь последние крохи тепла.", // Trader-Expie
-    "Tch-- fine.": "Тц-- ладно.", // Player-Expie
+    "Pod's barely warmer than the caves, can't squeeze any heat outta it.": "В Капсуле едва теплее, чем в пещерах. Больше тепла из неё не выжмешь.", // Trader-Expie
+    "Just sit here till the lights die out then, whatever.": "Ну и будем тут сидеть, пока свет не погаснет. Плевать.", // Player-Expie
+    "Stop pacing by the entrance, you're letting all the cold air in.": "Хватит у входа туда-сюда ходить! Весь холод сюда напустишь.", // Trader-Expie
+    "Tch-- fine.": "Тц... ладно.", // Player-Expie
     // [dialogue.expie_meets_expie_rattle]
-    "Shh-- hold still a second.": "Тсс-- замри на секунду.", // Trader-Expie
-    "...Just the expansion joint groaning, the one up top.": "...Да это просто стык наверху скрипит.", // Player-Expie
-    "Thought something was scratching against the outer hull.": "Мне показалось, что-то скребётся по обшивке снаружи.", // Trader-Expie
-    "If something was out there, we'd hear the hull shudder.": "Если бы там что-то было, мы бы услышали, как трясётся корпус.", // Player-Expie
+    "Shh-- hold still a second.": "Тсс... замри на секунду.", // Trader-Expie
+    "...Just the pod metal creaking under the rock.": "...Да это просто обшивка Капсулы под тяжестью камней скрипит.", // Player-Expie
+    "Thought something was scratching against the pod wall.": "Мне показалось, что-то скребётся по обшивке снаружи.", // Trader-Expie
+    "If something was out there, we'd hear the glass rattle.": "Если бы там что-то было, мы бы услышали, как стекло дребезжит.", // Player-Expie
     "Fair point, what scrap did you bring in?": "Тоже верно. Ну, какой хлам притащил?", // Trader-Expie
     // [dialogue.milky_meets_milky]
-    "Wipe your boots on the rubber mat, I will not tolerate stagnant puddle water on the floor.": "Вытри ботинки о резиновый коврик. Застоявшейся воды из луж на своём полу я не потерплю.", // Trader-Milky
-    "Your own cuffs are speckled with vent soot, let us not pretend we are in an observatory.": "Твои собственные манжеты в вентиляционной саже. Давай не будем делать вид, что мы в обсерватории.", // Player-Milky
-    "A temporary indignity, do you require supplies or are you just here to merely banter?": "Временное неудобство. Тебе требуются припасы, или ты пришёл лишь поупражняться в остроумии?", // Trader-Milky
-    "Perhaps just clean dressings and some rations, assuming the packaging has not been compromised.": "Пожалуй, лишь чистые перевязочные материалы и немного пайков. Если, конечно, упаковка не нарушена.", // Player-Milky
-    "My stock remains immaculate, despite the wretched humidity in this spot.": "Мой товар в безупречном состоянии, несмотря на мерзкую сырость в этом месте.", // Trader-Milky
+    "Stand by the entrance. I will not tolerate puddles on my floor.": "Останься у входа. Луж на полу я не потерплю.", // Trader-Milky
+    "Your own fur is speckled with cave dust. Drop the pretense.": "У тебя самого вся шерсть в пещерной пыли. К чему это притворство?", // Player-Milky
+    "Do you require supplies, or are you merely loitering?": "Тебе нужны припасы или ты просто слоняешься без дела?", // Trader-Milky
+    "Clean dressings and food, assuming the packaging remains intact.": "Чистый перевязочный материал и продовольствие. Если, конечно, упаковка цела.", // Player-Milky
+    "My stock remains immaculate, despite the wretched humidity in this spot.": "Весь мой товар в безупречном состоянии, несмотря на здешнюю отвратительную сырость.", // Trader-Milky
     // [dialogue.milky_meets_milky_ledger]
-    "Ah, a survivor with an acceptable grasp of transactional etiquette.": "А, наконец-то выживший, сносно владеющий торговым этикетом.", // Trader-Milky
-    "Your a/c unit seems to be rather off-pitch, my skull feels as though a needle is threading my temples.": "Твой кондиционер, по-видимому, изрядно фальшивит. Ощущение, будто сквозь виски продевают иглу.", // Player-Milky
-    "The primary blower bearings are deteriorating rapidly, the reverberation is maddening. Nothing I can do much about it for now.": "Подшипники основного вентилятора стремительно изнашиваются, этот гул сводит с ума. Пока я мало что могу с этим поделать.", // Trader-Milky
-    "Let us conclude our business before the vibration ruins our concentration entirely.": "Давай завершим сделку, пока вибрация окончательно не лишила нас сосредоточенности.", // Player-Milky
+    "Ah, a survivor with an acceptable grasp of transactional etiquette.": "А, наконец-то выживший, знакомый хотя бы с основами торгового этикета.", // Trader-Milky
+    "Your pod screen is buzzing off-pitch. It drills straight into my temples.": "Экран твоей Капсулы гудит на какой-то странной ноте. От этого звука у меня виски раскалываются.", // Player-Milky
+    "The display circuitry is failing. There is nothing I can do.": "Электроника дисплея выходит из строя. Я здесь бессилен.", // Trader-Milky
+    "Let us conclude our business before that hum ruins our focus.": "Давай завершим сделку, пока из-за этого гула мы оба не потеряли нить разговора.", // Player-Milky
     "Agreed, precision requires a steady hand.": "Согласен. Точность требует твёрдой лапы.", // Trader-Milky
     // [dialogue.milky_meets_milky_tremor]
-    "Cease pacing across the corrugated floor, the metallic screech is grating on my nerves!": "Прекрати расхаживать по рифлёному полу, этот металлический скрежет действует мне на нервы!", // Trader-Milky
-    "Perhaps if the air circulation were functional, one could stand still without choking on stagnant air.": "Возможно, будь вентиляция исправна, можно было бы стоять на месте, не задыхаясь от спёртого воздуха.", // Player-Milky
-    "Adjust your own respirator then, instead of projecting your discomfort onto my threshold.": "Тогда поправь свой респиратор, вместо того чтобы вываливать своё недовольство на мой порог.", // Trader-Milky
-    "Your bedside manner is as charming as rusted barbed wire.": "Твоё обхождение очаровательно, как ржавая колючая проволока.", // Player-Milky
+    "Cease pacing across the metal! That scraping grates on my nerves!": "Прекрати расхаживать по металлическому полу! Этот скрежет действует мне на нервы!", // Trader-Milky
+    "Perhaps if this vent worked, one would not choke on stale air.": "Возможно, будь вентиляция исправна, я мог бы спокойно стоять на месте и не задыхаться от спёртого воздуха.", // Player-Milky
+    "Stand outside then, instead of projecting your discomfort onto my pod.": "Тогда постой снаружи. Незачем винить мою Капсулу в том, что тебе не по себе.", // Trader-Milky
+    "Your bedside manner is as charming as rusted barbed wire.": "В любезности ты вполне можешь соперничать с ржавой колючей проволокой.", // Player-Milky
     "It keeps the vagrants from loitering, state your business.": "Зато бродяги не задерживаются. Излагай, с чем пришёл.", // Trader-Milky
     // [dialogue.milky_meets_milky_trade]
-    "The count is quite correct, say these are quite exquisite too.": "Счёт совершенно верный. И, надо сказать, вещи весьма изысканные.", // Trader-Milky
-    "I'd argue that maintaining the quality of our payment is paramount.": "Полагаю, качество оплаты следует поддерживать в первую очередь.", // Player-Milky
+    "The scrap count is exact, and surprisingly intact.": "Весь хлам на месте. И на удивление хорошо сохранился.", // Trader-Milky
+    "Maintaining the quality of our barter is paramount.": "Главное при обмене — следить за качеством товара.", // Player-Milky
     "Very well then.": "Что ж, хорошо.", // Trader-Milky
-    "One appreciates the diligence, foul though our surroundings remain.": "Усердие ценится, пусть наше окружение и остаётся мерзким.", // Player-Milky
-    "Do mind the puddle near here, I don't want you slipping in these caves.": "Осторожнее с лужей поблизости. Не хотелось бы, чтобы ты поскользнулся в этих пещерах.", // Trader-Milky
+    "One appreciates the diligence, foul though our surroundings remain.": "Приятно видеть такое усердие даже в столь отвратительных условиях.", // Player-Milky
+    "Mind the wet rock outside. I do not want you slipping.": "Осторожнее на выходе, там мокрый камень. Не хотелось бы, чтобы ты поскользнулся.", // Trader-Milky
     // [dialogue.milky_meets_milky_despair]
-    "My digits refuse to steady themselves today-- look at this tremor.": "Пальцы сегодня отказываются успокаиваться... взгляни на этот тремор.", // Trader-Milky
-    "The damp has worked deep into our joints, there is no shame in acknowledging the exhaustion.": "Сырость въелась глубоко в суставы. Нет ничего постыдного в том, чтобы признать усталость.", // Player-Milky
-    "It is not merely the cold, it's the isolation.": "Дело не только в холоде. Дело в одиночестве.", // Trader-Milky
-    "And yet I'm here, it is isolating I cannot argue back.": "И всё же я здесь. Хотя одиночество и правда гнетёт, спорить не стану.", // Player-Milky
-    "Indeed-- and yet we stand here haggling over tokens as though tomorrow possessed a schedule.": "Именно... и всё же мы стоим тут и торгуемся, будто у завтрашнего дня есть расписание.", // Trader-Milky
-    "Don't be like that. There's a reason we press onwards.": "Не надо так. Мы идём дальше не без причины.", // Player-Milky
+    "My hands refuse to steady themselves today-- look at this tremor.": "Сегодня никак не унять дрожь в лапах... Взгляни.", // Trader-Milky
+    "The damp reaches the bone. Exhaustion is nothing to hide.": "От сырости до костей пробирает. В усталости нет ничего постыдного.", // Player-Milky
+    "It is not merely the cold. It is the isolation.": "Дело не только в холоде. Дело в одиночестве.", // Trader-Milky
+    "Yet here I stand. Even so, the isolation is undeniable.": "И всё же я здесь, перед тобой. Хотя, признаю, одиночество и впрямь гнетёт.", // Player-Milky
+    "Yet we haggle over scrap as though tomorrow mattered.": "А мы всё торгуемся из-за какого-то хлама, будто ещё важно, что будет завтра.", // Trader-Milky
+    "Do not speak like that. We press onward regardless.": "Не говори так. Что бы ни случилось, мы идём дальше.", // Player-Milky
     // [dialogue.dune_meets_dune]
     "*chittering* Du-ne se-es fri-end Du-ne!": "*стрекочет* Дю-на ви-дит др-уга Дю-ну!", // Trader-Dune
-    "Du-ne wa-lk fa-r-- tu-nnel so da-rk!": "Дю-на ид-ти да-леко... тун-нель тё-мный!", // Player-Dune
-    "Du-ne ha-s shi-ny rou-nd thi-ng, wa-nt lo-ok?": "У Дю-ны бле-стящая кру-глая шту-ка... Хоч-ешь по-смотреть..?", // Trader-Dune
-    "*clicks mandibles* Shi-ny li-ke wa-ter drop, Du-ne wa-nts!": "*щёлкает жвалами* Бле-стит как ка-пля во-ды! Дю-на хоч-ет!", // Player-Dune
-    "Fri-end sha-re wa-rm sp-ot by ve-nt to-o, no bi-te!": "Др-уг то-же сес-ть в тёп-лое ме-сто у реш-ётки! Не ку-сать!", // Trader-Dune
+    "Du-ne wa-lk fa-r-- tu-nnel so da-rk!": "Дю-на до-лго ид-ти... в тун-неле так тем-но!", // Player-Dune
+    "Du-ne ha-s shi-ny scr-ap! Wa-nt lo-ok?": "У Дю-ны есть бле-стяшки! Хоч-ешь смо-треть..?", // Trader-Dune
+    "*chitter* Shi-ny me-tal! Du-ne wa-nts!": "*стрекочет* Же-лезо бле-стит! Дю-на хоч-ет!", // Player-Dune
+    "Sha-re dry po-d! No bi-te!": "В Ка-псуле су-хо! Др-уг, за-хо-ди! Не ку-сать!", // Trader-Dune
     // [dialogue.dune_meets_dune_hungry]
-    "*whimpers* Bel-ly make an-gry sou-nd-- hungry...": "*скулит* Жи-вот рыч-ит... го-лодный...", // Trader-Dune
-    "Du-ne fi-nd crunchy dry bi-t in vent cr-ack.": "Дю-на наш-ол хру-стящий су-хой ку-сок в ще-ли ве-нта...", // Player-Dune
-    "No cr-unch he-re-- on-ly cold ir-on to lick.": "Тут нет хру-сть... то-лько хо-лодное же-лезо ли-зать.", // Trader-Dune
-    "He-re, Du-ne br-eak in tw-o, ea-t to-ge-ther.": "Во-т. Дю-на ра-зломать на-двое, ку-шать вме-сте.", // Player-Dune
-    "*soft chitter* Du-ne go-od fri-end-- bel-ly hu-rts le-ss no-w.": "*тихо стрекочет* Дю-на хо-роший др-уг... жи-вот мень-ше бо-леть.", // Trader-Dune
+    "Bel-ly angry... Du-ne hun-gry...": "Жи-вот злой... Дю-на го-лодный...", // Trader-Dune
+    "Du-ne find dry bit!": "Дю-на наш-ол су-хой ку-сочек!", // Player-Dune
+    "No foo-d he-re... on-ly me-tal.": "Тут е-ды нет... то-лько же-лезо.", // Trader-Dune
+    "Break in tw-o! Eat!": "Ло-мать по-полам! Ку-шать!", // Player-Dune
+    "*chitter* Go-od fri-end... bel-ly bet-ter.": "*стрекочет* Хо-роший др-уг... жи-воту лу-чше.", // Trader-Dune
     // [dialogue.dune_meets_dune_trade]
-    "Du-ne ke-ep shiny co-in, Du-ne give clo-th wrap!": "Дю-на бр-ать бле-стящую вещь, Дю-на да-ть тр-япку!", // Trader-Dune
+    "Du-ne keep scr-ap! Give cl-oth!": "Дю-на бр-ать бле-стяшки! Да-ть тря-пку!", // Trader-Dune
     "Clo-th soft, ke-ep Du-ne shell dr-y!": "Тря-пка мя-гкая! Па-нцирь Дю-ны бу-дет су-хой!", // Player-Dune
-    "*happy click* Ru-b an-ten-nae, fe-el wa-rm!": "*радостно щёлкает* По-тереть ус-ики... те-пло!", // Trader-Dune
-    "Du-ne come back wh-en fin-d more shi-ny!": "Дю-на при-йти ещё, ког-да най-ти бле-стящее!", // Player-Dune
-    "Du-ne wait he-re, wa-tch pod door!": "Дю-на жд-ать тут, сто-рожить две-рь ка-псулы!", // Trader-Dune
+    "Rub an-ten-nae! Fe-el wa-rm!": "По-тереть ус-ики... те-пло!", // Trader-Dune
+    "Du-ne bring mo-re scr-ap!": "Дю-на при-нести е-щё бле-стяшек!", // Player-Dune
+    "Du-ne wa-it he-re! Wa-tch ca-ve!": "Дю-на жд-ать тут! Смо-треть за пе-щерой!", // Trader-Dune
     // [dialogue.dune_meets_dune_dark]
-    "*whimpers* Bi-g no-ise in bi-g tu-nnel...": "*скулит* Бо-льшой шу-м в бо-льшом тун-неле...", // Trader-Dune
-    "Du-ne he-ard it too, sh-ake floor like he-avy stomp!": "Дю-на то-же слы-шать! По-л тря-сти, как тяж-ёлый то-п!", // Player-Dune
+    "Bi-g noi-se in tu-nnel...": "В тун-неле гро-мко...", // Trader-Dune
+    "Du-ne hear! Flo-or sh-ake!": "Дю-на слы-шать! Пол тря-сётся!", // Player-Dune
     "Come cl-ose, le-ss scared!": "Ид-и бли-же, мень-ше стра-шно!", // Trader-Dune
-    "Ye-s-- Du-ne sh-ell hard, keep bad no-ise out!": "Да... у Дю-ны па-нцирь твё-рдый! Пло-хой шу-м не про-йдёт!", // Player-Dune
-    "*clicks* Du-nes sa-fe together.": "*щёлкает* Дю-нам вме-сте не стра-шно.", // Trader-Dune
+    "Du-ne sh-ell hard! Keep ba-d out!": "У Дю-ны па-нцирь твё-рдый! Пло-хое не пу-стить!", // Player-Dune
+    "Du-ne sa-fe to-ge-ther.": "Вме-сте Дю-нам не стра-шно.", // Trader-Dune
     // [dialogue.dune_meets_dune_hiss]
-    "*hissing* Back a-way, Du-ne box, no to-uch!": "*шипит* Отой-ди! Ко-робка Дю-ны, не тро-гать!", // Trader-Dune
-    "*whimpers* Du-ne just lo-oking, no steal!": "*скулит* Дю-на то-лько смо-треть, не во-ровать!", // Player-Dune
+    "*hissing* Ba-ck! Du-ne po-d! No to-uch!": "*шипит* На-зад! Ка-псула Дю-ны! Не тро-гать!", // Trader-Dune
+    "Du-ne on-ly lo-ok! No ste-al!": "Дю-на то-лько смо-треть, не во-ровать!", // Player-Dune
     "Cl-aws sh-arp, Du-ne snap if steal!": "Ко-гти ос-трые! Дю-на ку-сь, ес-ли ук-расть!", // Trader-Dune
-    "Du-ne has shiny pi-ece to trade, se-e?": "У Дю-ны бле-стяшка на обм-ен... Ви-дишь..?", // Player-Dune
-    "*stops hissing* Oh-- shi-ny pi-ece-- Du-ne so-rry...": "*перестаёт шипеть* О... бле-стяшка... Дю-на про-сти...", // Trader-Dune
+    "Du-ne have scr-ap! Se-e?": "У Дю-ны бле-стяшки! Ви-дишь..?", // Player-Dune
+    "Oh... scr-ap! Du-ne sor-ry...": "О... бле-стяшки! Про-сти Дю-ну...", // Trader-Dune
     // [dialogue.expie_meets_milky]
-    "Keep your hands to yourself, the mud dripping from your wrists is appalling.": "Держи лапы при себе. Грязь, что капает с твоих запястий, просто ужасает.", // Trader-Milky
-    "It's fine, stop acting like the moment I touch you, you'll blow up or something.": "Да нормально всё. Хватит вести себя так, будто взорвёшься, стоит мне тебя тронуть.", // Player-Expie
-    "One has to maintain standards of hygiene, regardless of the decay outside this pod.": "Следует соблюдать нормы гигиены, невзирая на разруху за пределами капсулы.", // Trader-Milky
-    "Just-- give tell me what you have and what's the damage.": "Просто... скажи, что есть и сколько с меня.", // Player-Expie
-    "The valuation is entirely equitable for unsoiled merchandise, unlike the dross you drag in.": "Цена вполне справедлива для незапачканного товара. В отличие от того хлама, что таскаешь ты.", // Trader-Milky
+    "Keep back. The mud dripping off your wrists is appalling.": "Не подходи. У тебя с запястий грязь капает. Отвратительно.", // Trader-Milky
+    "Relax, I'm not gonna blow you up just standing here.": "Да успокойся ты. Я ж тебя не взорву, если просто тут постою.", // Player-Expie
+    "Hygiene matters, regardless of the filth outside this pod.": "Как бы грязно ни было за пределами Капсулы, гигиеной пренебрегать нельзя.", // Trader-Milky
+    "Just tell me what you have and what it costs.": "Просто... скажи, что есть и сколько с меня.", // Player-Expie
+    "My prices are fair for clean stock, unlike your salvage.": "Цены у меня вполне справедливые. Мой товар хотя бы чистый, чего не скажешь о твоём хламе.", // Trader-Milky
     // [dialogue.expie_meets_milky_haggling]
-    // КОММЕНТАРИЙ: В оригинале речь идёт о жетонах, но в русском они как-то не приелись, поэтому я прешил полностью перестроить диалог
-    "The token balance is acceptable, though several edges have been crudely shaved.": "Ценность приемлемая, но пара вещей выглядят так, будто их погрызли", // Trader-Milky
-    "They weigh out the same in your palm, stop squinting at them.": "Какая разница? Не думаю, что тебе важен внешний вид.", // Player-Expie
-    "Almost like you're trying to cheat me. Hmmm.": "Можно подумать, ты пытаешься меня обмануть. Хм-м.", // Trader-Milky
-    "...Keeping myself alive is more important than a few pieces of metal.": "...Выжить сейчас важнее пары потрёпанных безделушек.", // Player-Expie
-    "Mind the puddle outside the hatch, your tread is shockingly heavy.": "Осторожнее с лужей у люка. Поступь у тебя на удивление тяжёлая.", // Trader-Milky
+    "The scrap is acceptable, though the edges are badly bent.": "Хлам годится, хотя края сильно погнуты.", // Trader-Milky
+    "They weigh out the same in your palm, stop squinting at them.": "Да взвесь ты их на лапе, они ж легче не стали. Хватит уже приглядываться.", // Player-Expie
+    "Almost as though you are cheating me. Hmmm.": "Такое впечатление, будто ты пытаешься меня обмануть. Хм-м.", // Trader-Milky
+    "...Keeping myself alive is more important than a few pieces of metal.": "...Я тут вообще-то выжить пытаюсь. Больно мне нужна лишняя пара железок.", // Player-Expie
+    "Mind your step leaving the pod, your tread is shockingly heavy.": "Выходя из Капсулы, смотри под лапы. Поступь у тебя на удивление тяжёлая.", // Trader-Milky
     "*sigh*": "*вздыхает*", // Player-Expie
     // [dialogue.expie_meets_milky_stench]
-    "Did you submerge yourself in the drainage ditch prior to entering? Ugh!": "Ты что, перед тем как войти нырнул в канаву? Фу!", // Trader-Milky
-    "N-no-- I was just-- I took a bad fall and fell into some wet mud...": "Н-нет... я просто... я неудачно упал прямо в мокрую грязь...", // Player-Expie
-    "The stench of stagnant sludge is clinging to your fur like a shroud. Go clean yourself.": "Вонь застоявшейся жижи облепила твою шерсть, словно саван. Иди помойся.", // Trader-Milky
-    "Then trade me some clean cloth to scrub it off instead of waving your mouth around.": "Ну так продай мне чистую тряпку, чтоб оттереться, а не языком чеши.", // Player-Expie
-    "Go find it yourself, and wipe yourself down outside before crossing me again.": "Найди её сам. И оботрись снаружи, прежде чем снова переступить мой порог.", // Trader-Milky
+    "Did you roll through stagnant cave sludge before entering? Ugh!": "Ты перед тем, как войти, извалялся в какой-то застойной жиже? Фу!", // Trader-Milky
+    "N-no-- I slipped and fell right into some mud...": "Н-нет... я поскользнулся и упал прямо в грязь...", // Player-Expie
+    "You reek of stagnant sludge. Go wash yourself off.": "От тебя разит тухлой жижей. Ступай вымойся.", // Trader-Milky
+    "Trade me clean cloth to wipe down with, then!": "Ну так продай мне чистую тряпку, чтоб я мог оттереться!", // Player-Expie
+    "Find your own, and clean up before returning.": "Найди сам. И приведи себя в порядок, прежде чем вернёшься.", // Trader-Milky
     // [dialogue.expie_meets_milky_posture]
-    "Straighten your spine, dragging your knuckles along like that practically invites severe back strain.": "Выпрями спину. Волочить костяшки по земле вот так - верный путь к сорванной спине.", // Trader-Milky
-    "Ugh, like it hasn't already, been carrying quite a few things.": "Агх, будто она уже не сорвана... Я ж кучу всего таскаю.", // Player-Expie
-    "A proper backpack would distribute the mass across your shoulders, rather than straight up on yoru back.": "Нормальный рюкзак распределил бы вес по плечам, а не взваливал всё прямо на спину.", // Trader-Milky
-    "Didn't have the luck to find one, or the time to make one, so eh.": "Ну, найти не повезло, а сделать некогда. Так что вот.", // Player-Expie
+    "Straighten your spine. Slouching like that invites back strain.": "Выпрямись. Будешь так сутулиться — сорвёшь спину.", // Trader-Milky
+    "Ugh, like it hasn't already, been carrying quite a few things.": "Агх, да я её уже сорвал... Столько всего на себе таскаю.", // Player-Expie
+    "A proper pack distributes weight across your shoulders, not your spine.": "Хороший рюкзак распределяет нагрузку по плечам и разгружает позвоночник.", // Trader-Milky
+    "Didn't find one, and didn't have time to make one.": "Не нашёл я рюкзака. А смастерить самому времени не было.", // Player-Expie
     "Tch-- barbarians, every single one of you.": "Тц... варвары, все до единого.", // Trader-Milky
     // [dialogue.expie_meets_milky_salvage]
-    "Brought a bundle of unstripped wire and some intact.": "Притащил моток неочищенной проволоки и кое-что целое.", // Player-Expie
-    "Set it on the floor carefully, I don't need more grit near my workspace than there already is.": "Положи на пол. Аккуратно. Песка у моего рабочего места и без того хватает.", // Trader-Milky
-    "Surprised you didn't ask me to polish the metal first.": "Удивительно, что ты не попросил сначала металл отполировать.", // Player-Expie
-    "Cleanliness preserves functionality, a concept clearly alien to your habits.": "Чистота сохраняет работоспособность. Концепция, явно чуждая твоим привычкам.", // Trader-Milky
-    "R-right... How much does that get me?": "Л-ладно... И что я могу получить за это?", // Player-Expie
-    "Mmmm... Give or take a few tokens. Best I can do is 3.": "Мммм... Плюс-минус пару тряпок. Более чем пустую бутылку предложить не смогу.", // Trader-Milky
+    "Brought some unstripped wire and intact scrap.": "Притащил провод в оплётке и немного хлама. Всё целое.", // Player-Expie
+    "Set it down gently. Keep that grit off my pod floor.": "Клади осторожно. И не натряси песка на пол Капсулы.", // Trader-Milky
+    "Surprised you didn't ask me to polish the metal first.": "Странно, что ты ещё не попросил меня железки начистить до блеска.", // Player-Expie
+    "Cleanliness preserves functionality, a concept clearly alien to your habits.": "Вещи дольше служат, если содержать их в чистоте. Тебе эта мысль, очевидно, чужда.", // Trader-Milky
+    "R-right... How much does that get me?": "Н-ну да... И сколько ты за всё это дашь?", // Player-Expie
+    "Hmm... Three scrap's worth. Take it or leave it.": "Хм... Три единицы хлама. Решай, больше не дам.", // Trader-Milky
     // [dialogue.expie_meets_dune]
     "*chittering* Ex-pie come to Du-ne?": "*стрекочет* Эк-спи при-шёл к Дю-не..?", // Trader-Dune
-    "Keep those mandibles to yourself, just here to look through what you have.": "Жвалы держи при себе. Я просто глянуть, что у тебя есть.", // Player-Expie
+    "Keep those mandibles back, just looking at your stock.": "Жвалы держи при себе. Я просто глянуть, что у тебя есть.", // Player-Expie
     "Du-ne no bite, Du-ne go-od tr-ader!": "Дю-на не ку-сать! Дю-на хо-роший тор-говец!", // Trader-Dune
     "I know you're alright, just don't like sharp pincers twitching near me.": "Знаю, что ты нормальный. Просто не люблю, когда рядом дёргаются острые клешни.", // Player-Expie
-    "*clicks softly* Du-ne tu-ck claws under ch-est, lo-ok now!": "*тихо щёлкает* Дю-на спря-тать ко-гти под гру-дь. Смо-три те-перь.", // Trader-Dune
+    "Du-ne tu-ck claws! Lo-ok now!": "Дю-на спря-тать ко-гти! Смо-три!", // Trader-Dune
     // [dialogue.expie_meets_dune_shiny]
     "Brought you some things I think you'll like.": "Принёс тебе кое-что. Думаю, понравится.", // Player-Expie
-    "*excited chitter* O-oh! Shi-ny! Ma-ke good so-und!": "*возбуждённо стрекочет* О-о! Бле-стит! Зве-нит хо-рошо!", // Trader-Dune
+    "*chitter* O-oh! Shi-ny! Go-od sou-nd!": "*стрекочет* О-о! Бле-стит! Зве-нит хо-рошо!", // Trader-Dune
     "Don't swallow it, just keep it with your other shiny things.": "Только не ешь. Положи к остальным своим блестяшкам.", // Player-Expie
-    "Du-ne give Ex-pie good va-lue for shiny thi-ng!": "Дю-на да-ть Эк-спи хо-рошую вещь за бле-стяшку!", // Trader-Dune
-    "Aye, good trade at least.": "Ага. Хоть сделка хорошая.", // Player-Expie
+    "Du-ne gi-ve go-od for shi-ny!": "Дю-на да-ть хо-рошую вещь за бле-стяшку!", // Trader-Dune
+    "Aye, good trade at least.": "Ага... Хоть с обменом повезло.", // Player-Expie
     // [dialogue.expie_meets_dune_scared]
-    "*whimpering* Ex-pie-- tu-nnel ma-ke sca-ry gr-oan...": "*скулит* Эк-спи... тун-нель стра-шно сто-нет...", // Trader-Dune
-    "It's just the expansion pipes settling under steam pressure, ceiling isn't falling.": "Это просто трубы оседают под давлением пара. Потолок не рухнет.", // Player-Expie
-    "Du-ne he-ard cl-ick-cl-ack in wa-ll, bi-g te-eth!": "Дю-на слы-шать щёлк-щёлк в сте-не! Бо-льшие зу-бы!", // Trader-Dune
-    "Nothing in the wall that a heavy pipe won't scare off, take a dry ration biscuit and chew on it.": "Нет там в стене ничего, что тяжёлая труба не спугнёт. На, возьми сухарь из пайка, погрызи.", // Player-Expie
-    "*nibbles softly* Ex-pie ni-ce-- Du-ne sh-ell st-op sh-aking.": "*тихонько грызёт* Эк-спи до-брый... па-нцирь Дю-ны боль-ше не дро-жать.", // Trader-Dune
+    "Ex-pie... tu-nnel ma-ke sca-ry no-ise...": "Эк-спи... в тун-неле шу-мит... стра-шно...", // Trader-Dune
+    "Just rock shifting in the tunnels. Pod's not caving in.": "Да это просто камни в туннелях сдвигаются. Капсулу не завалит.", // Player-Expie
+    "Du-ne hear bi-g te-eth in wa-ll!": "Дю-на слы-шать в сте-не бо-льшие зу-бы!", // Trader-Dune
+    "Nothing a heavy pipe won't scare off. Here, chew on this.": "Да кто бы там ни был, тяжёлой трубой я его точно спугну. На, погрызи пока.", // Player-Expie
+    "Ex-pie ni-ce... sh-ell st-op sh-ake.": "Эк-спи до-брый... па-нцирь боль-ше не дро-жать.", // Trader-Dune
     // [dialogue.expie_meets_dune_bite]
     "*hisses* St-ay ba-ck! Du-ne head hurts!": "*шипит* Наз-ад! У Дю-ны бо-лит го-лова!", // Trader-Dune
-    "Woah, hands are up, see? Not crowding your space here.": "Воу-воу, лапы вверх, видишь? Я к тебе не лезу.", // Player-Expie
-    "Too mu-ch stomp, Ex-pie feet too loud on flo-or!": "Сли-шком то-пать! Ла-пы Эк-спи сли-шком гро-мкие!", // Trader-Dune
-    "I'll step light, just let me grab some clean cloth and I'm out of your head.": "Буду ступать тихо. Дай только чистую тряпку взять, и я от тебя отстану.", // Player-Expie
-    "*slow click* Rghnnn...": "*медленно щёлкает* Ргхннн...", // Trader-Dune
-    "Alright that... wasn't so bad, see? I won't do it again.": "Ну вот... не так уж и плохо, да? Больше не буду.", // Player-Expie
+    "Woah, hands are up, see? Not crowding your space here.": "Эй-эй, я лапы поднял, видишь? Не лезу я к тебе.", // Player-Expie
+    "Ex-pie stom-p to-o lo-ud!": "Эк-спи сли-шком гро-мко то-пать!", // Trader-Dune
+    "I'll step light, just give me some cloth and I'm gone.": "Ладно, буду потише. Дай мне тряпку, и я уйду.", // Player-Expie
+    "Rghnnn...": "Ргхннн...", // Trader-Dune
+    "Alright that... wasn't so bad, see? I won't do it again.": "Ну вот... Видишь, не так уж и страшно. Больше не буду так топать.", // Player-Expie
     // [dialogue.expie_meets_dune_close]
-    "Du-ne ha-ppy with tr-ade, Ex-pie co-me ba-ck?": "Дю-на до-волен сде-лкой. Эк-спи вер-нётся..?", // Trader-Dune
+    "Go-od tr-ade! Ex-pie co-me ba-ck?": "Хо-рошо по-менялись! Эк-спи вер-нётся..?", // Trader-Dune
     "If the cave doesn't cave in again, I'll be around.": "Если пещеру опять не завалит, загляну.", // Player-Expie
     "Du-ne save sh-iny things for Ex-pie!": "Дю-на сбе-речь бле-стяшки для Эк-спи!", // Trader-Dune
-    "Keep your ventilation on high tonight, the air smells foul out there.": "Вентиляцию сегодня держи на полную. Снаружи не очень приятный запах.", // Player-Expie
+    "Stay inside the pod tonight, the air smells foul out there.": "Ночью из Капсулы не выходи. Снаружи чем-то воняет.", // Player-Expie
     "*chitters* Du-ne under-stand!": "*стрекочет* Дю-на по-нял!", // Trader-Dune
     // [dialogue.milky_meets_expie]
-    "Do you possess anything that has not been thoroughly marinated in soot?": "Есть ли у тебя хоть что-нибудь, не пропитанное основательно в саже?", // Player-Milky
-    "What's on the floor is what's for trade, take it or walk back out.": "Что на полу, то и на продажу. Бери или вали.", // Trader-Expie
-    "Such boorish insolence, I require items that are in a good condition at least.": "Какая хамская дерзость. Мне требуются вещи хотя бы в приличном состоянии.", // Player-Milky
-    "Erm... well that might be a bit of a problem, we are in the caves after all.": "Эм... ну, с этим может быть проблемка. Мы как бы в пещерах.", // Trader-Expie
-    "Ugh-- just be careful with it.": "Тьфу! просто обращайся с ними аккуратнее.", // Player-Milky
+    "Do you possess anything that has not been thoroughly marinated in soot?": "У тебя есть хоть что-нибудь, что не успело как следует промариноваться в саже?", // Player-Milky
+    "What's on the floor is for trade. Take it or leave.": "Что на полу, то и на продажу. Бери или вали.", // Trader-Expie
+    "Boorish insolence. I require items in acceptable condition.": "Какое хамство. Мне нужны вещи хотя бы в приличном состоянии.", // Player-Milky
+    "Yeah, well, we're living in damp caves here, pal.": "Ну извини, приятель. Мы тут как бы в сырых пещерах живём.", // Trader-Expie
+    "Ugh-- just be careful with it.": "Ох... Просто обращайся с товаром аккуратнее.", // Player-Milky
     // [dialogue.milky_meets_expie_insolence]
-    "Back again with your snout in the air, didn't you get enough fresh air outside?": "Опять ты со своим задранным носом. Мало свежего воздуха снаружи нанюхался?", // Trader-Expie
-    "If you call the outside 'fresh ventilation', your senses have completely deteriorated.": "Если ты называешь то, что снаружи, \"свежей вентиляцией\", твои органы чувств окончательно деградировали.", // Player-Milky
-    "My nose works well enough to smell someone who hasn't hauled a crate in three weeks.": "Нос у меня работает достаточно, чтобы учуять того, кто три недели ни одного ящика не таскал.", // Trader-Expie
-    "Intellect is far superior than your crude methods, mere brutes working and grumbling.": "Интеллект куда выше ваших примитивных методов. Вы лишь грубая сила: работаете да ворчите.", // Player-Milky
+    "Snout still in the air? Enjoy the fresh cave air?": "Всё нос задираешь? Нравится свежий пещерный воздух?", // Trader-Expie
+    "If you call that 'fresh air', your senses have completely deteriorated.": "Если ты называешь это \"свежим воздухом\", обоняние у тебя окончательно отказало.", // Player-Milky
+    "I can smell someone who hasn't hauled salvage in weeks.": "Уж того, кто неделями хлам не таскал, я по запаху узнаю.", // Trader-Expie
+    "Intellect remains superior to crude labor and grumbling.": "Работать головой всё же продуктивнее, чем таскать тяжести и ворчать.", // Player-Milky
     "Uhuh. Tell that to the dirt outside.": "Ага. Расскажи это грязи снаружи.", // Trader-Expie
     // [dialogue.milky_meets_expie_depressed]
-    "You've been staring at that corner as if it were to conjure a miracle.": "Ты так смотришь в этот угол, будто он вот-вот сотворит чудо.", // Player-Milky
-    "Just wondering why I keep making things and yet to no avail with these caves.": "Да просто думаю... зачем я всё мастерю, если в этих пещерах толку всё равно никакого.", // Trader-Expie
-    "I am standing directly before you with viable currency, if you would deign to notice.": "Я стою прямо перед тобой с годной валютой, если соизволишь заметить.", // Player-Milky
-    "Yeah-- sure, tokens, what am I going to do, chew on the brass? It'll be a bit before I can meet other sawians here.": "Ага... конечно, хлам. И что мне с ними, латунь грызть? Ещё нескоро я тут кого-то из сородичей встречу.", // Trader-Expie
-    "Please cease your brooding. Your misfortunes are not mine to bear, but I can at least offer a modicum of assistance.": "Прошу, прекрати хандрить. Твои беды нести не мне, но толику помощи я предложить могу.", // Player-Milky
+    "You have been staring at that corner for minutes.": "Ты уже несколько минут не сводишь глаз с этого угла.", // Player-Milky
+    "Just wondering why I even bother down in these caves.": "Да так, думаю... На кой чёрт я тут, в этих пещерах, вообще стараюсь?", // Trader-Expie
+    "I stand before you with viable scrap, if you please.": "Если соизволишь заметить, перед тобой стою я. И у меня вполне годный хлам на обмен.", // Player-Milky
+    "Sure, scrap. What am I gonna do, chew on steel?": "Ага, хлам... И что мне с ним делать? Сталь грызть?", // Trader-Expie
+    "Cease your brooding. I can at least offer fair trade.": "Перестань хандрить. По крайней мере, честный обмен я тебе предложить могу.", // Player-Milky
     "Whatever-- just toss them in.": "Да пофиг... кидай сюда.", // Trader-Expie
-    "If it's any consolidation I could offer a... hug.": "Если это хоть как-то утешит, могу предложить... объятие.", // Player-Milky
+    "If it is any consolation, I could offer a hug.": "Если тебя это хоть немного утешит, я мог бы тебя обнять.", // Player-Milky
     // [dialogue.milky_meets_expie_haggle]
-    "...Your valuation of basic rations borders on extortion, if I'm being honest.": "...Честно говоря, твоя цена на простые пайки граничит с вымогательством.", // Player-Milky
-    "You want dry food that hasn't sat in stank water, you pay the extra.": "Хочешь сухую жратву, которая не валялась в вонючей воде - доплачивай.", // Trader-Expie
-    "I suppose edible nourishment is worth the indignity of your price gouging.": "Полагаю, съедобная пища стоит унижения от твоего грабежа.", // Player-Milky
-    "Come back when your paws get cold, fancy coat.": "Заходи, как лапы замёрзнут, шубка ты модная.", // Trader-Expie
-    "Tch-- do not refer to my grooming in such vulgar terms.": "Тц! Не смей отзываться о моей шерсти в столь вульгарных выражениях.", // Player-Milky
-    "*shrugs* Just saying, you look like a walking furball.": "*пожимает плечами* Я просто говорю. Ты похож на ходячий комок шерсти.", // Trader-Expie
+    "Your valuation of basic food borders on outright extortion.": "Столько брать за самую обычную еду — это уже граничит с вымогательством.", // Player-Milky
+    "You want dry food that isn't soaked, you pay extra.": "Хочешь сухой паёк, который не успел вымокнуть? Тогда доплачивай.", // Trader-Expie
+    "I suppose edible nourishment is worth the indignity of your price gouging.": "Полагаю, ради съедобного пайка придётся смириться даже со столь грабительской ценой.", // Player-Milky
+    "Come back when your paws freeze, fancy fur.": "Заходи, как лапы замёрзнут, пушистик.", // Trader-Expie
+    "Tch-- do not refer to my grooming in such vulgar terms.": "Тц... Попрошу без подобных вульгарностей. Я всего лишь слежу за своей шерстью.", // Player-Milky
+    "Just saying, you look like a walking puffball.": "Да я к тому, что ты похож на ходячий комок пуха.", // Trader-Expie
     // [dialogue.milky_meets_expie_noise]
-    "How do you endure that rhythmic clattering in the exhaust vent?": "Как ты выносишь этот ритмичный лязг в вытяжке?", // Player-Milky
-    "Endure what?": "Выношу что?", // Trader-Expie
-    "That deafening metallic knock striking every six seconds, it is drilling straight into my skull!": "Этот оглушительный металлический стук каждые шесть секунд! Он сверлит мне прямо череп!", // Player-Milky
-    "Oh, the loose plate on the vent, yeah I hear it too. You kinda get used it after a while.": "А, это пластина на вентиляции болтается. Ага, слышу. Со временем как-то привыкаешь.", // Trader-Expie
-    "Absolutely barbarous-- my ears are ringing just from the noise.": "Просто варварство! У меня от этого шума звенит в ушах.", // Player-Milky
-    "Pack some rags into your ears and quit complaining.": "Затолкай в уши тряпок и хватит ныть.", // Trader-Expie
+    "How do you endure that rhythmic clattering in the wall vent?": "Как ты выносишь этот ритмичный лязг в вытяжке?", // Player-Milky
+    "Endure what?": "Какой ещё лязг?", // Trader-Expie
+    "That deafening knock every six seconds! It drills into my skull!": "Этот оглушительный стук каждые шесть секунд! У меня от него голова раскалывается!", // Player-Milky
+    "Oh, that loose vent plate? You get used to it eventually.": "А, это пластина на вентиляции болтается. Со временем как-то привыкаешь.", // Trader-Expie
+    "Absolutely barbarous-- my ears are ringing just from the noise.": "Какое варварство... У меня от этого грохота уже в ушах звенит.", // Player-Milky
+    "Pack some rags into your ears and quit complaining.": "Заткни уши тряпками и хватит ныть.", // Trader-Expie
     // [dialogue.milky_meets_dune]
-    "Good day to you, I trust your goods are arranged with some semblance of order today?": "Добрый день. Надеюсь, сегодня твои товары разложены хоть с каким-то подобием порядка?", // Player-Milky
-    "*clicks excitedly* Mil-ky! So-ft fur Mil-ky co-me to pod!": "*возбуждённо щёлкает* Мил-ки! Мя-гкий Мил-ки при-шёл в ка-псулу!", // Trader-Dune
-    "Yes, quite, please do refrain from brushing your mandibles against my forearm.": "Да, именно. Будь добр, воздержись от того, чтобы тереться жвалами о моё предплечье.", // Player-Milky
-    "Du-ne wi-pe claws on cl-oth, se-e? No sticky!": "Дю-на вы-тер ко-гти о тря-пку, ви-дишь? Не ли-пкий!", // Trader-Dune
-    "Commendable, now let me inspect your wares, I'm quite curious what you have.": "Похвально. А теперь позволь осмотреть твой товар, мне весьма любопытно, что у тебя есть.", // Player-Milky
-    "Du-ne have many th-ing now! Ve-ry good!": "У Дю-ны те-перь мно-го шту-ка! Оч-ень хо-рошо!", // Trader-Dune
+    "Good day. I trust your stock is arranged properly today?": "Добрый день. Надеюсь, сегодня твой товар разложен по порядку?", // Player-Milky
+    "Mil-ky! So-ft Mil-ky co-me!": "Мил-ки! Мя-гкий Мил-ки при-шёл!", // Trader-Dune
+    "Yes, quite, please do refrain from brushing your mandibles against my forearm.": "Да, именно. Только будь добр, не трись жвалами о моё предплечье.", // Player-Milky
+    "Du-ne wi-pe cla-ws! No sti-cky!": "Дю-на вы-тер ко-гти! Не ли-пнут!", // Trader-Dune
+    "Commendable. Now let me inspect what you have gathered.": "Похвально. А теперь позволь взглянуть на то, что ты собрал.", // Player-Milky
+    "Du-ne have ma-ny th-ing!": "У Дю-ны мно-го шту-ка!", // Trader-Dune
     // [dialogue.milky_meets_dune_barter]
     "Huh... these items are quite impressive, you handled them with surprising finesse.": "Хм... эти вещи весьма впечатляют. Ты обращался с ними на удивление бережно.", // Player-Milky
-    "*proud chittering* Du-ne ca-rry in po-uch, ve-ry gentle, no dr-op!": "*гордо стрекочет* Дю-на не-сти в су-мке, оч-ень ак-куратно, не ро-нять!", // Trader-Dune
-    "In a clean pouch-- I assume.": "В чистой сумке... полагаю.", // Player-Milky
-    "Du-ne st-ore in clean po-uch, yes! Du-ne no want mu-d on shi-ny!": "Дю-на хра-нить в чи-стой су-мке, да! Дю-на не хо-теть гря-зь на бле-стяшках!", // Trader-Dune
-    "A rare flash of practical wisdom, here is your payment.": "Редкая вспышка практической мудрости. Вот твоя оплата.", // Player-Milky
+    "*chitter* In po-uch! No dr-op!": "*стрекочет* В су-мке! Дю-на не ро-нять!", // Trader-Dune
+    "In a clean pouch-- I assume.": "В чистой сумке... я надеюсь?", // Player-Milky
+    "Cl-ean po-uch! No mu-d on shi-ny!": "Чи-стая су-мка! На бле-стяшках гря-зи нет!", // Trader-Dune
+    "A rare flash of practical wisdom, here is your payment.": "Редкий для здешних мест пример благоразумия. Вот твоя плата.", // Player-Milky
     // [dialogue.milky_meets_dune_pet]
-    "Mil-ky let Du-ne to-uch tail fu-r? Ju-st on-e tiny fe-el?": "Мил-ки да-ть Дюне по-трогать шерсть на хво-сте..? То-лько чу-ть-чуть..?", // Trader-Dune
-    "Absolutely not, my grooming regimen requires considerable effort to maintain in this filthy cave!": "Ни в коем случае! Ухаживать за шерстью в этой грязной пещере стоит мне немалых усилий!", // Player-Milky
-    "*whimpering* Du-ne ju-st want to kn-ow ho-w soft fe-els...": "*скулит* Дю-на то-лько хо-теть уз-нать, какой мя-гкий...", // Trader-Dune
-    "Oh-- good grief, do not emit that mournful chitter, one gentle touch on the shoulder, no claws.": "Ох... боже правый, не издавай этот скорбный стрёкот. Одно осторожное касание к плечу. Без когтей.", // Player-Milky
-    "*gently touches fur* O-oh-- so-ft-- li-ke wa-rm cl-oud... Du-ne so hap-py!": "*осторожно трогает шерсть* О-о... мя-гко... как тёп-лое об-лако... Дю-на та-кой сча-стливый!", // Trader-Dune
-    "That is quite enough sentimental indulgence for the day... let's just continue.": "На сегодня сентиментальных поблажек вполне достаточно... давай продолжим.", // Player-Milky
+    "Tou-ch Mil-ky ta-il? Ju-st on-ce?": "Мо-жно по-трогать хвост Мил-ки..? О-дин раз..?", // Trader-Dune
+    "Absolutely not. My fur requires meticulous upkeep in this pit.": "Категорически нет. В этой дыре мне и без того нелегко содержать шерсть в порядке.", // Player-Milky
+    "Du-ne on-ly wa-nt fe-el so-ft...": "Дю-на то-лько хо-теть уз-нать, какой мя-гкий...", // Trader-Dune
+    "Good grief, cease that chittering. One touch on the shoulder.": "Боже правый, перестань стрекотать. Ладно, можешь потрогать плечо. Один раз.", // Player-Milky
+    "O-oh... so-ft! Du-ne hap-py!": "О-о... мя-гко! Дю-на сча-стливый!", // Trader-Dune
+    "That is enough sentimental indulgence. Let us proceed.": "Довольно сантиментов. Продолжим.", // Player-Milky
     // [dialogue.milky_meets_dune_fright]
-    "*shivering in corner* Co-ld-- sh-ell feel he-avy...": "*дрожит в углу* Хо-лодно... па-нцирь тя-жёлый...", // Trader-Dune
-    "You're shivering...? Is the heater not functioning properly?": "Ты дрожишь...? Обогреватель неисправен?", // Player-Milky
-    "Du-ne he-ater light flicker and di-e, no warmth le-ft...": "Об-огреватель Дю-ны мо-ргать и ту-хнуть... те-пла не-т...", // Trader-Dune
-    "Step away from the wall panel, the circuit breaker has merely tripped from humidity.": "Отойди от настенной панели. Автомат просто выбило из-за влажности.", // Player-Milky
-    "There, it is glowing again, step closer to the warm air vent.": "Вот, снова светится. Подойди ближе к тёплому воздуху из вентиляции.", // Trader-Dune
-    "*happy clicking* Wa-rm-- Mil-ky fix he-ater, make su-n in pod!": "*радостно щёлкает* Тёп-ло... Мил-ки по-чинить об-огреватель, сде-лать со-лнце в ка-псуле!", // Player-Milky
+    "Co-ld... sh-ell feel he-avy...": "Хо-лодно... па-нцирь тя-жёлый...", // Trader-Dune
+    "Are you shivering? Did the console light go out?": "Ты дрожишь? На консоли погас свет?", // Player-Milky
+    "Li-ght fli-cker... po-d co-ld...": "Свет ми-гает... в Ка-псуле хо-лодно...", // Trader-Dune
+    "Step aside. Humidity merely shorted the console switch.": "Отойди. От сырости просто замкнуло выключатель на консоли.", // Player-Milky
+    "There, the screen is back on. Stay out of the draft.": "Вот, экран снова работает. Не сиди на сквозняке.", // Player-Milky
+    "Li-ght ba-ck! Mil-ky fi-x po-d!": "Свет вер-нулся! Мил-ки по-чинил Ка-псулу!", // Player-Milky
     // [dialogue.milky_meets_dune_snap]
     "*hissing* Sharp! Du-ne sharp tod-ay!": "*шипит* Ко-лючий! Дю-на се-годня ко-лючий!!", // Trader-Dune
-    "Cease that immediately, I am not prey, nor am I threatening your territory!": "Немедленно прекрати! Я не добыча и на твою территорию не посягаю!", // Player-Milky
-    "No lo-ud sh-outing! Mil-ky words bu-zz in Du-ne head li-ke biting pa-in!": "Не кри-чать гро-мко! Сло-ва Мил-ки жу-жжат в го-лове Дю-ны, как ку-сачая бо-ль!", // Trader-Dune
-    "Very well-- I shall lower my vocal volume to a whisper, see?": "Хорошо... я понижу голос до шёпота, видишь?", // Player-Milky
-    "*slowly retracting* Wh-isper be-tter-- wh-at Mil-ky wants?": "*медленно отходит* Шё-пот лу-чше... что Мил-ки хо-чет..?", // Trader-Dune
-    "...Well let's see what you have.": "...Что ж, посмотрим, что у тебя есть.", // Player-Milky
+    "Cease that immediately! I am not threatening your territory!": "Немедленно прекрати! Я не посягаю на твою территорию!", // Player-Milky
+    "No lo-ud! Hu-rt Du-ne he-ad!": "Не кри-чать! У Дю-ны го-лова бо-лит!", // Trader-Dune
+    "Very well-- I shall lower my vocal volume to a whisper, see?": "Хорошо... Я буду говорить шёпотом. Вот так, слышишь?", // Player-Milky
+    "Whi-sper be-tter... wh-at wa-nt?": "Шё-пот лу-чше... что Мил-ки хо-чет..?", // Trader-Dune
+    "...Very well. Show me your wares.": "...Что ж. Покажи свой товар.", // Player-Milky
     // [dialogue.dune_meets_expie]
-    "Du-ne br-ing cl-ean sh-iny th-ing, Ex-pie wa-nt?": "Дю-на при-нёс чи-стую бле-стяшку... Эк-спи хоч-ет..?", // Player-Dune
-    "Watch where you set that down, kid, almost knocked over my water flask.": "Смотри, куда ставишь, малой. Чуть флягу с водой мне не опрокинул.", // Trader-Expie
-    "*whimpers* Du-ne so-rry-- wa-nted to show sh-iny!": "*скулит* Дю-не жаль... хо-тел по-казать бле-стяшку!", // Player-Dune
-    "Relax, nothing spilled, let me see what you found, it looks pretty intact.": "Да расслабься, ничего не пролилось. Дай глянуть, что нашёл... Вроде целое.", // Trader-Expie
+    "Du-ne bri-ng shi-ny! Ex-pie wa-nt?": "Дю-на при-нёс бле-стяшку! Эк-спи хоч-ет..?", // Player-Dune
+    "Watch it, kid, nearly knocked over my bottle.": "Осторожнее, малой! Чуть бутылку мне не опрокинул.", // Trader-Expie
+    "Du-ne sor-ry... sh-ow shi-ny!": "Про-сти... Дю-на хо-тел по-казать бле-стяшку!", // Player-Dune
+    "Relax, nothing spilled. Let me see what you found.": "Да расслабься, ничего не пролилось. Дай глянуть, что нашёл.", // Trader-Expie
     "Ca-n tr-ade for fo-od?": "Мо-жно по-менять на е-ду..?", // Player-Dune
     "Yeah, can spare something for it, have a look.": "Ага, могу кое-что за это дать. Смотри.", // Trader-Expie
     // [dialogue.dune_meets_expie_food]
-    "Du-ne smell warm fo-od in Ex-pie po-d!": "Дю-на чу-ять тёп-лую е-ду в ка-псуле Эк-спи!", // Player-Dune
-    "AH!-- Jeez, you scared me there... Uh... Yeah I found some pemmican in a crate earlier.": "АХ!... Блин, напугал... Эм... Ну да, я недавно в ящике пеммикан нашёл.", // Trader-Expie
-    "Du-ne trade th-ree sh-iny co-in for some!": "Дю-на да-ть три бле-стяшки за ку-сок!", // Player-Dune
-    "Three's... well... Alright I guess, you can have a bite.": "Три... ну... Ладно, наверное. Можешь откусить.", // Trader-Expie
-    "*chittering happily* Ex-pie so go-od friend!": "*радостно стрекочет* Эк-спи та-кой хо-роший др-уг!", // Player-Dune
-    "Yeah, just don't go tell anyone, alright kiddo?.": "Ага, только никому не рассказывай, договорились, малыш?", // Trader-Expie
+    "Du-ne sme-ll foo-d in po-d!": "Дю-на чу-ять е-ду в Ка-псуле!", // Player-Dune
+    "Jeez, you scared me! Found some pemmican earlier, yeah.": "Господи, ну и напугал ты меня! Да, я тут недавно пеммикан нашёл.", // Trader-Expie
+    "Tra-de thr-ee scr-ap for foo-d!": "Дю-на да-ть три бле-стяшки за е-ду!", // Player-Dune
+    "Three's... well... Alright I guess, you can have a bite.": "Три... Ну... Ладно уж, откуси немного.", // Trader-Expie
+    "*chitter* Ex-pie go-od fri-end!": "*стрекочет* Эк-спи та-кой хо-роший др-уг!", // Player-Dune
+    "Yeah, just don't tell anyone, alright kiddo?": "Ага, только никому не рассказывай, договорились, малыш?", // Trader-Expie
     // [dialogue.dune_meets_expie_hurt]
-    "*shivering* Ex-pie... Du-ne so co-ld... ev-ery-thing hu-rts...": "*дрожит* Эк-спи... Дю-не так хо-лодно... всё бо-лит...", // Player-Dune
+    "Ex-pie... Du-ne co-ld... hu-rt...": "Эк-спи... Дю-не так хо-лодно... всё бо-лит...", // Player-Dune
     "Hey... sit down before you drop on the floor.": "Эй... сядь, пока не свалился.", // Trader-Expie
-    "Da-rk tu-nnels... ne-ver wa-rm...": "Тё-мные тун-нели... ни-когда не тёп-ло...", // Player-Dune
-    "I know. Move over near the vent pipe. Just breathe a minute.": "Знаю. Двигайся к трубе вентиляции. Просто подыши минутку.", // Trader-Expie
-    "Du-ne tr-y... Ex-pie no ki-ck Du-ne out?": "Дю-на по-пробует... Эк-спи не вы-гнать Дю-ну..?", // Player-Dune
+    "Da-rk tu-nnels... ne-ver wa-rm...": "В тун-нелях тем-но... всег-да хо-лодно...", // Player-Dune
+    "I know. Sit inside out of the draft. Just breathe a minute.": "Знаю. Сядь вот тут, внутри, где не дует. Отдышись немного.", // Trader-Expie
+    "Du-ne tr-y... no ki-ck out?": "Дю-на по-пробует... Эк-спи не вы-гнать Дю-ну..?", // Player-Dune
     "Not right now. Just rest a second, bug.": "Не сейчас. Отдохни немного, жучок.", // Trader-Expie
     // [dialogue.dune_meets_expie_grumpy]
-    "Wipe your feet on the floor, I can hear you sloshing from down the ledge!": "Вытри ноги! Я ещё с того уступа слышу, как ты хлюпаешь!", // Trader-Expie
-    "*huddles down* Du-ne sc-rape cla-ws! Se-e? Cl-ean now!": "*сжимается* Дю-на по-чистить ко-гти! Ви-дишь? Те-перь чи-сто!", // Player-Dune
-    "Barely. What do you want? Make it quick.": "Еле-еле. Чего тебе? Давай быстрее.", // Trader-Expie
-    "Bring co-in for Ex-pie... wa-nt trade...": "При-нёс бле-стяшки для Эк-спи... хоч-у ме-няться...", // Player-Dune
-    "Alright, let me see what you've got. Keep your hands where I can see them, I'm not trying to get bitten again.": "Ладно, показывай, что там у тебя. И руки держи на виду, не хочу чтобы меня ещё раз укусили.", // Trader-Expie
+    "Wipe your claws! I heard you sloshing out there!": "Вытри когти! Я отсюда слышал, как ты там хлюпал!", // Trader-Expie
+    "Du-ne sc-rape cla-ws! Cl-ean no-w!": "Дю-на от-скрёб гря-зь с ког-тей! Те-перь чи-сто!", // Player-Dune
+    "Barely. What do you want? Make it quick.": "Ну, почти. Чего тебе? Давай быстрее.", // Trader-Expie
+    "Bri-ng scr-ap for Ex-pie... tr-ade...": "При-нёс бле-стяшки для Эк-спи... хоч-у ме-няться...", // Player-Dune
+    "Alright, let's see it. Keep your teeth to yourself.": "Ладно, показывай. Только зубы при себе держи.", // Trader-Expie
     // [dialogue.dune_meets_expie_done]
-    "Du-ne have food no-w! Go fi-nd place to sle-ep!": "У Дю-ны те-перь есть е-да! Ид-ти ис-кать ме-сто по-спать!", // Player-Dune
-    "Watch your step out there for me, alright?.": "Смотри там под ноги, ладно?", // Trader-Expie
-    "Du-ne he-ar ro-cks fa-lling, Du-ne mo-ve fa-st!": "Дю-на слы-шать, ка-мни па-дать! Дю-на бе-жать бы-стро!", // Player-Dune
+    "Du-ne ha-ve foo-d! Go sle-ep!": "У Дю-ны есть е-да! Дю-на ид-ти спать!", // Player-Dune
+    "Watch your step out there for me, alright?": "Смотри там под лапы, ладно?", // Trader-Expie
+    "Ro-ck fa-ll, Du-ne mo-ve fa-st!": "Ка-мни па-дать — Дю-на бы-стро бе-жать!", // Player-Dune
     "Please just don't get... hurt out there, alright?": "Только, пожалуйста, не... не покалечься там, ладно?", // Trader-Expie
-    "*clicking happily* Du-ne smart! Bye Ex-pie!": "*радостно щёлкает* Дю-на ум-ный! По-ка, Эк-спи!", // Player-Dune
+    "Du-ne sm-art! Bye Ex-pie!": "Дю-на ум-ный! По-ка, Эк-спи!", // Player-Dune
     // [dialogue.dune_meets_milky]
     "Mil-ky sm-ell li-ke so-ap!": "Мил-ки па-хнет мы-лом!", // Player-Dune
-    "Step back, please. Two paces. Personal boundaries are essential here.": "Отойди, пожалуйста. На два шага. Личные границы здесь крайне важны.", // Trader-Milky
-    "Bu-t Mil-ky lo-ok so cl-ean! No mu-d at a-ll!": "Но Мил-ки та-кой чи-стый! Сов-сем нет гря-зи!", // Player-Dune
-    "Because I make an effort. Now, did you bring something to barter, or are you just staring?": "Потому что я прикладываю усилия. Итак, ты принёс что-то на обмен или просто пришёл поглазеть?", // Trader-Milky
-    "Du-ne br-ing to-kens! Wa-nt fo-od!": "Дю-на при-нёс бле-стяшки! Хоч-у е-ды!", // Player-Dune
+    "Step back, please. Two paces. Personal boundaries are essential here.": "Отойди, пожалуйста. На два шага. Личное пространство здесь особенно ценно.", // Trader-Milky
+    "Mil-ky so cl-ean! No mu-d!": "Мил-ки та-кой чи-стый! Сов-сем нет гря-зи!", // Player-Dune
+    "Because I maintain standards. Did you bring salvage, or not?": "Потому что я соблюдаю правила гигиены. Так ты принёс хлам или нет?", // Trader-Milky
+    "Du-ne bri-ng scr-ap! Wa-nt foo-d!": "Дю-на при-нёс бле-стяшки! Хоч-у е-ды!", // Player-Dune
     // [dialogue.dune_meets_milky_bigwords]
     "I am currently occupied with reorganizing my remaining stock.": "В данный момент я занят реорганизацией оставшихся запасов.", // Trader-Milky
-    "*tilts head* Reor-ganiz-ing? Wh-at that?": "*наклоняет голову* Ре-ор-гани-за-ция..? Что э-то?", // Player-Dune
-    "It means putting things in their proper place so I do not lose my mind.": "Это значит раскладывать вещи по местам, чтобы не сойти с ума.", // Trader-Milky
-    "Du-ne pu-t rocks in pile to-o! Big ro-ck, small ro-ck!": "Дю-на то-же скла-дывать ка-мни в ку-чку! Бо-льшой ка-мень, ма-ленький ка-мень!", // Player-Dune
+    "Re-or-gan-ize? Wh-at that?": "Ре-ор-га-ни-за-ция..? Что э-то..?", // Player-Dune
+    "Putting items in order so I retain my sanity.": "Это значит раскладывать вещи по местам, чтобы не сойти с ума.", // Trader-Milky
+    "Du-ne pi-le ro-cks! Big, sm-all!": "Дю-на ка-мни в ку-чку кла-сть! Бо-льшие, ма-ленькие!", // Player-Dune
     "...Fascinating. Truly, the pinnacle of local scholarship.": "...Увлекательно. Воистину вершина местной науки.", // Trader-Milky
     "Du-ne help!": "Дю-на по-мочь!", // Player-Dune
-    "Do not! I have a very precise order when I'm doing these things.": "Не надо! У меня в таких делах строго выверенный порядок.", // Trader-Milky
-    "But... Du-ne want he-lp! Mil-ky so bu-sy!": "Но... Дю-на хо-теть по-мочь! Мил-ки та-кой за-нятой!", // Player-Dune
-    "*sigh* Fine... You can help me move some of the heavier stuff, but only that.": "*вздыхает* Хорошо... Можешь помочь перетащить что-нибудь потяжелее. Но только это.", // Trader-Milky
-    "Yay! Du-ne help Mil-ky!": "Ура! Дю-на по-мочь Мил-ки!", // Player-Dune
+    "Do not! I have a very precise system here.": "Не надо! У меня здесь всё строго по системе.", // Trader-Milky
+    "Du-ne he-lp! Mil-ky bu-sy!": "Дю-на по-мочь! Мил-ки за-нят!", // Player-Dune
+    "*sigh* Fine. Move the heavy scrap, and nothing else.": "*вздыхает* Хорошо. Перенеси тяжёлые железки. Больше ничего не трогай.", // Trader-Milky
+    "Du-ne he-lp Mil-ky!": "Дю-на по-мочь Мил-ки!", // Player-Dune
     // [dialogue.dune_meets_milky_shine]
-    "The exchange is completed. Take your share and eat outside my pod if you must.": "Обмен завершён. Забирай свою долю и, если уж так надо, ешь за пределами моей капсулы.", // Trader-Milky
+    "Exchange complete. Take your portion and eat outside, please.": "Обмен завершён. Забирай свою долю и, пожалуйста, ешь снаружи.", // Trader-Milky
     "Very go-od, Du-ne like Mil-ky!": "Оч-ень хо-рошо! Дю-не нра-вится Мил-ки!", // Player-Dune
-    "Have you... ever tried to not swallow your food that fast?": "Ты... никогда не пробовал глотать еду не так быстро?", // Trader-Milky
-    "You might find it more satisfying if you chew it a bit.": "Возможно, если немного её пожевать, она насытит тебя лучше.", // Trader-Milky
+    "Have you... ever tried to not swallow your food that fast?": "Ты... когда-нибудь пробовал есть помедленнее?", // Trader-Milky
+    "You might find it more satisfying if you chew it a bit.": "Возможно, еда доставит тебе больше удовольствия, если ты её хоть немного пожуёшь.", // Trader-Milky
     "Du-ne chew! Du-ne al-ways che-w!": "Дю-на же-вать! Дю-на всег-да же-вать!", // Player-Dune
-    "Sure, sure, but you might find it more enjoyable if you take your time. Just a suggestion, of course.": "Разумеется, разумеется. Но если не торопиться, есть станет приятнее. Всего лишь предложение, конечно.", // Trader-Milky
+    "Digestion improves when you pace yourself. Merely a suggestion.": "Если есть не спеша, пища лучше усваивается. Всего лишь совет.", // Trader-Milky
     // [dialogue.dune_meets_milky_hiss]
-    "Do not bring that filthy sludge across my floor!": "Не таскай эту мерзкую жижу по моему полу!", // Trader-Milky
-    "*hissing* Tu-nnel is we-t! Du-ne ca-nnot fly!": "*шипит* Тун-нель мо-крый! Дю-на не уме-ть ле-тать!", // Player-Dune
-    "You can wipe your feet like a civilized creature instead of sloshing it around like a toad!": "Ты можешь вытереть лапы, как цивилизованное существо, а не шлёпать тут, как жаба!", // Trader-Milky
-    "Du-ne no to-ad! Du-ne ha-ve te-eth!": "Дю-на не жаба! У Дю-ны есть зу-бы!", // Player-Dune
-    "Alright! Cease the hissing this instant, let us keep our composure!": "Довольно! Сию же минуту прекрати шипеть, давай сохранять самообладание!", // Trader-Milky
-    "*low growl* Mil-ky st-op ye-lling th-en.": "*низко рычит* Тог-да Мил-ки пе-рестать ор-ать.", // Player-Dune
+    "Do not bring that filthy sludge across my floor!": "Не разводи у меня на полу это мерзкое болото!", // Trader-Milky
+    "*hiss* Tu-nnel we-t! Du-ne no fl-y!": "*шипит* В тун-неле мо-кро! Дю-на не уме-ть ле-тать!", // Player-Dune
+    "Wipe your feet properly instead of tracking muck everywhere!": "Вытри как следует лапы! Нечего шлёпать тут, как жаба, и разносить повсюду грязь!", // Trader-Milky
+    "Du-ne no to-ad! Du-ne ha-ve te-eth!": "Дю-на не жа-ба! У Дю-ны есть зу-бы!", // Player-Dune
+    "Alright! Cease the hissing this instant, let us keep our composure!": "Хорошо! Сию же минуту прекрати шипеть! Давай оба сохраним самообладание.", // Trader-Milky
+    "Mil-ky st-op ye-lling th-en.": "Тог-да Мил-ки пе-рестать кри-чать.", // Player-Dune
     "Good grief, this is insufferable.": "Боже правый, это невыносимо.", // Trader-Milky
     // [dialogue.dune_meets_milky_friend]
     "Mil-ky... are we fri-ends no-w?": "Мил-ки... мы те-перь др-узья..?", // Player-Dune
-    "We are trading partners maintaining a mutually acceptable understanding.": "Мы торговые партнёры, поддерживающие взаимоприемлемое понимание.", // Trader-Milky
-    "*blinks* ...Th-at so-unds li-ke fri-end.": "*моргает* ...Зву-чит как др-уг.", // Player-Dune
-    "...In a subterranean abyss, I suppose worse companions could be had.": "...Полагаю, в подземной бездне можно найти компанию и похуже.", // Trader-Milky
-    "*excited chitter* Mil-ky is Du-ne fri-end! Du-ne pr-otect!": "*взволнованно стрекочет* Мил-ки др-уг Дю-ны! Дю-на за-щищать!", // Player-Dune
+    "We are trading partners maintaining a mutually acceptable understanding.": "Мы торговые партнёры. И, полагаю, вполне устраиваем друг друга в этом качестве.", // Trader-Milky
+    "...Th-at so-unds li-ke fri-end.": "...По-хоже на дру-жбу.", // Player-Dune
+    "...In this subterranean pit, worse company could be found.": "...Что ж, в этой подземной дыре можно найти компанию и похуже.", // Trader-Milky
+    "*chitter* Mil-ky fri-end! Du-ne pr-otect!": "*стрекочет* Мил-ки др-уг Дю-ны! Дю-на за-щищать!", // Player-Dune
     "Heavens above... just do not track mud in next time.": "Силы небесные... только в следующий раз не тащи сюда грязь.", // Trader-Milky
-    "Du-ne promise Mil-ky! no mu-d in pod!": "Дю-на обе-щать Мил-ки! Ни-какой гря-зи в ка-псуле!", // Player-Dune
+    "Du-ne pro-mise! No mu-d!": "Дю-на обе-щать! Ни-какой гря-зи!", // Player-Dune
     // [dialogue.expie_psyche_damp]
     "This humidity is suffocating... argh...": "От этой сырости дышать нечем... агх...", // Expie
     "Not just the humidity, is it?": "Дело ведь не только в сырости, правда?", // Psyche
     "Wh... What? Wh... S-shut up...": "Ч... Что? Ч... З-заткнись...", // Expie
-    "It is a simple matter of your emotions, darling.": "Всё дело просто в твоих эмоциях, дорогуша.", // Psyche
+    "It is a simple matter of your emotions, darling.": "Всё дело в твоих чувствах, дорогой.", // Psyche
     "...I need to take a break.": "...Мне надо передохнуть.", // Expie
     // [dialogue.expie_narrator_irony]
-    "Nothing down here, nope... Damn.": "Ничего тут нет, не-а... Чёрт.", // Expie
-    "Behold the summit of evolution: throwing themselves and seeing if they can survive the fall. Truly a darwinian spectacle.": "Узрите вершину эволюции: прыгнуть вниз и проверить, переживёшь ли падение. Поистине дарвиновское зрелище.", // Narrator
-    "Darwinism... or adaptation...": "Дарвинизм... или адаптация...", // Psyche
+    "Nothing down here, nope... Damn.": "Нет... Ничего тут внизу нет... Чёрт.", // Expie
+    "Behold the summit of evolution: leaping into pits to test gravity. Truly darwinian.": "Полюбуйтесь на вершину эволюции. Прыгает в ямы, чтобы проверить, работает ли сила тяжести. Всё по Дарвину.", // Narrator
+    "Darwinism... or adaptation...": "Дарвинизм... или всё-таки адаптация?", // Psyche
     "...Huh?": "...А?", // Expie
-    "Just the wind... nothing else... I need to keep moving.": "Просто ветер... ничего больше... Надо идти дальше.", // Expie
+    "Just the wind... nothing else... I need to keep moving.": "Просто ветер... Только ветер... Надо идти дальше.", // Expie
     // [dialogue.expie_psyche_narrator_collapse]
     "Can't... breathe... my fucking lungs...": "Не могу... дышать... ёбаные лёгкие...", // Expie
-    "The organism buckles. The lungs seize. A pathetic failure of nervous equilibrium, on such a pitiful stage.": "Организм сдаёт. Лёгкие сводит спазмом. Жалкий срыв нервного равновесия на столь же жалкой сцене.", // Narrator
-    "Just fold down onto the cold stone, little one. It's so quiet down here, wouldn't you agree?": "Просто опустись на холодный камень, малыш. Здесь, внизу, так тихо, не находишь?", // Psyche
+    "The organism buckles, the lungs seize. A pitiful failure of equilibrium.": "Организм сдаёт, лёгкие сводит спазмом. Какая жалкая попытка сохранить равновесие.", // Narrator
+    "Fold onto the cold stone, little one. It is so quiet here.": "Приляг на холодный камень, малыш. Здесь так тихо.", // Psyche
     "No--": "Нет...", // Expie
-    "Not dying like this! Get up... get up, damn it!": "Я не умру! Только не так! Вставай... вставай, чёрт возьми!", // Expie
-    "Get out of my fucking head! Jeez...": "Вали из моей, блять, головы! Господи...", // Expie
+    "Not dying like this! Get up... get up, damn it!": "Нет уж, так я не сдохну! Вставай... Вставай, чёрт возьми!", // Expie
+    "Get out of my fucking head! Jeez...": "Да вылезьте вы, блять, из моей головы! Господи...", // Expie
     // [dialogue.milky_psyche_pride]
-    "This silt will not come off my fur. It's ground into the undercoat now. Wonderful.": "Этот ил не отходит от шерсти. Он уже въелся в подшёрсток. Чудесно.", // Milky
-    "It's not just on the fur, dear scholar. It's under your skin now.": "Он не только на шерсти, дорогой эрудит. Он уже у тебя под кожей.", // Psyche
-    "Silence! You are merely sensory fatigue playing tricks on my hearing, I will not tolerate such buffonery!": "Молчать! Ты лишь сенсорная усталость, что играет с моим слухом. Подобного шутовства я не потерплю!", // Milky
-    "Scrub until your fingers bleed, then. You still smell like gravel from the first layers.": "Тогда три, пока пальцы не закровоточат. От тебя всё равно пахнет щебнем с первых слоёв.", // Psyche
-    "I have my faculties. I will not lose my composure to your machinations.": "Мой рассудок при мне. Я не потеряю самообладания из-за твоих происков.", // Milky
+    "This silt is ground deep into my fur. Unacceptable.": "Этот ил намертво въелся в шерсть. Неприемлемо.", // Milky
+    "Not just on your fur, scholar. Under your skin.": "Не только в шерсть, умник. Он у тебя уже под кожей.", // Psyche
+    "Silence! Sensory fatigue, nothing more. I reject this buffoonery!": "Молчать! Это всего лишь сенсорное переутомление. Я не потерплю этого шутовства!", // Milky
+    "Scrub until your paws bleed. You still reek of gravel.": "Можешь хоть до крови лапы стереть. От тебя всё равно разит щебнем.", // Psyche
+    "I retain my faculties. Your machinations will not break me.": "Я в здравом уме. Тебе меня не сломить своими уловками.", // Milky
     "Have it your way.": "Как скажешь.", // Psyche
     // [dialogue.milky_narrator_folly]
-    "One must maintain dignity, even when walking through filth. Bleugh...": "Следует сохранять достоинство, даже шагая по грязи. Тьфу...", // Milky
-    "A scholar gliding smoothly in an underground grave. How dignified. Maybe a bit too much, though. The mud is a cruel adversary after all.": "Эрудит, плавно скользящий по подземной могиле. Как достойно. Хотя, пожалуй, скольжения многовато. Грязь, в конце концов, жестокий противник.", // Narrator
-    "He's mocking you, sweet thing. Why not just tear open and scream? ": "Он издевается над тобой, сладкий. Почему бы просто не сорваться и не закричать?", // Psyche
-    "The quiet here is suffocating... my own pulse is hammering in my temples.": "Здешняя тишина душит... собственный пульс стучит в висках.", // Milky
-    "Keep walking. Measured paces. Forward.": "Продолжай идти. Размеренный шаг. Вперёд.", // Milky
+    "One must preserve dignity, even when trudging through filth.": "Даже когда бредёшь по грязи, следует сохранять достоинство.", // Milky
+    "A scholar strutting in an underground grave. How dignified, until the mud wins.": "Эрудит гордо вышагивает по собственной подземной могиле. Сколько достоинства! Ровно до тех пор, пока грязь не возьмёт верх.", // Narrator
+    "He's mocking you, sweet thing. Why not just tear open and scream? ": "Он над тобой насмехается, милый. Так зачем сдерживаться? Кричи во всё горло!", // Psyche
+    "Suffocating quiet... my pulse is hammering in my temples.": "Эта тишина душит... В висках бешено стучит кровь.", // Milky
+    "Keep walking. Measured paces. Forward.": "Продолжай идти. Шаг ровный. Вперёд.", // Milky
     "How cute...": "Как мило...", // Psyche
     // [dialogue.milky_psyche_narrator_cracking]
-    "The air... the air is too thin here! I can barely sustain myself...": "Воздух... здесь слишком разреженный воздух! Я едва держусь...", // Milky
-    "Textbook acute panic. Note the trembling claws reaching for empty shadows, a display of the body's desperate attempt to maintain homeostasis. What a predictable creature.": "Хрестоматийная острая паника. Обратите внимание на дрожащие когти, тянущиеся к пустым теням: тело отчаянно пытается сохранить гомеостаз. Какое предсказуемое существо.", // Narrator
-    "Don't fight it, lovely. Just stop breathing. The darkness is so soft against your skin, is it not?": "Не сопротивляйся, солнышко. Просто перестань дышать. Темнота так нежно касается кожи, правда?", // Psyche
+    "The air... the air is too thin here! I can barely sustain myself...": "Воздух... Воздух здесь слишком разрежён! Я едва держусь на ногах...", // Milky
+    "Textbook acute panic: trembling claws, failing breath, and a predictable collapse.": "Классический приступ паники. Когти дрожат, дыхание сбивается... А дальше он рухнет. Как предсказуемо.", // Narrator
+    "Do not fight it, lovely. Just stop breathing. Rest in the dark.": "Не сопротивляйся, милый. Просто перестань дышать. Отдохни в темноте.", // Psyche
     "Stop--": "Прекрати...", // Milky
-    "Count four seconds... breathe in...": "Счёт до четырёх... вдох...", // Milky
+    "Count four seconds... breathe in...": "Считай до четырёх... Вдох...", // Milky
     "...out...": "...выдох...", // Milky
     // [dialogue.dune_psyche_shadows]
-    "*whimpers* To-o da-rk... Du-ne can't feel gr-ound...": "*скулит* Сли-шком тем-но... Дю-на не чу-вствовать зем-лю...", // Dune
-    "Close those big eyes, little bug. Just lay down and rest for me.": "Закрой свои большие глазки, жучок. Просто приляг и отдохни. Ради меня.", // Psyche
-    "Wh-o in Du-ne head?! Ba-d voice! Go, go aw-ay!": "Кто в го-лове Дю-ны?! Пло-хой го-лос! Уй-ди, уй-ди!!", // Dune
+    "To-o da-rk... no fe-el gr-ound...": "Сли-шком тем-но... Дю-на не чу-вствовать зем-лю...", // Dune
+    "Close those wide eyes, little bug. Lie down and rest.": "Закрой свои большие глазки, жучок. Ложись и отдохни.", // Psyche
+    "Wh-o in he-ad?! Go aw-ay!": "Кто у Дю-ны в го-лове?! Уй-ди!", // Dune
     "I'm the only one who cares about you down here.": "Здесь, внизу, только мне есть до тебя дело.", // Psyche
-    "No sle-ep in da-rk! Du-ne walk to warm pl-ace!": "Не спать в тем-ноте! Дю-на ид-ти в тёп-лое ме-сто!", // Dune
+    "No sle-ep! Fi-nd wa-rm pl-ace!": "Не спать! Най-ти тёп-лое ме-сто!", // Dune
     // [dialogue.dune_narrator_creature]
-    "Ro-ck taste like sa-lt. Wa-ter drip on nose.": "Ка-мень со-лёный. Во-да ка-пать на нос.", // Dune
-    "A creature of pure instinct, licking minerals off damp limestone to pass the time. I'd say it's a shame it has no higher faculties, but it does not seem to care.": "Существо чистого инстинкта: от скуки слизывает минералы с сырого известняка. Можно было бы посетовать на отсутствие у него высших когнитивных функций, но его это, похоже, ничуть не волнует.", // Narrator
-    "Poor hungry beast. Nobody to stroke those sharp mandibles but me.": "Бедная голодная зверушка. Некому погладить эти острые жвалы, кроме меня.", // Psyche
-    "*antennae twitching* Ai-r mo-ving... so-me-thing cr-awling in tunnel?": "*усики подёргиваются* Воз-дух дви-гаеца... что-то пол-зёт в тун-неле..?", // Dune
-    "Du-ne watch... Du-ne rea-dy to sp-rint.": "Дю-на смо-треть... Дю-на го-тов бе-жать.", // Dune
+    "Ro-ck sa-lt. Wa-ter on no-se.": "Ка-мень со-лёный. На но-су во-да.", // Dune
+    "Pure instinct, licking damp limestone for salt. No higher thought, and zero shame.": "Чистый инстинкт. Лижет сырой известняк ради соли. Ни проблеска мысли, ни капли стыда.", // Narrator
+    "Poor hungry beast. Nobody to stroke those sharp mandibles but me.": "Бедный голодный зверёк. Кто ещё, кроме меня, погладит твои острые жвалы?", // Psyche
+    "An-ten-nae twi-tch... wh-at cr-awl?": "У-сики дёр-гаются... Что пол-зёт..?", // Dune
+    "Du-ne watch... Du-ne rea-dy to sp-rint.": "Дю-на сле-дить... Дю-на го-тов рва-нуть.", // Dune
     // [dialogue.dune_psyche_narrator_terror]
-    "*chitters violently* Tu-nnels gr-oaning! Ea-rths sh-aking!": "*бешено стрекочет* Тун-нели сто-нут! Зем-ля тря-сётся!!", // Dune
-    "Sensory overload in the primitive ganglion. Watch the frantic scurrying begin, hope you have a your popcorn ready, this is going to be a show.": "Сенсорная перегрузка примитивного ганглия. Смотрите, сейчас начнутся лихорадочные метания. Надеюсь, попкорн у вас наготове: шоу будет что надо.", // Narrator
-    "Tear at the rocks, little bug! Snap your claws until they splinter!": "Рви камни, жучок! Щёлкай когтями, пока не расколются!", // Psyche
-    "*screeching then hisses* Du-ne b-ite da-rk! Du-ne still he-re!": "*визжит, потом шипит* Дю-на ку-сать тем-ноту! Дю-на ещё тут!!" // Dune
+    "*chitter* Tu-nnel gro-an! Flo-or sh-ake!": "*стрекочет* Тун-нель сто-нет! Пол тря-сётся!", // Dune
+    "Sensory overload in the primitive brain. Watch the frantic scurrying begin.": "Примитивный мозг не справляется с потоком ощущений. Смотрите, сейчас начнёт метаться.", // Narrator
+    "Tear at the rocks, little bug! Snap your claws until they splinter!": "Скреби камни, жучок! Скреби, пока когти не расколются!", // Psyche
+    "*hiss* Du-ne bi-te da-rk! St-ill he-re!": "*шипит* Дю-на ку-сать тем-ноту! Дю-на ещё тут!!" // Dune
   },
   "hooks": [
     {
-      "method": "CasualtyPsychology.Dialogue.CaspsyRunner:SetTalkerInstant",
+      "method": "CasualtyPsychology.Dialogue.DialogueRunner:SetTalkerInstant",
       "args": [
         "text"
       ]
@@ -5008,11 +5007,11 @@
             "Оружие пусто! Мне нужен выход, немедленно!"
           ],
           "psychology_weapon_empty_rage": [
-            "Холостой?! Именно в этот самый момент?!",
+            "Пусто?! Именно сейчас?!",
             "Пустой магазин! Бесполезный кусок хлама!",
             "Подавай, будь ты проклят! Боеприпасы кончились?!",
             "Тц! Небрежное обращение с боезапасом! Пусто!",
-            "Проклятый пустой патронник! Ах ты ж!- Агх!"
+            "Проклятый пустой патронник! Кусок ты... Ааргх!"
           ],
           "psychology_weapon_dryfire_calm": [
             "Патронник пуст. Магазин отработал.",
@@ -8479,7 +8478,72 @@
         "psychology_neuro_def_occiput": "Размытый текст, ошибки при чтении",
         "psychology_neuro_def_crown": "Непослушные лапы, странная боль",
         "psychology_neuro_bias_hardened": "Притуплённая чувствительность к боли от стресса",
-        "psychology_neuro_bias_sensitized": "Повышенная чувствительность к боли"
+        "psychology_neuro_bias_sensitized": "Повышенная чувствительность к боли",
+        "psychology_menu_sec_balancing": "Сложность и баланс",
+        "psychology_menu_opt_preset": "Уровень сложности",
+        "psychology_menu_opt_preset_desc": "Позволяет быстро настроить перепады настроения, накопление психологических травм, скорость восстановления и частоту приступов паники.",
+        "psychology_menu_preset_relaxed": "ЛЁГКИЙ",
+        "psychology_menu_preset_standard": "ОБЫЧНЫЙ",
+        "psychology_menu_preset_harsh": "СУРОВЫЙ",
+        "psychology_menu_preset_custom": "СВОЙ",
+        "psychology_menu_opt_mood_swing": "Сила перепадов настроения",
+        "psychology_menu_opt_mood_swing_desc": "Определяет, насколько сильно ранения, темнота и неудачи портят настроение и повышают уровень стресса.",
+        "psychology_menu_opt_global_decay": "Восстановление психики",
+        "psychology_menu_opt_global_decay_desc": "Настраивает скорость, с которой настроение, уровень стресса и чувство контроля над ситуацией возвращаются к норме.",
+        "psychology_menu_opt_trauma_gain": "Накопление психологических травм",
+        "psychology_menu_opt_trauma_gain_desc": "Изменяет множитель психологического урона от ранений, попадания в ловушки и пережитых ужасов.",
+        "psychology_menu_opt_trauma_decay": "Восстановление после психологических травм",
+        "psychology_menu_opt_trauma_decay_desc": "Настраивает скорость, с которой ослабевают последствия психологических травм во время отдыха или пребывания в безопасности.",
+        "psychology_menu_opt_condition_decay": "Скорость избавления от расстройств",
+        "psychology_menu_opt_condition_decay_desc": "Определяет, насколько быстро проходят депрессия, паранойя и другие расстройства после стабилизации психического состояния.",
+        "psychology_menu_opt_panic_rate": "Частота приступов паники",
+        "psychology_menu_opt_panic_rate_desc": "Изменяет вероятность возникновения приступов паники как самопроизвольно, так и при получении ранений. Значение 0 отключает приступы паники.",
+        "psychology_menu_opt_panic_cooldown": "Передышка между приступами паники",
+        "psychology_menu_opt_panic_cooldown_desc": "Настраивает длительность передышки после окончания приступа паники. Чем выше значение, тем реже случаются повторные приступы.",
+        "psychology_menu_opt_analgesia_dur": "Длительность обезболивания при шоке",
+        "psychology_menu_opt_analgesia_dur_desc": "Определяет, как долго адреналин притупляет боль после тяжёлых травм или потери конечности.",
+        "psychology_menu_opt_meal_monotony": "Штраф за однообразное питание",
+        "psychology_menu_opt_meal_monotony_desc": "Определяет, насколько сильно портится настроение, если постоянно есть одну и ту же пищу. Значение 0 отключает штраф.",
+        "psychology_menu_sec_species": "Настройки видов",
+        "psychology_menu_opt_species_diff": "Видовые различия",
+        "psychology_menu_opt_species_diff_desc": "Включает индивидуальные особенности психики Экспи, Милки и Дюны. При отключении для всех видов используются одинаковые базовые показатели.",
+        "psychology_menu_opt_expie_distress": "Множитель потрясений Экспи",
+        "psychology_menu_opt_expie_distress_desc": "Настраивает силу эмоциональных потрясений и степень психологических травм у Экспи (SAW-01), а также у видов из модов без собственных настроек.",
+        "psychology_menu_opt_milky_distress": "Множитель потрясений Милки",
+        "psychology_menu_opt_milky_distress_desc": "Настраивает силу эмоциональных потрясений и степень психологических травм у Милки (SAW-03).",
+        "psychology_menu_opt_dune_distress": "Множитель потрясений Дюны",
+        "psychology_menu_opt_dune_distress_desc": "Настраивает силу эмоциональных потрясений и степень психологических травм у Дюны (SAW-12).",
+        "psychology_menu_opt_dune_corpse_immune": "Безразличие Дюны к трупам",
+        "psychology_menu_opt_dune_corpse_immune_desc": "Определяет, будет ли Дюна невосприимчив к психологическим травмам от нахождения рядом с трупами и их расчленения.",
+        "psychology_menu_opt_nightmares": "Кошмары",
+        "psychology_menu_opt_nightmares_desc": "Включает беспокойный сон и кошмары при высоком уровне психологической травмы.",
+        "psychology_menu_opt_sleep_paralysis": "Сонный паралич",
+        "psychology_menu_opt_sleep_paralysis_desc": "Включает временный паралич и галлюцинации при пробуждении после кошмара.",
+        "psychology_menu_opt_pain_storm": "Приступ боли",
+        "psychology_menu_opt_pain_storm_desc": "Включает резкое ухудшение настроения и усиление эмоционального потрясения, когда адреналин перестаёт притуплять боль.",
+        "psychology_menu_opt_trader_haggle": "Влияние настроения на торг",
+        "psychology_menu_opt_trader_haggle_desc": "Позволяет психическому состоянию влиять на реплики торговца и его готовность торговаться.",
+        "psychology_menu_sec_debug": "Отладка",
+        "psychology_menu_opt_verbose_log": "Подробный журнал отладки",
+        "psychology_menu_opt_verbose_log_desc": "Включает запись подробной отладочной информации в папку BepInEx/CasualtyPsychology_Logs/. Полезно при составлении отчётов об ошибках.",
+        "psychology_menu_opt_prewarn_psyche": "Комментарий Психеи при запуске",
+        "psychology_menu_opt_prewarn_psyche_desc": "Включает реплику Психеи на экране с предупреждением о содержании игры при запуске.",
+        "psychology_prewarn_psyche_1": "Ах, так на этот раз за ниточки дёргаешь ты. Постарайся обращаться с ним побережнее.",
+        "psychology_prewarn_psyche_2": "Насилие, самоповреждение, всевозможные страдания... Как лаконично они описали ту половину, что погромче. А той, что потише, занимаюсь я.",
+        "psychology_prewarn_psyche_3": "Какая осмотрительность, дорогой. И это ещё на пороге. Посмотрим, надолго ли хватит твоего терпения, когда сгустится тьма.",
+        "psychology_prewarn_psyche_4": "Можешь латать его шкуру сколько угодно. С тем, что поселится у него в голове, справиться куда труднее.",
+        "psychology_prewarn_psyche_5": "Ну же, отправляй его вниз. А всё, что ты оставишь без внимания, я с удовольствием сберегу для тебя в тепле.",
+        "psychology_prewarn_psyche_6": "Смотри, не доведи его до предела. Хрупкий сосуд разбивается в одно мгновение. А израненный разум ещё долго даёт о себе знать.",
+        "psychology_prewarn_psyche_7": "Как любезно с твоей стороны прочесть предупреждение. Обычно руки по ту сторону стекла куда больше торопятся.",
+        "psychology_prewarn_psyche_8": "Он редко замечает, кто направляет его шаги. Зато стоит ему остановиться, как он сразу чувствует, где болит. Постарайся не слишком облегчать мне работу.",
+        "psychology_prewarn_psyche_9": "В основном это предупреждение для тех, у кого слабый желудок. А вот о совести почему-то никто не думает.",
+        "psychology_prewarn_psyche_10": "Не переживай из-за крови, дорогой. Она отстирывается. А всё остальное остаётся с тобой.",
+        "psychology_prewarn_psyche_11": "Ты, конечно же, пропустишь это предупреждение. Все так делают. До тех пор, пока тишина не начнёт отзываться эхом.",
+        "psychology_prewarn_psyche_12": "Можешь пока постоять у двери, не спеши. Когда мы начнём, я терпеть не могу, чтобы меня торопили.",
+        "psychology_prewarn_psyche_13": "Какой аккуратный списочек ужасов. Только вот забыли про те, что заговаривают, лишь когда гаснет свет.",
+        "psychology_prewarn_psyche_14": "Если зрелище станет слишком неприятным, ты всегда можешь позволить себе отвести взгляд. Он такой роскоши лишён.",
+        "psychology_prewarn_psyche_15": "Пожалуй, каждая твоя перевязка - проявление милосердия. Жаль только, что на мысль шину не наложишь.",
+        "psychology_prewarn_psyche_16": "Ах, новая пара рук. Посмотрим, чего в тебе больше - осторожности или любопытства."
       }
     }
   }
