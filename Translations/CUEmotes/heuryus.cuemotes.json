@@ -70,7 +70,8 @@
       "cuemotes_wheel_offer": "(предложить)", // (offer)
       "cuemotes_wheel_page": "страница {0}/{1} - колёсико мыши", // page {0}/{1} - mouse wheel
       "cuemotes_wheel_stop": "(остановить)", // (stop)
-      "cuemotes_wheel_title": "Эмоции" // Emotes
+      "cuemotes_wheel_title": "Эмоции", // Emotes
+      "cuemotes_part_tail": "хвост" // tail
     }
   },
   "alert": {
@@ -85,11 +86,12 @@
     "Head pat": "Погладить",
     "Dance": "Танцевать",
     "Shake off": "Отряхнуться",
-    "Groove": "Качаться в такт",
+    "Groove": "Ловить ритм",
     "Shrug": "Пожать плечами",
     "Thumbs up": "Палец вверх",
     "Wave": "Помахать",
     "High five": "Дать пять",
+    "Tail wag": "Вилять хвостом",
     // Реплики с эмоций
     // Обнимашки
     "I needed that.": "Мне это было нужно.",
@@ -105,7 +107,7 @@
     "Hello there.": "Хэй там! Привет!",
     // Дай пять
     "Nice!": "Здорово!",
-    "Yeah!": "Да!"  
+    "Yeah!": "Да!"
   },
   "hooks": [
     {
