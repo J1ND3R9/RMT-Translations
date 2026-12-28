@@ -28,7 +28,7 @@
     "Got any clean cloth? My knees are raw from crawling.": "Чистая тряпка найдётся? Я пока ползал, все колени в кровь стёр.", // Player-Expie
     // [dialogue.expie_meets_expie_depressed]
     "Don't track that black mud over the floor, please.": "Не разноси по полу эту чёрную грязь, пожалуйста.", // Trader-Expie
-    "Pod smells like old sweat and damp iron, same as out there.": "В Капсуле воняет застарелым потом и сырым железом. Прямо как снаружи.", // Player-Expie
+    "Pod smells like old sweat and damp iron, same as out there.": "В капсуле воняет застарелым потом и сырым железом. Прямо как снаружи.", // Player-Expie
     "Nobody is sweeping up after us down here. What's the difference.": "А хотя... Кто тут за нами подметать будет? Какая разница...", // Trader-Expie
     "Guess that makes two of us just rotting in the dark.": "Выходит, так и гниём тут вдвоём в темноте.", // Player-Expie
     "Drop your scrap on the floor or don't, whatever. Make it quick.": "Кидай свой хлам на пол... Или не кидай, мне плевать. Только побыстрее.", // Trader-Expie
@@ -36,17 +36,17 @@
     "Scrap checks out, barely.": "Ладно, хлам сойдёт... Хотя еле-еле.", // Trader-Expie
     "One piece's dented from a fall, should still count.": "Я когда навернулся, одну железку помял. Ты её тоже засчитай.", // Player-Expie
     "Good enough for this ditch. Take your stuff and go.": "Для этой дыры и так сойдёт. Забирай своё и иди.", // Trader-Expie
-    "Try not to freeze if the pod power cuts out.": "Смотри не замёрзни, если в Капсуле электричество вырубится.", // Player-Expie
+    "Try not to freeze if the pod power cuts out.": "Смотри не замёрзни, если в капсуле электричество вырубится.", // Player-Expie
     "Try not to trip on any rocks on the way out.": "А ты постарайся не споткнуться о камни на выходе.", // Trader-Expie
     // [dialogue.expie_meets_expie_freeze]
     "Ugh, my damn hands are freezing up again...": "Уугх, грёбаные лапы опять коченеют...", // Player-Expie
-    "Pod's barely warmer than the caves, can't squeeze any heat outta it.": "В Капсуле едва теплее, чем в пещерах. Больше тепла из неё не выжмешь.", // Trader-Expie
+    "Pod's barely warmer than the caves, can't squeeze any heat outta it.": "В капсуле едва теплее, чем в пещерах. Больше тепла из неё не выжмешь.", // Trader-Expie
     "Just sit here till the lights die out then, whatever.": "Ну и будем тут сидеть, пока свет не погаснет. Плевать.", // Player-Expie
     "Stop pacing by the entrance, you're letting all the cold air in.": "Хватит у входа туда-сюда ходить! Весь холод сюда напустишь.", // Trader-Expie
     "Tch-- fine.": "Тц... ладно.", // Player-Expie
     // [dialogue.expie_meets_expie_rattle]
     "Shh-- hold still a second.": "Тсс... замри на секунду.", // Trader-Expie
-    "...Just the pod metal creaking under the rock.": "...Да это просто обшивка Капсулы под тяжестью камней скрипит.", // Player-Expie
+    "...Just the pod metal creaking under the rock.": "...Да это просто обшивка капсулы под тяжестью камней скрипит.", // Player-Expie
     "Thought something was scratching against the pod wall.": "Мне показалось, что-то скребётся по обшивке снаружи.", // Trader-Expie
     "If something was out there, we'd hear the glass rattle.": "Если бы там что-то было, мы бы услышали, как стекло дребезжит.", // Player-Expie
     "Fair point, what scrap did you bring in?": "Тоже верно. Ну, какой хлам притащил?", // Trader-Expie
@@ -58,19 +58,19 @@
     "My stock remains immaculate, despite the wretched humidity in this spot.": "Весь мой товар в безупречном состоянии, несмотря на здешнюю отвратительную сырость.", // Trader-Milky
     // [dialogue.milky_meets_milky_ledger]
     "Ah, a survivor with an acceptable grasp of transactional etiquette.": "А, наконец-то выживший, знакомый хотя бы с основами торгового этикета.", // Trader-Milky
-    "Your pod screen is buzzing off-pitch. It drills straight into my temples.": "Экран твоей Капсулы гудит на какой-то странной ноте. От этого звука у меня виски раскалываются.", // Player-Milky
+    "Your pod screen is buzzing off-pitch. It drills straight into my temples.": "Экран твоей капсулы гудит на какой-то странной ноте. От этого звука у меня виски раскалываются.", // Player-Milky
     "The display circuitry is failing. There is nothing I can do.": "Электроника дисплея выходит из строя. Я здесь бессилен.", // Trader-Milky
     "Let us conclude our business before that hum ruins our focus.": "Давай завершим сделку, пока из-за этого гула мы оба не потеряли нить разговора.", // Player-Milky
     "Agreed, precision requires a steady hand.": "Согласен. Точность требует твёрдой лапы.", // Trader-Milky
     // [dialogue.milky_meets_milky_tremor]
     "Cease pacing across the metal! That scraping grates on my nerves!": "Прекрати расхаживать по металлическому полу! Этот скрежет действует мне на нервы!", // Trader-Milky
     "Perhaps if this vent worked, one would not choke on stale air.": "Возможно, будь вентиляция исправна, я мог бы спокойно стоять на месте и не задыхаться от спёртого воздуха.", // Player-Milky
-    "Stand outside then, instead of projecting your discomfort onto my pod.": "Тогда постой снаружи. Незачем винить мою Капсулу в том, что тебе не по себе.", // Trader-Milky
+    "Stand outside then, instead of projecting your discomfort onto my pod.": "Тогда постой снаружи. Незачем винить мою капсулу в том, что тебе не по себе.", // Trader-Milky
     "Your bedside manner is as charming as rusted barbed wire.": "В любезности ты вполне можешь соперничать с ржавой колючей проволокой.", // Player-Milky
     "It keeps the vagrants from loitering, state your business.": "Зато бродяги не задерживаются. Излагай, с чем пришёл.", // Trader-Milky
     // [dialogue.milky_meets_milky_trade]
     "The scrap count is exact, and surprisingly intact.": "Весь хлам на месте. И на удивление хорошо сохранился.", // Trader-Milky
-    "Maintaining the quality of our barter is paramount.": "Главное при обмене — следить за качеством товара.", // Player-Milky
+    "Maintaining the quality of our barter is paramount.": "Главное при обмене - следить за качеством товара.", // Player-Milky
     "Very well then.": "Что ж, хорошо.", // Trader-Milky
     "One appreciates the diligence, foul though our surroundings remain.": "Приятно видеть такое усердие даже в столь отвратительных условиях.", // Player-Milky
     "Mind the wet rock outside. I do not want you slipping.": "Осторожнее на выходе, там мокрый камень. Не хотелось бы, чтобы ты поскользнулся.", // Trader-Milky
@@ -114,7 +114,7 @@
     // [dialogue.expie_meets_milky]
     "Keep back. The mud dripping off your wrists is appalling.": "Не подходи. У тебя с запястий грязь капает. Отвратительно.", // Trader-Milky
     "Relax, I'm not gonna blow you up just standing here.": "Да успокойся ты. Я ж тебя не взорву, если просто тут постою.", // Player-Expie
-    "Hygiene matters, regardless of the filth outside this pod.": "Как бы грязно ни было за пределами Капсулы, гигиеной пренебрегать нельзя.", // Trader-Milky
+    "Hygiene matters, regardless of the filth outside this pod.": "Как бы грязно ни было за пределами капсулы, гигиеной пренебрегать нельзя.", // Trader-Milky
     "Just tell me what you have and what it costs.": "Просто... скажи, что есть и сколько с меня.", // Player-Expie
     "My prices are fair for clean stock, unlike your salvage.": "Цены у меня вполне справедливые. Мой товар хотя бы чистый, чего не скажешь о твоём хламе.", // Trader-Milky
     // [dialogue.expie_meets_milky_haggling]
@@ -122,7 +122,7 @@
     "They weigh out the same in your palm, stop squinting at them.": "Да взвесь ты их на лапе, они ж легче не стали. Хватит уже приглядываться.", // Player-Expie
     "Almost as though you are cheating me. Hmmm.": "Такое впечатление, будто ты пытаешься меня обмануть. Хм-м.", // Trader-Milky
     "...Keeping myself alive is more important than a few pieces of metal.": "...Я тут вообще-то выжить пытаюсь. Больно мне нужна лишняя пара железок.", // Player-Expie
-    "Mind your step leaving the pod, your tread is shockingly heavy.": "Выходя из Капсулы, смотри под лапы. Поступь у тебя на удивление тяжёлая.", // Trader-Milky
+    "Mind your step leaving the pod, your tread is shockingly heavy.": "Выходя из капсулы, смотри под лапы. Поступь у тебя на удивление тяжёлая.", // Trader-Milky
     "*sigh*": "*вздыхает*", // Player-Expie
     // [dialogue.expie_meets_milky_stench]
     "Did you roll through stagnant cave sludge before entering? Ugh!": "Ты перед тем, как войти, извалялся в какой-то застойной жиже? Фу!", // Trader-Milky
@@ -131,14 +131,14 @@
     "Trade me clean cloth to wipe down with, then!": "Ну так продай мне чистую тряпку, чтоб я мог оттереться!", // Player-Expie
     "Find your own, and clean up before returning.": "Найди сам. И приведи себя в порядок, прежде чем вернёшься.", // Trader-Milky
     // [dialogue.expie_meets_milky_posture]
-    "Straighten your spine. Slouching like that invites back strain.": "Выпрямись. Будешь так сутулиться — сорвёшь спину.", // Trader-Milky
+    "Straighten your spine. Slouching like that invites back strain.": "Выпрямись. Будешь так сутулиться - сорвёшь спину.", // Trader-Milky
     "Ugh, like it hasn't already, been carrying quite a few things.": "Агх, да я её уже сорвал... Столько всего на себе таскаю.", // Player-Expie
     "A proper pack distributes weight across your shoulders, not your spine.": "Хороший рюкзак распределяет нагрузку по плечам и разгружает позвоночник.", // Trader-Milky
     "Didn't find one, and didn't have time to make one.": "Не нашёл я рюкзака. А смастерить самому времени не было.", // Player-Expie
     "Tch-- barbarians, every single one of you.": "Тц... варвары, все до единого.", // Trader-Milky
     // [dialogue.expie_meets_milky_salvage]
     "Brought some unstripped wire and intact scrap.": "Притащил провод в оплётке и немного хлама. Всё целое.", // Player-Expie
-    "Set it down gently. Keep that grit off my pod floor.": "Клади осторожно. И не натряси песка на пол Капсулы.", // Trader-Milky
+    "Set it down gently. Keep that grit off my pod floor.": "Клади осторожно. И не натряси песка на пол капсулы.", // Trader-Milky
     "Surprised you didn't ask me to polish the metal first.": "Странно, что ты ещё не попросил меня железки начистить до блеска.", // Player-Expie
     "Cleanliness preserves functionality, a concept clearly alien to your habits.": "Вещи дольше служат, если содержать их в чистоте. Тебе эта мысль, очевидно, чужда.", // Trader-Milky
     "R-right... How much does that get me?": "Н-ну да... И сколько ты за всё это дашь?", // Player-Expie
@@ -172,7 +172,7 @@
     "Go-od tr-ade! Ex-pie co-me ba-ck?": "Хо-рошо по-менялись! Эк-спи вер-нётся..?", // Trader-Dune
     "If the cave doesn't cave in again, I'll be around.": "Если пещеру опять не завалит, загляну.", // Player-Expie
     "Du-ne save sh-iny things for Ex-pie!": "Дю-на сбе-речь бле-стяшки для Эк-спи!", // Trader-Dune
-    "Stay inside the pod tonight, the air smells foul out there.": "Ночью из Капсулы не выходи. Снаружи чем-то воняет.", // Player-Expie
+    "Stay inside the pod tonight, the air smells foul out there.": "Ночью из капсулы не выходи. Снаружи чем-то воняет.", // Player-Expie
     "*chitters* Du-ne under-stand!": "*стрекочет* Дю-на по-нял!", // Trader-Dune
     // [dialogue.milky_meets_expie]
     "Do you possess anything that has not been thoroughly marinated in soot?": "У тебя есть хоть что-нибудь, что не успело как следует промариноваться в саже?", // Player-Milky
@@ -195,7 +195,7 @@
     "Whatever-- just toss them in.": "Да пофиг... кидай сюда.", // Trader-Expie
     "If it is any consolation, I could offer a hug.": "Если тебя это хоть немного утешит, я мог бы тебя обнять.", // Player-Milky
     // [dialogue.milky_meets_expie_haggle]
-    "Your valuation of basic food borders on outright extortion.": "Столько брать за самую обычную еду — это уже граничит с вымогательством.", // Player-Milky
+    "Your valuation of basic food borders on outright extortion.": "Столько брать за самую обычную еду - это уже граничит с вымогательством.", // Player-Milky
     "You want dry food that isn't soaked, you pay extra.": "Хочешь сухой паёк, который не успел вымокнуть? Тогда доплачивай.", // Trader-Expie
     "I suppose edible nourishment is worth the indignity of your price gouging.": "Полагаю, ради съедобного пайка придётся смириться даже со столь грабительской ценой.", // Player-Milky
     "Come back when your paws freeze, fancy fur.": "Заходи, как лапы замёрзнут, пушистик.", // Trader-Expie
@@ -272,7 +272,7 @@
     // [dialogue.dune_meets_expie_done]
     "Du-ne ha-ve foo-d! Go sle-ep!": "У Дю-ны есть е-да! Дю-на ид-ти спать!", // Player-Dune
     "Watch your step out there for me, alright?": "Смотри там под лапы, ладно?", // Trader-Expie
-    "Ro-ck fa-ll, Du-ne mo-ve fa-st!": "Ка-мни па-дать — Дю-на бы-стро бе-жать!", // Player-Dune
+    "Ro-ck fa-ll, Du-ne mo-ve fa-st!": "Ка-мни па-дать, Дю-на бы-стро бе-жать!", // Player-Dune
     "Please just don't get... hurt out there, alright?": "Только, пожалуйста, не... не покалечься там, ладно?", // Trader-Expie
     "Du-ne sm-art! Bye Ex-pie!": "Дю-на ум-ный! По-ка, Эк-спи!", // Player-Dune
     // [dialogue.dune_meets_milky]
@@ -684,7 +684,7 @@
             "Мой череп... испытывает мучительную боль.",
             "Клянусь больше никогда не употреблять это мерзкое пойло...",
             "Немедленно погасите этот источник света, он обжигает сетчатку.",
-            "Голова пульсирует... Каждый удар сердца — настоящая пытка.",
+            "Голова пульсирует... Каждый удар сердца - настоящая пытка.",
             "Мне невыразимо дурно. Изнутри. *стонет*"
           ],
           "cui_hangover_headache": [
@@ -8036,7 +8036,45 @@
         "resilient3": "В потоке",
         "resilient3dsc": "Полная концентрация. Напряжения нет и тебе кажется, что ты можешь всё.",
         "resilient_veteran": "Закалённый",
-        "resilient_veterandsc": "Ты переживал и худшее. Ты спокоен и действуешь обдуманно."
+        "resilient_veterandsc": "Ты переживал и худшее. Ты спокоен и действуешь обдуманно.",
+        "regret": "Внезапное сожаление",
+        "regretdsc": "Нет, постой. Это была ошибка. Останови кровотечение.",
+        "regret1": "Сомнения",
+        "regret1dsc": "Тебя всё ещё трясёт от мысли о том, что ты чуть не натворил. Зажми рану лапами и не теряй головы.",
+        "regret2": "Внезапное сожаление",
+        "regret2dsc": "<i>Дорогой ценой тебе далось это прозрение.</i> Останови кровотечение, пока не поздно.",
+        "regret_veteran": "Ещё не время",
+        "regret_veterandsc": "Ты слишком упрям, чтобы вот так умереть. Останови кровотечение и двигайся дальше.",
+        "numb": "Опустошённый",
+        "numbdsc": "Ты ничего не чувствуешь. Всё вокруг кажется далёким и приглушённым.",
+        "numb1": "Угасание",
+        "numb1dsc": "Мысли едва ворочаются. Тебе трудно реагировать на происходящее.",
+        "numb2": "Глубокая отрешённость",
+        "numb2dsc": "<i>Отрешённость пронизывает всё твоё существо. Ты слышишь лишь стук собственного сердца.</i>",
+        "numb3": "Зловещее спокойствие",
+        "numb3dsc": "Худшее позади, и на душе непривычно тихо и спокойно. Тебя больше ничто не тяготит.",
+        "numb_veteran": "Выгоревший",
+        "numb_veterandsc": "Ты действуешь на автомате. Ты настолько вымотан, что уже почти ничего не чувствуешь.",
+        "paranoia": "Параноидальный",
+        "paranoiadsc": "Ты то и дело оглядываешься на каждую тень. Что-то не так.",
+        "paranoia1": "На взводе",
+        "paranoia1dsc": "Ты вздрагиваешь от каждого шороха и мелькания света.",
+        "paranoia2": "Параноидальный",
+        "paranoia2dsc": "Ты уверен, что из темноты за тобой что-то наблюдает. Что-то здесь очень не так.",
+        "paranoia_veteran": "Сверхбдительный",
+        "paranoia_veterandsc": "Ты дважды проверяешь каждый угол. Ты убеждён, что тебя что-то преследует.",
+        "flow": "Состояние потока",
+        "flowdsc": "Ты вошёл в ровный ритм. Лапы работают почти сами по себе.",
+        "flow1": "В ритме",
+        "flow1dsc": "Ты собран и спокоен. Пещера отходит на второй план.",
+        "flow2": "Состояние потока",
+        "flow2dsc": "Ты полностью сосредоточен, и это не требует никаких усилий. Каждое движение безупречно.",
+        "flow_veteran": "Мышечная память",
+        "flow_veterandsc": "Движения отточены до автоматизма. Лапы уже знают, что делать, прежде чем ты успеваешь об этом подумать.",
+        "analgesia": "Онемевший от шока",
+        "analgesiadsc": "Выброс адреналина притупляет даже самую сильную боль. Когда его действие закончится, боль ударит с новой силой.",
+        "analgesia_veteran": "Адреналиновый барьер",
+        "analgesia_veterandsc": "Шок ещё несколько секунд будет сдерживать боль. Лучше поторопись."
       },
       "ui": {
         "psychology_title_mindwiped": "Пустой",
@@ -8455,7 +8493,7 @@
         "psychology_dossier_mem_breather": "Перевёл дух",
         "psychology_dossier_mem_rough": "Тяжёлая стычка",
         "psychology_char_quirk_milky": "\n[ПСИХИКА: ИНТЕЛЛЕКТУАЛЬНЫЙ ФАСАД] - Высокое базовое когнитивное самообладание и спокойный сон; эмоционально сдержан и болезненно реагирует на неподходящую еду.",
-        "psychology_char_quirk_dune": "\n[ПСИХИКА: БЕСЧУВСТВЕННЫЙ СТОИК] — Невосприимчив к травме от вида трупов и к отвращению к мясу; притуплённая чувствительность к боли и слабая склонность к панике.",
+        "psychology_char_quirk_dune": "\n[ПСИХИКА: БЕСЧУВСТВЕННЫЙ СТОИК] - Невосприимчив к травме от вида трупов и к отвращению к мясу; притуплённая чувствительность к боли и слабая склонность к панике.",
         "psychology_neuro_tip_title": "Состояние мозга",
         "psychology_neuro_tier_intact": "Ясное",
         "psychology_neuro_tier_light": "Отуманенное",
@@ -8528,23 +8566,56 @@
         "psychology_menu_opt_verbose_log_desc": "Включает запись подробной отладочной информации в папку BepInEx/CasualtyPsychology_Logs/. Полезно при составлении отчётов об ошибках.",
         "psychology_menu_opt_prewarn_psyche": "Комментарий Психеи при запуске",
         "psychology_menu_opt_prewarn_psyche_desc": "Включает реплику Психеи на экране с предупреждением о содержании игры при запуске.",
-        "psychology_prewarn_psyche_1": "Ах, так на этот раз за ниточки дёргаешь ты. Постарайся обращаться с ним побережнее.",
+        // Насчёт They - учитывая, что мы можем управлять разными персонажами, тут скорее всего используются не singular, а plural they.
+        "psychology_prewarn_psyche_1": "Ах, так на этот раз за ниточки дёргаешь ты. Постарайся обращаться с ними побережнее.",
         "psychology_prewarn_psyche_2": "Насилие, самоповреждение, всевозможные страдания... Как лаконично они описали ту половину, что погромче. А той, что потише, занимаюсь я.",
-        "psychology_prewarn_psyche_3": "Какая осмотрительность, дорогой. И это ещё на пороге. Посмотрим, надолго ли хватит твоего терпения, когда сгустится тьма.",
-        "psychology_prewarn_psyche_4": "Можешь латать его шкуру сколько угодно. С тем, что поселится у него в голове, справиться куда труднее.",
-        "psychology_prewarn_psyche_5": "Ну же, отправляй его вниз. А всё, что ты оставишь без внимания, я с удовольствием сберегу для тебя в тепле.",
-        "psychology_prewarn_psyche_6": "Смотри, не доведи его до предела. Хрупкий сосуд разбивается в одно мгновение. А израненный разум ещё долго даёт о себе знать.",
+        "psychology_prewarn_psyche_3": "Какая осмотрительность, золотце. И это ещё на пороге. Посмотрим, надолго ли хватит твоего терпения, когда сгустится тьма.",
+        "psychology_prewarn_psyche_4": "Можешь латать их шкуру сколько угодно. С тем, что поселится у них в голове, справиться куда труднее.",
+        "psychology_prewarn_psyche_5": "Ну же, отправляй их вниз. А всё, что ты оставишь без внимания, я с удовольствием сберегу для тебя в тепле.",
+        "psychology_prewarn_psyche_6": "Смотри, не доведи их до предела. Хрупкий сосуд разбивается в одно мгновение. А израненный разум ещё долго даёт о себе знать.",
         "psychology_prewarn_psyche_7": "Как любезно с твоей стороны прочесть предупреждение. Обычно руки по ту сторону стекла куда больше торопятся.",
-        "psychology_prewarn_psyche_8": "Он редко замечает, кто направляет его шаги. Зато стоит ему остановиться, как он сразу чувствует, где болит. Постарайся не слишком облегчать мне работу.",
+        "psychology_prewarn_psyche_8": "Они редко замечают, кто направляет их шаги. Зато стоит им остановиться, как они сразу чувствуют, где болит. Постарайся не слишком облегчать мне работу.",
         "psychology_prewarn_psyche_9": "В основном это предупреждение для тех, у кого слабый желудок. А вот о совести почему-то никто не думает.",
-        "psychology_prewarn_psyche_10": "Не переживай из-за крови, дорогой. Она отстирывается. А всё остальное остаётся с тобой.",
+        "psychology_prewarn_psyche_10": "Не переживай из-за крови, дорогуша. Она отстирывается. А всё остальное остаётся с тобой.",
         "psychology_prewarn_psyche_11": "Ты, конечно же, пропустишь это предупреждение. Все так делают. До тех пор, пока тишина не начнёт отзываться эхом.",
-        "psychology_prewarn_psyche_12": "Можешь пока постоять у двери, не спеши. Когда мы начнём, я терпеть не могу, чтобы меня торопили.",
+        "psychology_prewarn_psyche_12": "Не спеши переступать порог. Как только начнём - я терпеть не могу, когда меня торопят.",
         "psychology_prewarn_psyche_13": "Какой аккуратный списочек ужасов. Только вот забыли про те, что заговаривают, лишь когда гаснет свет.",
-        "psychology_prewarn_psyche_14": "Если зрелище станет слишком неприятным, ты всегда можешь позволить себе отвести взгляд. Он такой роскоши лишён.",
+        "psychology_prewarn_psyche_14": "Если зрелище станет слишком неприятным, ты всегда можешь позволить себе отвести взгляд. Они такой роскоши лишены.",
         "psychology_prewarn_psyche_15": "Пожалуй, каждая твоя перевязка - проявление милосердия. Жаль только, что на мысль шину не наложишь.",
-        "psychology_prewarn_psyche_16": "Ах, новая пара рук. Посмотрим, чего в тебе больше - осторожности или любопытства."
-      }
+        "psychology_prewarn_psyche_16": "Ах, новая пара рук. Посмотрим, чего в тебе больше - осторожности или любопытства.",
+      },
+      "notes": [
+        {
+          "Item1": "присел минут на десять, просто отдышаться и немного отдохнуть. и тут понял, что даже не помню, о чём я вообще думал до того, как меня сюда отправили. теперь в голове одни пещеры. и я сам.\n\nиногда, когда всё затихает, я ловлю себя на том, что додумываю мысли, которые даже не начинал. которые мне и в голову не приходили. будто <psyche>кто-то ещё</psyche> стоит прямо у меня за спиной и легонько подталкивает меня.\n\nнаверное, я просто устал. надеюсь, дело только в этом. стоит мне слишком долго просидеть на месте, как я будто начинаю <psyche>прислушиваться</psyche>. а мне очень не хочется слышать это так близко. что бы это ни было.",
+          "Item2": "",
+          "Item3": "experiment"
+        },
+        {
+          "Item1": "я с ума схожу или здешний ветер любит посмеяться?\n\nслышно еле-еле. как раз настолько, чтобы я начал сомневаться в собственных ушах. стоит обернуться и всё. тишина. клянусь, он знает, когда у меня паршивое настроение, потому что именно тогда он и <psyche>смеётся</psyche>.\n\nя всё твержу себе, что просто устал. или это из-за той дряни, которую халаты напихали нам в головы. а может, я и правда тут с ума схожу. вполне допускаю все три варианта.\n\nтолько легче от этого не становится. смех совсем не похож на чей-то знакомый. даже на звуки, которые издают здешние твари. он такой мягкий. почти ласковый. а я ему всё равно кажусь <psyche>смешным</psyche>.\n\nбудто он издевается надо мной просто от скуки. будто я снова сижу за стеклом у халатов. только теперь моя клетка размером со всю пещеру, а кто по ту сторону стекла, я не знаю.",
+          "Item2": "",
+          "Item3": "experiment"
+        },
+        {
+          "Item1": "Я начал записывать все странности, с которыми сталкиваюсь за те долгие промежутки времени, что проходят между встречами с другими выжившими. Отчасти для того, чтобы сохранить рассудок. Поначалу я списывал эти <psyche>галлюцинации</psyche> на кислородное голодание или же на обыкновенное эхо. В конце концов, вполне естественно слышать собственный голос, отражённый от стен пещеры. Правда, в таком случае пришлось бы допустить, что некое искажение каким-то образом улавливает мой голос, чтобы впоследствии его \"высвободить\".\n\nОднако по вполне очевидным причинам придерживаться этой гипотезы всё труднее. Слишком уж надуманно даже по моим меркам. Да и эхо едва ли станет дожидаться, пока я окончательно утрачу самообладание, чтобы затем высказаться на этот счёт. Тем более с таким <psyche>весельем</psyche> комментировать увиденное.\n\n(Одна из строк старательно зачёркнута.)\n\nБольше всего меня беспокоит даже не сам голос, а то, насколько знакомым он мне кажется. Такое ощущение, что за моими привычками <psyche>наблюдают</psyche> куда дольше, чем я нахожусь здесь. Постараюсь по мере сил воздерживаться от ответов.\n\nВозможно, если я устрою достаточно занимательное представление, голос останется доволен и наконец оставит меня в покое. Я не могу позволить себе так отвлекаться.",
+          "Item2": "",
+          "Item3": "milky"
+        },
+        {
+          "Item1": "Готовясь ко сну, я вдруг осознал, что знаю о себе на удивление мало, если оставить в стороне всё, что непосредственно связано с моим выживанием. Я знаю, как лучше всего наложить шину при переломе, как грамотно распределить запасы провизии и как изготовить бур. А вот дальше в памяти обнаруживается весьма странная пустота.\n\nСтоит мне слишком долго размышлять об этой пустоте, как в окружающей тишине становится как-то <psyche>тесно</psyche>. У меня складывается отчётливое впечатление, что <psyche>ей</psyche> больше нравится, когда я перестаю двигаться... (На этом предложение внезапно обрывается.)\n\nСтранно. Не знаю, с чего я это написал. Пожалуй, мне действительно пора отдохнуть. Переутомление пагубно сказывается на психике.",
+          "Item2": "",
+          "Item3": "milky"
+        },
+        {
+          "Item1": "В капсуле я спросил у одного из выживших, не доводилось ли ему слышать голос, когда в пещере воцаряется тишина. Он посмотрел на меня так, словно я либо решил его разыграть, либо был не в своём уме, и довольно резко оборвал разговор. Глупо было с моей стороны полагать, что он воспримет подобный вопрос всерьёз.\n\nВозможно, источник голоса и впрямь находится у меня в голове. Однако уже дважды я слышал тихий <psyche>смешок</psyche> за мгновение до того, как едва не шагнул в пропасть. Не заметь я вовремя обрыва, падение почти наверняка стоило бы мне жизни. Будто кому-то хотелось, чтобы я оступился. Или попросту было любопытно, оступлюсь ли я.\n\nЯ отказываюсь верить, что столь стремительно утрачиваю рассудок. С тех пор я, по-видимому, оглядываюсь куда чаще, чем было бы <psyche>разумно</psyche>. Я ведь даже не продумал, что буду делать, если она действительно окажется у меня за спиной.\n\n(Внизу записки можно разглядеть рисунок чего-то похожего на механизм почти квадратной формы с шипом посередине.)",
+          "Item2": "",
+          "Item3": "milky"
+        },
+        {
+          "Item1": "злой <psyche>го-лос</psyche> в гала-ве... пло-хо",
+          "Item2": "",
+          "Item3": "dune"
+        }
+      ]
     }
   }
 }
