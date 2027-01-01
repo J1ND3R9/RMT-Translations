@@ -1,0 +1,511 @@
+{
+  "format": 1,
+  "mod": "net.jimmyking.newdescents",
+  "name": "New Descents",
+  "authors": "Floydba",
+  "locale": {
+    "main": {
+      "activatedpulsecore": "Активированное импульсное ядро", // Activated Pulse Core
+      "activatedpulsecoredsc": "Самозаряжающееся импульсное ядро... Ничего плохого ведь не случится...?", // A self-recharging pulse core... surely nothing bad will happen..?
+      "agaranichor": "Агаранихор", // Agaranichor
+      "agaranichordsc": "Столько зелени, а ихора так мало. С каким же трудом эти цветы расстаются со своими соками.", // So much plant, yet so little ichor. Fluid hard-won from reluctant blooms.
+      "algaegreen": "Скопление водорослей", // Algae Bloom
+      "algaegreendsc": "Разросшийся ком живых водорослей, приспособившихся к ядовитой среде.", // An overgrown lump of living algae, adapted to the toxic enviroment.
+      "ancientmatter": "Древняя материя", // Ancient Matter
+      "ancientmatterdsc": "Холодный, неестественно плотный узелок. На ощупь совсем не похож на окружающую его плоть. <color=#FF2E51>Проглоти его, и мир позабудет часть того, что знает о тебе.</color>", // A cold and unnatural dense nodule. It does not feel like the flesh around it. <color=#FF2E51>Swallowing it makes the world forget how much of you it knows.</color>
+      "atropuslens": "Линза атропуса", // Atropus Lens
+      "atropuslensdsc": "Глаз атропуса, прижатый к обратной стороне линзы из эмбракристалла и залитый смолой. Сквозь неё тьма кажется красной. <color=#FF2E51>Пока линза надета, тьму вокруг тебя озаряет тусклое, мерцающее багровое свечение.</color>", // An atropus eye pressed behind a lens of embrashard and bound in resin. The dark goes red through it. <color=#FF2E51>While worn, the darkness around you is lit a low, shifting crimson.</color>
+      "bilecup": "Чашечка с желчью", // Bile Cup
+      "bilecupdsc": "Оторванная стенка пузыря, свёрнутая в подобие чашечки. Надолго её не хватит. Лучше поскорее перелить желчь во что-нибудь другое.", // A bladder wall torn loose and rolled into a cup. It will not hold for long. Best transfer the bile inside quickly.
+      "bioluminescentgel": "Биолюминесцентный гель", // Bioluminescent Gel
+      "bioluminescentgeldsc": "Студенистое вещество, нечто среднее между жидкостью и твёрдым телом. Само по себе излучает свет и легко прилипает к различным поверхностям. Если ты всю жизнь мечтал стать ходячим фонарём, твой час настал!", // A gelatinous material, somewhere between liquid and solid, that passively gives off light. Easily adheres to other surfaces. If your dream in life was to become a walking lantern, look no further!
+      "bloodgum": "Кровавая камедь", // Bloodgum
+      "bloodgumdsc": "Мясистый гнойник, сорванный с кроводрева. С места отрыва до сих пор идёт кровь. <color=#FF2E51>Если вдавить его в рану, он будет постепенно стягивать её края и защищать от загрязнения.</color>", // A pustule of flesh taken from a Bloodgum Tree. It's still bleeding from where you picked it off. <color=#FF2E51>Pressed into a wound it keeps closing the skin and keeps it clean.</color>
+      "bloodstone": "Кровавый камень", // Bloodstone
+      "bloodstonedsc": "Желчь и гной, затвердевшие на конце отростка. Холодный и куда тяжелее, чем кажется.", // Bile and pus hardened onto the end of a tendril. Cold and heavier than it looks.
+      "bloodtendril": "Кровавый отросток", // Blood Tendril
+      "bloodtendrildsc": "Вырванная вена. Извивается, обвивает твои когти и липнет к ним. Ею вполне можно стянуть края раны.", // A vein torn loose, coiling around and sticking to your claws. It would hold a wound shut.
+      "bloodvinecordage": "Верёвка из кроволозы", // Bloodvine Cordage
+      "bloodvinecordagedsc": "Моток стремительно разматывающейся кроволозы. Можно закрепить на большем расстоянии, но только с нижней стороны плиток.", // A loop of rapidly-unfurling bloodvine. Extended placement range, but must be placed on the underside of tiles.
+      "bugrepellantmush": "Кашица от насекомых", // Bug Repellent Mush
+      "bugrepellantmushdsc": "Жутко вонючая кашица, от которой пещерные клещи держатся подальше. А вот это может пригодиться.", // A foul-smelling mush that keeps cave ticks far away. This seems useful.
+      "carminebackpack": "Карминовый рюкзак", // Carmine Backpack
+      "carminebackpackdsc": "Рюкзак из какого-то мясистого материала... Похоже, припасы в нём портятся медленнее.", // A backpack made from a fleshy material...your supplies seem to decay slower in it.
+      "carminehanddrill": "Карминовая ручная дрель", // Carmine Handdrill
+      "carminehanddrilldsc": "Работает на крови и выкачивает её из всего, во что вгрызается. Перетащи на свои раны, чтобы \"прижечь\" их.", // It runs on blood, and it takes blood out of whatever it cuts. Drag onto your wounds to ""Cauterize"" them.
+      "carminematerialpouch": "Карминовая сумка для материалов", // Carmine Material Pouch
+      "carminematerialpouchdsc": "Сумка для материалов, изготовленная из мясистого нароста. Теперь вмещает больше, но изнашивается значительно быстрее.", // A materials pouch made from a fleshy growth. Can hold more than it used to, but lasts considerably less.
+      "elderpelt": "Шкура древнего стенолаза", // Elder Strider Fur
+      "elderpeltdsc": "Клок толстой, грубой шкуры древнего стенолаза. Надевать такое на себя как-то не хочется, зато шкура отлично смягчает удары, даже если просто лежит в сумке. Снижает получаемый урон примерно на 10% и делает клещей безвредными. Впрочем, и у неё есть предел прочности. Со временем она износится.", // A ripped piece of the elder wall strider's outer, leathery skin. While it feels too questionable to outright wear, it acts as an excellent shock absorber even in containers, reducing the severity of incoming attacks by ~10%, and rendering ticks harmless. It isn't entirely impervious, though, and will eventually wear down.
+      "embrashard": "Эмбракристалл", // Embrashard
+      "embrasharddsc": "Кристаллизовавшиеся останки того, что некогда существовало.", // The crystallized remains of what once was.
+      "endomorphicjelly": "Эндоморфное желе", // Endomorphic Jelly
+      "endomorphicjellydsc": "Комок жижи с удивительной способностью к преображению... А ещё он на тебя смотрит. Перетащи его на предмет, чтобы... что-нибудь произошло. Правда, он довольно привередлив.", // A sludgeball with remarkable transformative properties...it's also looking at you. Drag it onto an item to do...something. It's a bit picky, though.
+      "glaucosaltcrystal": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "glaucosaltcrystaldsc": "Осколок кристаллизовавшейся концентрированной ядовитой кислоты.", // A shard of condensed toxic acid, undergone crystallization.
+      "gringlevinebulb": "Луковица светолозы", // Gringlevine Bulb
+      "gringlevinebulbdsc": "Луковица, сорванная со светолозы. Изнутри её освещает биолюминесцентное вещество.", // A bulb torn from a Gringlevine. Contains a bioluminescent material that glows on its own within.
+      "hematiteweaver": "Гематитовый ткач", // Hematite Weaver
+      "hematiteweaverdsc": "Кольцо из живой ткани с застрявшим посередине кусочком металла. Плоть до сих пор питает его. <color=#FF2E51>Бесконечно производит металлолом.</color>", // A ring of living tissue with a piece of metal caught in the middle of it, still nurtured by flesh. <color=#FF2E51>Infinitely creates scrap metal.</color>
+      "hemostaticassimilator": "Гемостатический ассимилятор", // Hemostatic Assimilator
+      "hemostaticassimilatordsc": "Органелла, которая пытается залатать раны того, к кому прикрепилась. <color=#FF2E51>При использовании навсегда ускоряет естественную регенерацию.</color>", // An organelle that tries to patch together the wounds of whatever it's attached to. <color=#FF2E51>Permanently increases natural regeneration when used.</color>
+      "infinitesteak": "Бесконечный стейк", // Infinite Steak
+      "infinitesteakdsc": "Непрерывно растущий кусок сырого мяса. Хороший запас еды на крайний случай, но если есть его слишком часто, начнёт тошнить.", // A continuously growing chunk of raw meat. Good as an emergency food source, but sickening if eaten too often.
+      "polishedplate": "Полированная кальцитовая пластина", // Polished Calcite Plate
+      "polishedplatedsc": "Отполированная пластина из кальцита. Прочная и гладкая на ощупь.", // A polished plate of calcite material. Strong and smooth to the touch.
+      "pulsecore": "Импульсное ядро", // Pulse Core
+      "pulsecoredsc": "Биологический источник энергии. Ты понятия не имеешь, как он работает, но от него можно запитать любую электронику. Судя по всему, заряда в нём примерно в шесть раз больше, чем в маленькой батарейке. <br><i>Им ведь можно спокойно пользоваться, правда?</i>", // A biological power core, though you do not know how it works. Could be used to power all electronics. Seemingly has about 6 times as much charge as a small battery. <br><i>It should be fine to use, right?</i>
+      "pulsecrystal": "Импульсный кристалл", // Pulse Crystal
+      "pulsecrystaldsc": "Полупрозрачный кристаллический нарост на стене. Его форма настолько совершенна, что кажется почти неестественной.", // A perfect translucent node on the wall, almost unnatural.
+      "pulselantern": "Импульсный фонарь", // Pulse Lantern
+      "pulselanterndsc": "Что может быть лучше, чем засунуть ядовитый инопланетный кристалл в какую-нибудь ёмкость и освещать им себе дорогу?", // What better then to harness the power of the toxic alien crystal by putting it into a container and have it light your way?
+      "radioactiveore": "Радиоактивная руда", // Radioactive Ore
+      "radioactiveoredsc": "Стоит прикоснуться к ней, как по телу разливается тепло и появляется лёгкое покалывание. Пожалуй, лучше убрать её в сумку.", // Makes you feel warm and tingly at the touch. Probably best to tuck this in a bag.
+      "slimechunk": "Сгусток слизи", // Slimechunk
+      "slimechunkdsc": "Комок зелёной слизи. Жаль, тыкать в него уже не так приятно. Видимо, из него вытекли все слизистые соки...", // A glob of green slime. Sadly, it doesn't feel great to poke anymore. Must have lost its slime juice...
+      "slimemeal": "Слизнятина", // Slimemeal
+      "slimemealdsc": "Из всего, что ты когда-либо подумывал съесть, это далеко не самое аппетитное. Зато питательная ценность у него определённо есть. Тягучая вкуснятина!", // You can't say it's the most appetising thing you've considered eating, but it does have some definitive nutritional value. Stretchy food!
+      "sporefilter": "Фильтр от спор", // Spore Filter
+      "sporefilterdsc": "Сетчатая плёнка. Воздух пропускает хорошо. А вот аэрозоли - не очень.", // A mesh film that allows airs through. And aerosols, not so much.
+      "thornslinger": "Шипомёт", // Thorn Slinger
+      "thornslingerdsc": "Огнестрельное оружие из плоти и металла. Принцип работы зависит от типа заряженных боеприпасов.", // A firearm made from combined flesh and metal. Functions differently depending on the type of ammo slotted into it.
+      "thoxithornfang": "Клык зубоцвета", // Thoxithorn Fang
+      "thoxithornfangdsc": "Подобранный с земли зуб. Пугающе острый.", // A tooth picked from the ground. Unnervingly sharp.
+      "tonguewrap": "Повязка из лизолиста", // Tonguewrap
+      "tonguewrapdsc": "Липнет к коже и крепко держится. В качестве самодельного бинта должна подойти как нельзя лучше.", // It's clingy, sticks to your skin, and holds well. Should work as an exceptional makeshift bandage.
+      "toxicfiber": "Ядовитое волокно", // Toxic Fiber
+      "toxicfiberdsc": "Тонкое природное волокно. За долгие годы борьбы с хищниками оно стало весьма прочным. Может пригодиться для изготовления предметов.", // A thin, spindly natural material, strengthened through years of fending off predators. Could be useful for crafting.
+      "toxicore": "Ядовитая руда", // Toxic Ore
+      "toxicoredsc": "Из всех камней, которые не стоит тащить в рот, этот стоит тащить туда меньше всего.", // Of all the rocks you shouldn't put in your mouth, this is the one you should put there least of all.
+      "toxicpoultice": "Ядовитая припарка", // Toxic Poultice
+      "toxicpoulticedsc": "Холодная, склизкая и кашеобразная. В теории, благодаря защитным свойствам местной флоры, должна помочь при лёгком отравлении.", // It's cold, slimy, and mushy. Theoretically, it should use the layer flora's biological adaptations to rid yourself of minor toxicity.
+      "toxicresin": "Ядовитая смола", // Toxic Resin
+      "toxicresindsc": "Густая, липкая смола жёлтого цвета. Может пригодиться для изготовления предметов.", // A sticky, goopy yellow resin. Might be useful for crafting. 
+      "toxicspore": "Ядовитые споры", // Toxic Spore
+      "toxicsporedsc": "Скопление грибных спор. Подозреваешь, что вдыхать их вредно для здоровья. Проверять как-то не хочется.", // A collection of spores from a fungus. You'd presume it's unhealthy to breathe it in, but you don't want to find that out.
+      "triucenspupil": "Зрачок Триуценса", // Triucens' Pupil
+      "triucenspupildsc": "Странное приспособление для разведки. Брось его, и до самой остановки ты будешь видеть всё его глазами, даже если оно угодит в кромешную тьму. Странное ощущение... А ещё при взгляде на него в голове почему-то крутится одно слово - \"Кино\"...", // A strange observational device useful for scouting ahead. Throwing it will allow you to see from its perspective until it comes to a stop, even if it enters an environment fully enshrouded in darkness. It feels strange, and looking at it seems to fill your mind with the word “Kino,” for whatever reason..
+      "viscerachunk": "Кусок плоти Чрева", // Viscera Chunk
+      "viscerachunkdsc": "Кусок ткани самого Чрева. Съедобно, но...", // A lump of the layer's own tissue. Edible, but...
+      "viscerameat": "Мясо Чрева", // Viscera Meat
+      "viscerameatdsc": "<i>Голод - лучшая приправа к пище.</i> ...Оно не гниёт, даже если носить его в инвентаре.", // <i>Hunger is the best spice.</i> ...It doesn't rot, even in your inventory.
+      "vitreouseye": "Стекловидный глаз", // Vitreous Eye
+      "vitreouseyedsc": "Глаз, вырванный из глазного стебелька. Судя по всему, он куда больше твоего собственного. Такое чувство, будто он до сих пор на тебя смотрит... <color=#FF2E51>Вживи его себе в голову взамен утраченного глаза.</color>", // An eye torn from a stalk, presumably much larger than your own. It still feels like it's looking at you... <color=#FF2E51>Graft it into your head to replace an eye you have lost.</color>
+      "wrapvinebandage": "Бинт из лизолиста", // Wrapvine Bandage
+      "wrapvinebandagedsc": "Усовершенствованная версия повязки из лизолиста. Должен отлично справляться с наружными кровотечениями." // A more refined tonguewrap. This should be very good for stopping external bleeding.
+    },
+    "buildings": {
+      "atropuseye": "Глаз атропуса", // Atropus Eye
+      "atropuseyedsc": "Разбухший глаз на стебле из нервов. <i>Вблизи ты единственное, на что стоит посмотреть. А ему хотелось бы разглядеть тебя ещё ближе.</i>", // A swollen eye on a stalk of nerves. <i>Close up, you are the only thing worth looking at, and it would like a closer look.</i>
+      "bilebladder": "Жёлчный пузырь", // Bile Bladder
+      "bilebladderdsc": "Обнажённый узел, из пор которого непрерывно сочится желчь.", // An exposed node, one that continuously oozes bile from its pores.
+      "bloodbubble": "Кровяной пузырь", // Blood Bubble
+      "bloodbubbledsc": "Пузырь из тончайшей плёнки крови. Легче воздуха. Кажется, если постараться, можно забраться внутрь...", // A bubble made from a thin film of blood, lighter than air. It seems like you could go in it if you tried...
+      "bloodgrass0": "Кровавая трава", // Blood Grass
+      "bloodgrass0dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "bloodgrass1": "Кровавая трава", // Blood Grass
+      "bloodgrass1dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "bloodgrass2": "Кровавая трава", // Blood Grass
+      "bloodgrass2dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "bloodgrass3": "Кровавая трава", // Blood Grass
+      "bloodgrass3dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "bloodgrass4": "Кровавая трава", // Blood Grass
+      "bloodgrass4dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "bloodgumtree": "Кроводрево", // Bloodgum Tree
+      "bloodgumtreedsc": "Покосившееся узловатое дерево. На его верхушке понемногу надувается кровяной пузырь.", // Gnarled and leaning, a bubble of blood accumulates above.
+      "bloodstoneplant": "Кровекаменник", // Bloodstone Plant
+      "bloodstoneplantdsc": "Похоже, на концах отростков скопились желчь и гной, затвердевшие до состояния камня.", // Bile and pus have seemingly coalesced into the ends of tendrils, hard as a rock.
+      "bloodvine": "Кроволоза", // Blood Vine
+      "bloodvinecordaged": "Кроволоза", // Blood Vine
+      "bloodvinecordageddsc": "Переплетение артерий, отдалённо напоминающее растение.", // A collection of arteries, coiled together in a crude imitation of flora.
+      "bloodvinedsc": "Переплетение артерий, отдалённо напоминающее растение.", // A collection of arteries, coiled together in a crude imitation of flora.
+      "clawnest": "Гнездо когтей", // Claw Nest
+      "clawnestdsc": "Средоточие гнили и разложения. Обычно питается плотью, устилающей здешние пещеры, но и твоей не побрезгует.", // A gathering of rot and decay. While it normally feeds on the fleshy terrain, it won't hesitate to feed on your flesh either.
+      "elderwallstrider": "Древний стенолаз", // Elder Wall Strider
+      "elderwallstriderdsc": "Всего лишь чудовищно огромный дейнокротон. <i>Глоть.</i>", // Just a really enormous deinocroton. <i>Gulp.</i>
+      "elderwallstriderjared": "Джаред", // Jared
+      "elderwallstriderlower": "Хвост древнего стенолаза", // Elder Wall Strider Lower
+      "elderwallstriderlowerdsc": "Хвост древнего стенолаза. Порождает клещей, которые помогают ему расправляться с добычей.", // Tail of the elder wall strider. Spawns ticks to help aid against its prey.
+      "elderwallstriderlowerhorn": "Нижний рог древнего стенолаза", // Elder Wall Strider Lower Horn
+      "elderwallstriderlowerhorndsc": "Нижний рог древнего стенолаза. Ни одна баррикада перед ним не устоит.", // Lower horn of the elder wall strider. No barricade can stand in its way.
+      "elderwallstridermiddle": "Брюшко древнего стенолаза", // Elder Wall Strider Middle
+      "elderwallstridermiddledsc": "Брюшко древнего стенолаза. Служит пристанищем для клещей, жаждущих отомстить всему живому.", // Abdomen of the elder wall strider. Houses ticks seeking vengeance for all living things.
+      "elderwallstriderupperhorn": "Верхний рог древнего стенолаза", // Elder Wall Strider Upper Horn
+      "elderwallstriderupperhorndsc": "Верхний рог древнего стенолаза. От него пал не один древний шипоспин.", // Upper horn of the elder wall strider. Many an elder thornback has fallen to it.
+      "embrashardcluster": "Скопление эмбракристаллов", // Embrashard Cluster
+      "embrashardclusterdsc": "Скопление зелёных кристаллов. Блестят.", // A green crystal cluster. It's shiny.
+      "eyestalk": "Глазной стебель", // Eyestalk
+      "eyestalkdsc": "Глаз на мясистом стебле, растущем прямо из земли. Разглядывает всё, что находится поблизости.", // An eye growing up out of the ground from a fleshy stalk. It's looking around at anything near it.
+      "eyestalkgazedsc": "Глаз на мясистом стебле, растущем прямо из земли. Смотрит на <color=red>тебя</color>.", // An eye growing up out of the ground from a fleshy stalk. It's looking at <color=red>you</color>.
+      "galltree": "Жёлчное древо", // Gall Tree
+      "galltreedsc": "Массивный ствол из плоти, усеянный гнойниками.", // A large trunk of flesh and pustules.
+      "greenslimegrass0": "Зелёная слизетрава", // Green Slime Grass
+      "greenslimegrass0dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "greenslimegrass1": "Зелёная слизетрава", // Green Slime Grass
+      "greenslimegrass1dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "greenslimegrass2": "Зелёная слизетрава", // Green Slime Grass
+      "greenslimegrass2dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "greenslimegrass3": "Зелёная слизетрава", // Green Slime Grass
+      "greenslimegrass3dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "greenslimegrass4": "Зелёная слизетрава", // Green Slime Grass
+      "greenslimegrass4dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "gringlevine": "Светолоза", // Gringlevine
+      "gringlevinedsc": "Светящаяся лоза, свисающая со свода пещеры. Выглядит достаточно прочной.", // A glowing vine hanging from the cavern ceiling. Seems sturdy enough.
+      "lasertrap": "Старый механизм", // Old Machinery
+      "lasertrapdsc": "Излучатель давно забытой конструкции. Всё ещё тёплый и по-прежнему смертельно опасный.", // An emitter of some forgotten make. It's still warm, and very much still deadly.
+      "lumivine": "Светонить", // Lumivine
+      "lumivinedsc": "Светящаяся лоза, свисающая с потолка. Похоже, она слишком хрупкая, чтобы по ней карабкаться.", // A luminous vine hanging from the ceiling. Seems too fragile to be climbed.
+      "maw": "Пасть", // Maw
+      "mawdsc": "Разумная лоза, которая выстреливает крючковатыми отростками во всё, что попадается ей на глаза. К счастью, ты слишком велик, чтобы она могла проглотить тебя целиком.", // A sentient vine, launnching hooked tendrils at whatever it can see. Luckily, you're too large to be eaten whole.
+      "mawflower": "Пастецвет", // Mawflower
+      "mawflowerdsc": "Вопреки названию, это <i>не</i> цветок. Подойдёшь слишком близко - и он тобой перекусит.", // Despite the name, it is <i>not</i> a flower. It will munch on you if you get too close.
+      "mawtendril": "Отросток-крюк", // Tendril Hook
+      "mawtendrildsc": "Мясистый отросток, которому уж очень хочется высосать из тебя кровь.", // A tendril of flesh, all too eager to drain blood.
+      "pulsecrystalnode": "Нарост импульсного кристалла", // Pulse Crystal Node
+      "pulsecrystalnodedsc": "Живой кристалл, пульсирующий ядовитым светом.", // A living crystal that pulses with toxic light.
+      "slimebush": "Слизекуст", // Slime Bush
+      "slimebushdsc": "Влажный, хлюпающий, весь в пузырях. В него приятно тыкать.", // Moist, squelchy, and bulbous. It feels nice to poke.
+      "thornitoxseed": "Семя зубоцвета", // Thoxithorn Seed
+      "thornitoxseeddsc": "Зубы, прорастающие из багровой земли в жутком подражании растительности.", // Teeth that grow out of the crimson landscape in a gruesome imitation of flora.
+      "tonguebush": "Лизолист", // Tonguebush
+      "tonguebushdsc": "Люди в лаборатории запрещали тебе даже лизнуть спиртного. Ну, тогда пусть хоть тебя полижут.", // The humans back in the labs said you couldn't have any liquor; maybe you can have licker instead.
+      "toxicgrass0": "Ядовитая трава", // Toxic Grass
+      "toxicgrass0dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "toxicgrass1": "Ядовитая трава", // Toxic Grass
+      "toxicgrass1dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "toxicgrass2": "Ядовитая трава", // Toxic Grass
+      "toxicgrass2dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "toxicgrass3": "Ядовитая трава", // Toxic Grass
+      "toxicgrass3dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "toxicgrass4": "Ядовитая трава", // Toxic Grass
+      "toxicgrass4dsc": "??? ты же не должен этого видеть? чего?", // ??? you're not supposed to see this? what?
+      "toxicpinkbloom": "Ядовитый розовоцвет", // Toxic Pink Bloom
+      "toxicpinkbloomdsc": "Огромные размеры, яркая окраска, корни уходят глубоко в ядовитую почву... И это растение... безобидно?", // Massive size, vibrant colors, rooting in the toxic soil... ...this plant is harmless?
+      "veincurtain": "Завеса из вен", // Vein Curtain
+      "veincurtaindsc": "Мясистый отросток, прорастающий прямо из земли." // A fleshy tendril sprouting out from the ground.
+    },
+    "moodles": {
+      "bioluminescentgel": "Биолюминесцентное свечение", // Bioluminescent Glow
+      "bioluminescentgeldsc": "Твоя кожа излучает яркий свет, освещая пещеры вокруг тебя.", // Your very skin emits a bright light, illuminating the caves around you.
+      "bugrepellent": "Средство от насекомых", // Bug Repellent
+      "bugrepellentdsc": "Пещерных клещей отпугивает твой запах. Торговцев, впрочем, тоже...", // Cave ticks avoid your scent. Traders also avoid your scent...
+      "toxicpoison1": "Лёгкое отравление", // Mild poisoning
+      "toxicpoison1dsc": "В твой организм попало что-то, чего там быть не должно. Тебе как-то не по себе, слегка подташнивает.", // Something has gotten into your body that shouldn't be there. You feel weird and sick.
+      "toxicpoison2": "Отравление", // Poisoning
+      "toxicpoison2dsc": "Внутри тебя творится что-то неладное. Тошнота стремительно усиливается, тело охватывает вялость.", // Something is horribly wrong on the inside. Nausea is quickly growing; you feel sluggish.
+      "toxicpoison3": "Тяжёлое отравление", // Severe poisoning
+      "toxicpoison3dsc": "Всё перед глазами заливает зелёным. Твои органы отказывают. Смерть близка.", // Green floods your vision. Your organs are shutting down. Death is imminent. 
+      "toxicpoison4": "Смертельное отравление", // Lethal poisoning
+      "toxicpoison4dsc": "<i>Каждая страница этой книги была пропитана мышьяком. Скверное чтиво для тех, кто привык облизывать палец, прежде чем перевернуть страницу.</i>", // <i>The book was page-to-page arsenic - a terrible read for people who lick their finger before turning the page.</i>
+      "visceraeassimilation1": "В ужасе", // Horrified
+      "visceraeassimilation1dsc": "Что-то в этом месте притягивает тебя...", // Something about this place draws you in...
+      "visceraeassimilation2": "В ужасе", // Horrified
+      "visceraeassimilation2dsc": "Чем дольше ты здесь находишься, тем сильнее тебя сюда тянет.", // The longer you stay, the more it pulls on you.
+      "visceraeassimilation3": "В ужасе", // Horrified
+      "visceraeassimilation3dsc": "...", // ...
+      "visceraeassimilation4": "Ассимилированный", // Assimilated
+      "visceraeassimilation4dsc": "<i>Ты чувствуешь себя частью Чрева.</i>", // <i>You feel as if you are part of the layer.</i>
+      "visceraebloodbubble": "Кровяной пузырь", // Blood Bubble
+      "visceraebloodbubblebreak": "Пузырь разрушается", // Bubble Failing
+      "visceraebloodbubblebreakdsc": "<i>Пузырь вот-вот лопнет.</i>", // <i>The bubble is about to shatter.</i>
+      "visceraebloodbubbledsc": "Изнутри пузыря всё кажется красным. Снаружи ты выглядишь жутко. <color=lightblue>При первом получении урона извне пузырь полностью его поглотит.</color>", // On the inside of the bubble, everything looks red. On the outside, you look horrifying. <color=lightblue>The first instance of external damage against you will be fully blocked.</color>
+      "visceraedigestion1": "Тебя переваривают", // Being digested
+      "visceraedigestion1dsc": "Чрево начало разъедать твою кожу.", // The layer has started gnawing away at your skin.
+      "visceraedigestion2": "Переваривание", // Digestion
+      "visceraedigestion2dsc": "Там, где плоть коснулась тебя, сочится кровь. Твоя кожа больше не заживает как прежде.", // Your blood weeps from where the flesh touched you; your skin will not heal like it normally does.
+      "visceraedigestion3": "Интенсивное переваривание", // Heavy digestion
+      "visceraedigestion3dsc": "Ты превращаешься в суп. Времени осталось совсем немного.", // You are becoming soup. There is not much time left.
+      "visceraedigestion4": "Растворение", // Dissolving
+      "visceraedigestion4dsc": "<i>Тебя едят.</i>", // <i>You are being eaten.</i>
+      "visceraeichorburn1": "Ожог ихором", // Ichor Burn
+      "visceraeichorburn1dsc": "Ихор жжёт твою кожу.", // Your skin burns of ichor.
+      "visceraeichorburn2": "Ожог ихором", // Ichor Burn
+      "visceraeichorburn2dsc": "Неприятное ощущение, будто тебя лишили защиты.", // You feel uncomfortably exposed.
+      "visceraeichorburn3": "Ожог ихором", // Ichor Burn
+      "visceraeichorburn3dsc": "Твоя кожа больше не справляется.", // Your skin is failing you.
+      "visceraeichorburn4": "Ожог ихором", // Ichor Burn
+      "visceraeichorburn4dsc": "<i>Кожу проело насквозь.</i>", // <i>The burn has eaten through.</i>
+      "visceraeparasite1": "Паразиты", // Parasites
+      "visceraeparasite1dsc": "Внутри тебя что-то живёт. Ты испытываешь лёгкое, но непрекращающееся чувство голода.", // Something is living inside you. You feel a faint, persistent hunger.
+      "visceraeparasite2": "Паразиты", // Parasites
+      "visceraeparasite2dsc": "Внутри тебя что-то питается. Чувство голода становится всё сильнее и навязчивее.", // Something is feeding inside you. You feel a stronger, more persistent hunger.
+      "visceraeparasite3": "Паразиты", // Parasites
+      "visceraeparasite3dsc": "Тебя пожирают изнутри.", // You are getting consumed from the inside-out.
+      "visceraeparasite4": "Паразитарная инвазия", // Infestation
+      "visceraeparasite4dsc": "<i>Ты уже не уверен, кто кого кормит.</i>" // <i>You are not sure who is feeding whom any more.</i>
+    },
+    "other": {
+      "arthroplast": "Артропласт", // Arthroplast
+      "arthroplastdsc": "Густая жидкость, переливающаяся всеми цветами радуги. Похоже, она способна сращивать кости.", // A thick, iridescent fluid. It seems to be able to mend bones.
+      "bilefluid": "Желчь", // Bile
+      "bilefluiddsc": "Горькая, едкая и пугающе жёлтая. От неё несёт гнилью...", // Bitter, acidic, and unnervingly yellow. It smells of decay...
+      "bloodrockm0v0": "Кровавая порода", // Bloodrock
+      "bloodrockm0v1": "Кровавая порода", // Bloodrock
+      "bloodrockm0v2": "Кровавая порода", // Bloodrock
+      "bloodrockm0v3": "Кровавая порода", // Bloodrock
+      "bloodrockm0v4": "Кровавая порода", // Bloodrock
+      "bloodsandm0v0": "Кровавый песок", // Blood Sand
+      "bloodsandm0v1": "Кровавый песок", // Blood Sand
+      "bloodsandm0v2": "Кровавый песок", // Blood Sand
+      "bloodsandm0v3": "Кровавый песок", // Blood Sand
+      "bloodsandm0v4": "Кровавый песок", // Blood Sand
+      "boneslimem0v0": "Костяная слизь", // Boneslime
+      "boneslimem0v1": "Костяная слизь", // Boneslime
+      "boneslimem0v2": "Костяная слизь", // Boneslime
+      "boneslimem0v3": "Костяная слизь", // Boneslime
+      "boneslimem0v4": "Костяная слизь", // Boneslime
+      "boneslimem0v5": "Костяная слизь", // Boneslime
+      "boneslimem0v6": "Костяная слизь", // Boneslime
+      "boneslimem0v7": "Костяная слизь", // Boneslime
+      "boneslimem0v8": "Костяная слизь", // Boneslime
+      "boneslimem0v9": "Костяная слизь", // Boneslime
+      "carminebite": "Карминовый голод", // Carmine Consumption
+      "carminebitedsc": "Снаряжение пожирает твою плоть, чтобы поддерживать собственную жизнедеятельность. Поражённая конечность: {limb}.", // Your {limb} is being eaten away to sustain a piece of equipment. // Гадэм. Придётся без падежей :(
+      "cauterizedlimb": "Биологическое прижигание", // Biological Cauterization
+      "cauterizedlimbdsc": "Твои раны покрылись защитной коркой обугленной крови и не будут кровоточить в течение {time}.", // Your wounds are scabbed over by a film of protective charred blood, and will not bleed for {time}.
+      "charredfleshm0v0": "Обугленная плоть", // Charred Flesh
+      "charredfleshm0v1": "Обугленная плоть", // Charred Flesh
+      "charredfleshm0v2": "Обугленная плоть", // Charred Flesh
+      "charredfleshm0v3": "Обугленная плоть", // Charred Flesh
+      "charredfleshm0v4": "Обугленная плоть", // Charred Flesh
+      "cqdressing": "Повязка", // Dressing
+      "cqfoliage": "Растительность", // Foliage
+      "cqgun": "Огнестрел", // Gun
+      "customlayertitle6": "Ядовитые пещеры", // Toxic Caverns
+      "customlayertitle7": "Чрево", // Viscerae
+      "didyouknow_header": "А ты знал?", // Did you know?
+      "gamesetnewdescents.debug.autolaunch": "Отладочный запуск <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Debug start
+      "gamesetnewdescents.debug.autolaunchdsc": "Пропускает главное меню при запуске игры и сразу начинает забег на выбранном слое.", // Skips the menu and launches straight into the chosen start layer when the game loads.
+      "gamesetnewdescents.debug.character": "Персонаж <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Character
+      "gamesetnewdescents.debug.characterdsc": "Позволяет выбрать персонажа для начала забега на выбранном слое. Заблокированные персонажи в списке не отображаются.", // Select which character to play as when starting at a chosen layer. Locked characters are not offered.
+      "gamesetnewdescents.debug.characterdune": "Дюна", // Dune
+      "gamesetnewdescents.debug.characterexperiment": "Эксперимент", // Experiment
+      "gamesetnewdescents.debug.charactermilky": "Милки", // Milky
+      "gamesetnewdescents.debug.replacemenustart": "Замена стандартного запуска <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Replace menu start
+      "gamesetnewdescents.debug.replacemenustartdsc": "При включении применяет выбранные настройки начального слоя и персонажа при запуске нового забега из главного меню. В противном случае они применяются только при автоматическом запуске или нажатии кнопки \"Играть\" ниже.", // When enabled, starting a new run from the main menu uses the chosen start layer and character. Otherwise they only apply via the Play button below or auto-launch.
+      "gamesetnewdescents.debug.startlayer": "Начальный слой <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Start layer
+      "gamesetnewdescents.debug.startlayerdsc": "Позволяет начать забег на выбранном слое со случайным снаряжением и характеристиками, подобранными с учётом заданных вероятностей.", // Starts your run off at a chosen layer, with weighted random equipment and stats.
+      "gamesetnewdescents.debug.startlayerlayer1": "Гравийные земли", // Gravel lands
+      "gamesetnewdescents.debug.startlayerlayer10": "КУДА НАМ НУЖНО ДОБРАТЬСЯ", // WHERE WE MUST REACH
+      "gamesetnewdescents.debug.startlayerlayer11": "БАГРЯНОЕ ВОСХОЖДЕНИЕ", // CRIMSON ASCENT
+      "gamesetnewdescents.debug.startlayerlayer12": "Земля / Лаборатория, где-то...", // Earth / A lab, somewhere…
+      "gamesetnewdescents.debug.startlayerlayer2": "Глубокие гравийные земли", // Deeper gravel lands
+      "gamesetnewdescents.debug.startlayerlayer3": "Высохшие пустыни", // Dried desert
+      "gamesetnewdescents.debug.startlayerlayer4": "Пустоши", // Wasteland
+      "gamesetnewdescents.debug.startlayerlayer5": "Заросшие глубины", // Overgrown depths
+      "gamesetnewdescents.debug.startlayerlayer6": "Замёрзшие пропасти", // Frozen chasm
+      "gamesetnewdescents.debug.startlayerlayer7": "Грибные водоёмы", // Fungal pools
+      "gamesetnewdescents.debug.startlayerlayer8": "Кристаллические полости", // Crystalline hollow
+      "gamesetnewdescents.debug.startlayerlayer9": "Геотермальные источники", // Geothermal vents
+      "gamesetnewdescents.debug.startlayeroff": "Выкл.", // Off
+      "gamesetnewdescents.debug.startlayertoxic": "Ядовитые пещеры", // Toxic Caverns
+      "gamesetnewdescents.debug.startlayerviscerae": "Чрево", // Viscerae
+      "gamesetnewdescents.effectsquality": "Качество эффектов <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Effects quality
+      "gamesetnewdescents.effectsqualitydsc": "Настраивает качество объёмных лучей света, тумана, парящих в воздухе частиц и искр от старых механизмов. Снижение качества может уменьшить нагрузку на видеокарту.", // God rays, fog, floating motes and Old Machinery sparks. Lowering this may help GPU performance.
+      "gamesetnewdescents.effectsqualityhigh": "Высокое", // High
+      "gamesetnewdescents.effectsqualitylow": "Низкое", // Low
+      "gamesetnewdescents.effectsqualityreduced": "Пониженное", // Reduced
+      "gamesetnewdescents.fieldjournal.key": "Клавиша полевого журнала <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Field journal key
+      "gamesetnewdescents.fieldjournal.keydsc": "Открыть полевой журнал New Descents. В нём собраны сведения обо всех существах, растениях, ловушках и предметах, добавленных модом!", // Opens the New Descents field journal. This is a guide to every creature, plant, trap and item the mod adds!
+      "gamesetnewdescents.layerrouting": "Порядок слоёв <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Layer routing
+      "gamesetnewdescents.layerroutingauto": "Автоматически (по сложности)", // Auto (difficulty)
+      "gamesetnewdescents.layerroutingchoose": "Выбрать заменяемые слои", // Choose replacement layers
+      "gamesetnewdescents.layerroutingdsc": "В автоматическом режиме добавляет дополнительные биомы на сложности \"Запустение\" и предлагает заменить существующие слои на сложностях \"Жёсткий\", \"Расслабленный\" и \"Райский\". Изменения применяются к новым забегам. В пользовательском и бесконечном режимах по умолчанию добавляются дополнительные слои.", // Auto inserts extra biomes on Desolate and offers replacements on Normal/Relaxed/Paradise. Changes apply to new runs; Custom/Endless default to Insert.
+      "gamesetnewdescents.layerroutinginsert": "Добавить дополнительные слои", // Insert extra layers
+      "gamesetnewdescents.tilemasktest": "Шейдер атмосферы слоя <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Layer atmosphere shader
+      "gamesetnewdescents.tilemasktestdsc": "Включает эффекты влажных потолков, падающих капель, поверхности жидкостей, пятен и различных материалов. Отключение может уменьшить нагрузку на видеокарту.", // Wet ceilings, drips, liquid surfaces, stains and material effects. Turning this off may help GPU performance.
+      "gamesetnewdescents.viscerae.heartbeat": "Сердцебиение Чрева <size=70%><color=#FFFFFF>(</color><color=#F7FAFC>N</color><color=#F0F5FA>e</color><color=#E8F0F7>w</color><color=#E1EBF5> </color><color=#D9E6F2>D</color><color=#D1E1EF>e</color><color=#CADDED>s</color><color=#C2D8EA>c</color><color=#BAD3E7>e</color><color=#B3CEE5>n</color><color=#ABC9E2>t</color><color=#A4C4E0>s</color><color=#9CBFDD>)</color></size>", // Viscerae heartbeat
+      "gamesetnewdescents.viscerae.heartbeatdsc": "...", // ...
+      "homeopathicantivenom": "Гомеопатическое противоядие", // Homeopathic Antivenom
+      "homeopathicantivenomdsc": "Самодельный заменитель противоядия на растительной основе. По эффективности почти не уступает оригиналу, хотя клетки твоей иммунной системы могут быть о нём не самого высокого мнения.", // A handmade, plant-based antivenom substitute. It's nearly as effective as the original, though your immune cells might not have the highest opinions of it.
+      "journal_back": "Назад", // Back
+      "journal_close": "Закрыть", // Close
+      "journal_det_decay": "{0} мин", // {0} min
+      "journal_det_hands": "Необходимо держать в лапах", // Has to be held in your hands
+      "journal_det_limb": "Можно применить непосредственно к конечности", // Can be used directly on a limb
+      "journal_det_quality": "При изготовлении предметов считается за: {0}", // Counts as {0} when crafting
+      "journal_det_wear": "Можно надеть", // Can be worn
+      "journal_det_wear_armor": "Можно надеть. Броня: {0}", // Can be worn, with {0} armour
+      "journal_empty": "Здесь пока нет записей.", // Nothing recorded here yet.
+      "journal_forward": "Вперёд", // Forward
+      "journal_group_general": "Общее", // General
+      "journal_group_other": "Прочее", // Elsewhere
+      "journal_guide_bubble": "тоненькая плёнка из крови, которая принимает на себя один удар. падение, ловушка, укус, пуля, даже взрыв... всё это она берёт на себя, а потом лопается.\n\nкакая полезная штука! если пожевать кровавую камедь, такая защита появляется на 45–90 секунд, а если забраться в кровяной пузырь, он будет защищать тебя всю дорогу.", // a thin film of blood that takes one hit for you. a fall, a trap, a bite, a bullet, even a blast... it takes the whole thing and then pops.\n\nhow useful! chewing some bloodgum puts it up for 45 to 90 seconds, and riding a blood bubble shields for the ride.
+      "journal_guide_bubble_title": "Защита кровяного пузыря", // Blood Bubble Shield
+      "journal_guide_digestion": "этот слой меня ест. прикосновения к плоти, хождение по крови, сильные кровотечения... всё это понемногу накапливается.\n\nс каждым разом моя кожа успевает восстановиться всё меньше, а потом оно начинает разъедать уже и мышцы", // the layer is eating me. touching the flesh, wading through blood, bleeding a lot... it all adds up.\n\nmy skin doesnt heal back as far between hits, and later on it starts eating into the muscle
+      "journal_guide_digestion_title": "Переваривание", // Digestion
+      "journal_guide_horrified": "я не знаю, как ещё это объяснить. этот слой знает меня. всё началось, как только я сюда попал. и пока я здесь, эта штука только растёт. чем она выше, тем лучше меня замечает всё, что здесь обитает, и тем больнее мне от него достаётся...\n\nот чего она растёт:\n- достаточно просто не спать. думаю, больше полутора часов мне здесь не продержаться.\n- когда этот... глаз меня хорошо видит. жуть...\n- если стоять в крови. за 30 минут заполняется полностью\n- когда я голыми лапами рву его на части. землю, врагов, наружные органы...\n- если откусить кусочек его плоти, израсходовать целый кровавый отросток на одну рану или пожевать кровавую камедь\n- если проглотить его кровь\n- даже знать не хочу, сколько прибавится, если я вживлю себе стекловидный глаз...\n\nчто со мной происходило:\n- на 1% проснулись ловушки\n- на 25% я начал слышать, как оно дышит, и видеть, как что-то ползает прямо по моим глазам. из разорванной плоти потекла кровь, ткани начали сами заживать, а я... поймал себя на мысли, что мне нравится здешнее мясо...\n- на 50% я стал быстрее хотеть есть (если только уже не умирал от голода). от всякой странной еды и питья меня тошнило вдвое меньше, а местных материалов стало выпадать больше\n- на 75% их стало выпадать ещё больше\n- с каждым процентом всё живое на этом слое становилось крепче\n- я не знаю, что происходит на 100%.\n\nя нашёл одну странную штуку. похоже, она осталась от какой-то цивилизации, которая существовала ещё до того, как этот слой ожил. мне кажется, она его успокаивает. или он сам из страха пытается о ней забыть...", // i dont know how else to put it. the layer knows me. it started when i first entered and it only goes up while im down here, and the higher it is the more everything else on this layer sees me and hurts...\n\nwhat made it go up:\n- just being awake here. i think i can't be here for more then an hour and a half.\n- this.. eye, with a clear look at me. horrifying...\n- standing in the blood. fills up in 30 minutes\n- tearing its anatomy apart with my bare hands. the land, enemies, and external organs..\n- a bite of its flesh, using up a whole blood tendril on a wound, or a chew of bloodgum\n- swallowing its blood\n- i don't even want to know how much inserting in a vitreous eye would add..\n\nwhat it did to me:\n- at 1% the traps woke up\n- at 25% i started hearing it breathe and seeing things crawl over my eyes. broken flesh bled, the tissue started healing itself, and i.. found myself enjoying the meat...\n- at 50% i got hungry faster (not when i was already starving). strange food and drink only made me half as sick, and the layer's materials dropped more\n- at 75% they dropped even more\n- every percent made the living anatomy here tougher\n- i don't know what happens at 100%.\n\ni found this strange item. it looks like it came from some civilization before this layer was alive. i think it's calming the layer down, or the layer is repressing it out of fear..
+      "journal_guide_horrified_title": "В ужасе", // Horrified
+      "journal_guide_ichorburn": "желчь обжигает. в этих лужах обжигает всё, на что попадает желчь, а о гнойные прожилки достаточно просто задеть.\n\nдаже когда выберешься, жжёт ещё минут десять. похоже, эта дрянь разъедает и моё снаряжение. оно меня почти не защитило...", // bile burns. the pools burn anything they wet, and the seams of pus burn you just from brushing past.\n\nthe burn sticks around for about ten minutes after you get out. it seems to dissolve my gear, it barely protected me..
+      "journal_guide_ichorburn_title": "Ожог ихором", // Ichor Burn
+      "journal_guide_liquids": "<b>ядовитая кислота</b> (ядовитые пещеры). отравляет и при попадании на кожу, и если её проглотить.\n\n<b>желчь</b> (чрево). при контакте получаешь ожог ихором. если выпить или вколоть себе, то ещё и паразитами обзаведёшься.\n\n<b>кровь</b> (чрево). медленно переваривает любого, кто по ней бродит. если на коже есть раны, переваривает гораздо быстрее. через них же внутрь пробираются паразиты. чем дольше стоишь в крови, тем сильнее тебя охватывает ужас. а вот если налить её в бутылку, то это самая обычная красная кровь.", // <b>toxic acid</b> (toxic caverns). poisons you when it touches you and when you swallow it.\n\n<b>bile</b> (viscerae). gives you ichor burn on contact. drink or inject it and you get parasites too.\n\n<b>blood</b> (viscerae). slowly digests anyone wading in it, much faster through broken skin, which is also how the parasites get in. standing in it makes you more horrified. bottled up, its just ordinary red blood.
+      "journal_guide_liquids_title": "Жидкости глубин", // Liquids of the Deep
+      "journal_guide_parasites": "теперь во мне что-то живёт. они пробрались внутрь через раны, пока я бродил по крови и желчи. особенно много их попало, когда прямо на мне лопнул жёлчный пузырь\n\nони едят то, что ем я, и пьют то, что пью я. когда их во мне развелась целая колония, я стал хотеть есть и пить примерно вдвое быстрее. а ещё у меня перестали заживать раны...\n\nслава богу, у меня были антибиотики.", // something is living in me now. they got in through broken skin while i was in the blood and bile, especially when the bile bladder burst on me\n\nthey eat what i eat and drink what i drink. a full colony had me getting hungry and thirsty about twice as fast. my wounds also stopped healing...\n\nthank god i had antibiotics.
+      "journal_guide_parasites_title": "Паразиты", // Parasites
+      "journal_guide_toxic": "слой 6. здесь внизу всё мокрое... на каждой стене слизь, повсюду светящиеся кристаллы и лужи зелёной кислоты, которая разъедает тебя, если в ней стоять.\n\nчего стоит опасаться:\n- лужи кислоты. не броди по ним, пока ты в них стоишь, кислота продолжает тебя отравлять\n- пещерные клещи. они целыми полчищами вылезают из своих гнёзд\n- на стенах живёт что-то огромное. я называю его древним стенолазом. кажется, с каждым убитым мной клещом он всё больше обращает на меня внимание...\n... а пожалуй, назову его джаредом...\n\nчто стоит прихватить с собой:\n- импульсные кристаллы. в ядрах внутри них куда больше заряда, чем в любой из моих батареек\n- луковицы светолозы, эмбракристалл и глаукосоль. всё это пригодится для изготовления предметов\n- из местных растений можно делать припарки, бинты и даже средство от насекомых\n\nи ещё кое-что. на следующем слое вообще нигде нет биореагента. надо будет запастись.", // layer 6. everything down here is wet... slime on every wall, crystals that glow, and pools of green acid that eat at you if you stand in them.\n\nthings that will hurt you:\n- the acid pools. dont wade around in them, they poison you the whole time youre in\n- cave ticks. they swarm out of their nests\n- something big lives on the walls. i call it the elder wall strider. every tick i kill seems to make it notice me more...\n... i think i'll call it jared ...\n\nthings worth grabbing:\n- pulse crystals. the cores inside hold way more charge than any battery ive got\n- gringlevine bulbs, embrashard and glaucosalt. all good for crafting\n- the plants here can be made into poultices, bandages, even bug repellent\n\none more thing. there is no bio-chem anywhere on the layer below. i'll need to stock up.
+      "journal_guide_toxic_title": "Ядовитые пещеры", // The Toxic Caverns
+      "journal_guide_toxicpoison": "кислота может попасть в организм тремя способами. если стоять в ней, выпить её или вколоть себе. в здешней еде её тоже немного есть.\n\nхуже становится постепенно. сначала <b>лёгкое отравление</b>, потом <b>отравление</b>, затем <b>тяжёлое</b> и, наконец, <b>смертельное</b>. когда перевалило за половину, у меня началось внутреннее кровотечение. чем больше во мне было кислоты, тем сильнее я кровоточил. а ещё она понемногу выматывала меня, как небольшая доза радиации.\n\nядовитая припарка помогает вытянуть кислоту из организма. наверное, именно так здешние твари и выживают... если вдавить в рану луковицу светолозы, тоже помогает... ай...", // the acid gets into you three ways. standing in it, drinking it, or injecting it. food from down here carries a little of it too.\n\nit gets worse in steps. <b>mild</b>, then <b>poisoning</b>, then <b>severe</b>, then <b>lethal</b>. past halfway i started bleeding on the inside, and the more i had in me the worse it got. it wore me down like a weak dose of radiation too.\n\na toxic poultice helps pull it back out. it must be how the creatures here survive.. so does pressing a gringlevine bulb into a wound.. ow..
+      "journal_guide_toxicpoison_title": "Отравление кислотой", // Toxic Poisoning
+      "journal_guide_viscerae": "слой 7. кажется, я внутри чего-то. стены из плоти, повсюду лужи крови и желчи, а ещё здесь постоянно бьётся сердце. я даже зубами чувствую, как оно бьётся.\n\nчего стоит опасаться:\n- плоть тебя переваривает. желчь обжигает. через открытые раны внутрь пробираются паразиты\n- в полу прячутся пастецветы и гнёзда когтей. с потолка свисают пасти и жёлчные пузыри\n- глаза атропуса охотятся на тебя. глазные стебли просто наблюдают\n- здесь внизу есть старый механизм. единственное, что здесь не из мяса. стреляет обжигающим лучом\n\nэтот слой узнаёт тебя. что бы я здесь ни делал, меня всё сильнее охватывает <b>ужас</b>. и чем он сильнее, тем хуже мне приходится. от всего, что этот слой с тобой делает, нет лекарства. лечится это только одним способом — нужно отсюда выбраться.\n\nчто стоит прихватить с собой:\n- кровавая камедь. я тут выяснил, что если её пожевать, то меня, кажется, вообще ничем не проймёшь\n- на кроводревах растут кровяные пузыри. в них можно передвигаться. напоминают мне лифты, которые у нас были в лаборатории.\n- карминовое снаряжение. оно питается тобой, зато само восстанавливается, когда тебя ранят. оно того... стоит.", // layer 7. i think im inside something. the walls are flesh, the pools are blood and bile, and there is a heartbeat that never stops. i can feel it in my teeth.\n\nthings that will hurt you:\n- the flesh digests you. bile burns. open wounds let parasites in\n- mawflowers and claw nests hide in the floors. maws and bile bladders hang off the ceilings\n- the atropus eyes hunt you. the eyestalks just watch\n- theres old machinery down here, the only thing not made of meat. it fires a burning beam\n\nthe layer learns you. everything i do here makes me more <b>horrified</b>, and the higher it climbs the harder this place works on me. nothing it does to you has a cure. the only treatment is getting out.\n\nthings worth grabbing:\n- bloodgum. i've found out that upon chewing on it, i seem to be protected against everything \n- blood bubbles grow on bloodgum trees that i can ride across with. it reminds me of the elevators we had in the labs.\n- carmine gear. it feeds on you, but it mends itself when you get hurt. it's.. worth it.
+      "journal_guide_viscerae_title": "Чрево", // Viscerae
+      "journal_health": "Здоровье: {0}", // Health {0}
+      "journal_note_activatedpulsecore": "само заряжается, пока не вставлено в какое-нибудь устройство. если оставить его полностью заряженным, оно потихоньку начнёт накапливать избыточный заряд... лучше не оставлять его без дела.", // refills itself when its not inside a device. leave it sitting at full and it quietly builds up an overcharge... don't let it sit idle.
+      "journal_note_ancientmatter": "отгоняет ужас. сводит его почти на нет. ценнее всего, что только можно найти здесь внизу.", // repels the effects of horror. brings horrified back down to almost nothing. worth more than anything else down here.
+      "journal_note_atropuseye": "парит в воздухе, прицеливается и пикирует прямо на тебя. во время пикирования не может свернуть, так что достаточно просто отойти в сторону... вот только с каждым разом он пикирует всё быстрее. если доберётся до тебя, то вцепится в конечность и начнёт пить кровь. к счастью, его можно сбить ударом.", // it drifts, lines up, and dives straight at you. it cant turn mid-dive so just step aside... but every dive comes back faster. if it gets you it latches onto a limb and drinks. luckily, it can be hit to knock it off. 
+      "journal_note_bilecup": "долго такая чашечка не протянет. в ней уже есть немного желчи, а сама она разваливается минут через пять. так что всё, что хочешь сохранить, лучше перелить во что-нибудь попрочнее.", // a cup that wont last. it turns up partly full of bile and falls apart after about five minutes, so pour whatever you want to keep into something sturdier.
+      "journal_note_bioluminescentgel": "намажешься им и минут десять светишься зелёным. освещаешь всё вокруг себя. очень полезная штука.", // smear it on and you glow green for ten minutes. lights up the caves around you. very useful.
+      "journal_note_bloodbubble": "в нём можно покататься. в какую сторону двигался, когда забрался внутрь, в ту он тебя и запустит. защищает тебя всю дорогу и ещё пять секунд после. если лопнет, на дереве вырастет новый.", // ride it. whichever way you go in decides where it launches you. youre shielded for the ride and five seconds after. if it pops it grows back on its tree.
+      "journal_note_bloodgum": "если пожевать, то на 45–90 секунд получаешь защиту от одного удара. только один комочек раз в пять минут. а ещё я могу вместо этого вдавить её в рану. тогда она в течение минуты восстанавливает кожу и не даёт грязи попасть в рану.", // chew it and you get a 45 to 90 second shield against one hit. only one lump every five minutes. i can also press it into a wound instead and it heals skin for a minute and keeps the wound clean.
+      "journal_note_bloodgumtree": "растёт на краю обрывов. собирает кровь, из которой на верхушке образуются кровяные пузыри", // grows on cliff edges with collects blood to form blood bubbles at the top
+      "journal_note_bloodtendril": "действует как тряпичная повязка. им можно стянуть края раны.", // works like a ripped dressing. it can be used to close a wound.
+      "journal_note_bloodvine": "по ним можно карабкаться. природные лестницы.", // you can climb these. natural ladders.
+      "journal_note_bloodvinecordage": "направь её на потолок, и оттуда протянется кроволоза, по которой можно будет забраться наверх.", // use it toward a ceiling and it extends a bloodvine you can climb.
+      "journal_note_bugrepellantmush": "если намазаться этой кашицей, пещерные клещи не будут подходить к тебе целых шесть минут. они разбегаются, а из гнёзд больше не лезут целыми полчищами. правда, торговцам я, кажется, не очень понравился... сказали, что от меня воняет.", // smear it on and cave ticks stay away for six minutes. they run from you and the nests wont swarm. i don't think the traders liked me though... they said it smelled bad.
+      "journal_note_carminebackpack": "питается тобой, как и сумка для материалов. всё, что лежит внутри, портится медленнее.", // feeds on you like the pouch does. everything inside decays slower.
+      "journal_note_carminehanddrill": "работает на крови. у неё даже есть собственный бак на 222 мл. может бурить плитки и прижигать плоть, причём в обоих случаях урон и расход топлива разные... я могу прижигать ею свои раны, покрывая их плёнкой из крови.", // runs on blood in its own 222 mL tank. digs tiles and sears flesh, and each one does different damage and burns a different amount of fuel.. i can use it to sear my wounds with a blood film.
+      "journal_note_carminematerialpouch": "карминовое снаряжение питается тем, кто его носит. когда тебя ранят, оно восстанавливается, а когда от его прочности остаётся всего один процент, оно начинает высасывать кровь и объедать плоть с той конечности, к которой прикреплено.", // carmine gear feeds on whoever wears it. taking damage restores its condition, and once it runs down to its last percent it starts taking blood and flesh from the limb its strapped to.
+      "journal_note_clawnest": "стоит пройтись по нему, как из земли вырываются когти. потом ему нужно около семи секунд, чтобы снова сработать. от удара остаются раны, а ещё тебя начинает переваривать.", // claws burst out of the ground when you walk over it, then it takes about seven seconds to reset. the strike wounds and digests.
+      "journal_note_elderwallstrider": "охотится со стен. с каждым убитым мной пещерным клещом он замечает меня со всё большего расстояния... со средством от насекомых проскользнуть мимо него куда проще. если мне вдруг когда-нибудь захочется на него поохотиться, думаю, повреждая другие части его тела, я смогу навредить и голове.", // it hunts from the walls. every cave tick i kill makes it notice me from further away... bug repellent makes it much easier to slip past. if i ever wanted to hunt it, i think breaking its other segments would hurt the head too.
+      "journal_note_elderwallstriderlower": "хвост. похоже, именно отсюда из него вылезают пещерные клещи. он может хлестнуть меня хвостом, но это не особо больно. кажется, хвост ему больше нужен для равновесия, чем для нападения.", // the tail. it seems to be where cave ticks exit the body. it can whip around and hit me, but it doesnt hurt much. it seems to be more for balance than attack.
+      "journal_note_elderwallstriderlowerhorn": "один из двух его рогов. разрывает кожу и мышцы, вызывает сильное кровотечение, адски больно, да ещё и яд в тебе оставляет. потом он отступает, чтобы снова замахнуться", // one of its two horns. it tears skin and muscle, makes you bleed bad, hurts like hell and leaves venom in you. then it backs off to wind up again
+      "journal_note_elderwallstridermiddle": "брюшко. битком набито пещерными клещами. кажется, их там на несколько порядков больше, чем я мог себе представить.", // the abdomen. its packed with cave ticks. it seems to house many magnitudes of cave ticks.
+      "journal_note_elderwallstriderupperhorn": "один из двух его рогов. разрывает кожу и мышцы, вызывает сильное кровотечение, адски больно, да ещё и яд в тебе оставляет. потом он отступает, чтобы снова замахнуться", // one of its two horns. it tears skin and muscle, makes you bleed bad, hurts like hell and leaves venom in you. then it backs off to wind up again
+      "journal_note_endomorphicjelly": "перетащи его на повреждённый предмет, и оно его починит. интересно, откуда оно знает, как это делать... хм... хотя, кажется, с некоторыми вещами оно и само не знает, что делать...", // drag it onto a damaged item and it restores and mends. i wonder how it knows how to do that.. ..huh, it looks like it might not know for certain things..
+      "journal_note_eyestalk": "он просто наблюдает. пока он меня хорошо видит, меня очень быстро охватывает ужас. скройся из виду или сломай стебель", // it just watches. while it has a clear view of me i get horrified fast. break its line of sight, or break the stalk
+      "journal_note_gringlevinebulb": "вдави её в рану. она обжигает кожу и мышцы, зато обеззараживает рану и вытягивает токсины.", // press it into a wound. it burns the skin and muscle, but it sterilises the wound and draws the toxins out.
+      "journal_note_hematiteweaver": "он производит бесконечное количество металлолома. как странно.", // it creates an infinite amount of scrap metal. how strange.
+      "journal_note_hemostaticassimilator": "этот след останется навсегда. теперь у меня быстрее восполняется запас крови, да и иммунитет стал крепче. и так будет всегда.", // a permanent mark. my body makes blood back faster for good now, and my immune system got stronger.
+      "journal_note_infinitesteak": "сам по себе отрастает обратно. чем чаще я его ел, тем сильнее меня тошнило... думаю, разнообразие в питании всё-таки важно.", // it grows back on its own. eating it again and again made me sicker every time... i think variety is important.
+      "journal_note_lasertrap": "старый механизм. единственное, что здесь внизу не из плоти. похоже, он стреляет 3 секунды, а потом ещё 3 секунды отдыхает. луч прожигает сначала кожу, а потом и мышцы. думаю, если быть достаточно осторожным, им можно прижечь рану...", // old machinery. the only thing down here not made of flesh. it seems to fire for 3 seconds and rests for 3. the beam burns through skin and then muscle. i think i can use it to cauterize a wound, if i'm careful enough...
+      "journal_note_maw": "свисает с потолка, а потом выбрасывает свой крюк. если зацепит, начнёт высасывать из тебя кровь и подтягивать к себе в пасть. ударь по крюку, чтобы освободиться.", // hangs from the ceiling, before it throws its hook. if it hooks you it drains your blood and tries to drag you toward the mouth. hit the hook to break free.
+      "journal_note_mawflower": "примерно раз в три секунды пытается цапнуть всё, что стоит поблизости. от каждого укуса остаётся рана, тебя начинает переваривать, а ещё можно подцепить паразитов...", // snaps at anything standing close, about once every three seconds. every bite wounds you, digests you, and can leave parasites behind..
+      "journal_note_mawtendril": "крюк, который выбрасывает пасть. пока он торчит в тебе, пьёт твою кровь. ударь по нему, чтобы отцепить.", // the hook a maw throws. it drinks while its stuck in you. hit it to cut it loose.
+      "journal_note_pulsecore": "насколько я понял, заряда в нём примерно в шесть раз больше, чем в маленькой батарейке. НЕ пытайся его перезарядить.", // holds about six times what a small battery does, from what i can tell. do NOT recharge it.
+      "journal_note_thornslinger": "сам подстраивается под калибр патронов, которыми его зарядишь. пистолетными стреляет по два за раз, дробью выплёвывает десять дробин одну за другой, а винтовочными стреляет по одному. при каждом попадании винтовочной пулей в плоть мне возвращается немного крови, если у меня её меньше 5 литров.", // it becomes whatever caliber you load into it. pistol rounds fire in pairs, shotgun shells spit out a quick stream of ten pellets, and rifle rounds fire single shots that give me back a little blood for every flesh hit while im under 5 litres.
+      "journal_note_viscerachunk": "можно съесть целиком, за один укус... и чем сильнее меня охватывал ужас, тем вкуснее оно мне казалось. меня это пугает.", // you can eat it, all in one bite... and the more horrified i got, the better it tasted. that scares me.
+      "journal_note_viscerameat": "можно съесть целиком, за один укус... и чем сильнее меня охватывал ужас, тем вкуснее оно мне казалось. меня это пугает.", // you can eat it, all in one bite... and the more horrified i got, the better it tasted. that scares me.
+      "journal_note_vitreouseye": "идеально помещается в пустую глазницу. пока что я ещё не настолько отчаялся...", // perfectly fits into an empty eye socket. i haven't been that desperate yet...
+      "journal_pause_tip": "Полевой журнал", // Field Journal
+      "journal_pause_tipdsc": "Внутриигровой справочник по New Descents!", // In-game documentation for New Descents!
+      "journal_rec_makes": "На выходе: x{0}", // Makes x{0}
+      "journal_rec_quality": "Подойдёт любой предмет категории: {0}", // Anything that counts as {0}
+      "journal_rec_tool": "Не расходуется при изготовлении", // Kept, not used up
+      "journal_section_creates": "Можно изготовить ({0})", // Creates ({0})
+      "journal_section_details": "Подробности", // Details
+      "journal_section_drops": "Добыча", // Drops
+      "journal_section_notes": "Заметки", // Notes
+      "journal_section_recipe": "Рецепт ({0})", // Recipe ({0})
+      "journal_setting_desc": "Открыть полевой журнал New Descents. В нём собраны сведения обо всех существах, растениях, ловушках и предметах, добавленных модом!", // Opens the New Descents field journal. This is a guide to every creature, plant, trap and item the mod adds!
+      "journal_setting_name": "Клавиша полевого журнала", // Field journal key
+      "journal_src_crafted": "Можно только изготовить", // Only made by crafting
+      "journal_src_tile": "Добывается из: {0}", // Mined from {0}
+      "journal_tab_creatures": "Существа", // Creatures
+      "journal_tab_flora": "Растения и ловушки", // Plants & Traps
+      "journal_tab_guide": "Руководство", // Guide
+      "journal_tab_items": "Предметы", // Items
+      "journal_title": "Полевой журнал", // Field Journal
+      "layerrouteselected": "Выбрано: {0}", // Chosen: {0}
+      "newdescents.crafttab": "New Descents", // New Descents
+      "newdescents.crafttabdsc": "Рецепты из Ядовитых пещер и Чрева.", // Recipes from the Toxic Caverns and Viscerae.
+      "pulsecrystalm0v0": "Импульсный кристалл", // Pulse Crystal
+      "pulsecrystalm0v1": "Импульсный кристалл", // Pulse Crystal
+      "pulsecrystalm0v2": "Импульсный кристалл", // Pulse Crystal
+      "pulsecrystalm0v3": "Импульсный кристалл", // Pulse Crystal
+      "pulsecrystalm0v4": "Импульсный кристалл", // Pulse Crystal
+      "pusm0v0": "Гной", // Pus
+      "pusm0v1": "Гной", // Pus
+      "pusm0v2": "Гной", // Pus
+      "pusm0v3": "Гной", // Pus
+      "pusm0v4": "Гной", // Pus
+      "rottedfleshm0v0": "Гнилая плоть", // Rotted Flesh
+      "rottedfleshm0v1": "Гнилая плоть", // Rotted Flesh
+      "rottedfleshm0v2": "Гнилая плоть", // Rotted Flesh
+      "rottedfleshm0v3": "Гнилая плоть", // Rotted Flesh
+      "rottedfleshm0v4": "Гнилая плоть", // Rotted Flesh
+      "acid": "Ядовитая кислота", // Toxic Acid
+      "toxicaciddsc": "Она ядовитая. И это кислота. По возможности лучше к ней не прикасаться.", // It's toxic, and it's acid. You probably want to avoid touching it, if possible.
+      "toxicaegisaltm0v0": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "toxicaegisaltm0v1": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "toxicaegisaltm0v2": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "toxicaegisaltm0v3": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "toxicaegisaltm0v4": "Кристалл глаукосоли", // Glaucosalt Crystal
+      "toxicandesitem0v0": "Андезит", // Andesite
+      "toxicandesitem0v1": "Андезит", // Andesite
+      "toxicandesitem0v2": "Андезит", // Andesite
+      "toxicandesitem0v3": "Андезит", // Andesite
+      "toxicandesitem0v4": "Андезит", // Andesite
+      "toxiccrystalrockm0v0": "Ядовитая кристаллическая порода", // Toxic Crystal Rock
+      "toxiccrystalrockm0v1": "Ядовитая кристаллическая порода", // Toxic Crystal Rock
+      "toxiccrystalrockm0v2": "Ядовитая кристаллическая порода", // Toxic Crystal Rock
+      "toxiccrystalrockm0v3": "Ядовитая кристаллическая порода", // Toxic Crystal Rock
+      "toxiccrystalrockm0v4": "Ядовитая кристаллическая порода", // Toxic Crystal Rock
+      "toxicelderstonem0v0": "Древний камень", // Elderstone
+      "toxicelderstonem0v1": "Древний камень", // Elderstone
+      "toxicelderstonem0v2": "Древний камень", // Elderstone
+      "toxicelderstonem0v3": "Древний камень", // Elderstone
+      "toxicelderstonem0v4": "Древний камень", // Elderstone
+      "toxicenter1": "Ого... Как же здесь всё зелено!", // Wow, this is incredibly green.
+      "toxicenter2": "Это что, ядовитые испарения?", // Are those toxic fumes in the air?
+      "toxicenter3": "Уугх... Клещи...", // Urgh... ticks...
+      "toxicentermask": "Хорошо, что у меня на такой случай есть противопылевая маска.", // Good thing I have a dust mask for this.
+      "toxicexit1": "Больше никогда в жизни не хочу видеть пещерных клещей.", // I never want to see a cave tick again.
+      "toxicexit2": "Теперь у меня вся шерсть опалена...", // My fur's all singed now...
+      "toxicexit3": "Я теперь запахи-то еле различаю.", // My sense of smell is all fuzzy now
+      "toxicexit4": "Наконец-то я выбрался оттуда...", // Finally free of this place...
+      "toxicexit5": "И что же меня ждёт дальше?", // What awaits me next?
+      "toxicglowstonem0v0": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem0v1": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem0v2": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem0v3": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem0v4": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem1v0": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem1v1": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem1v2": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem1v3": "Ядовитый нарост", // Toxic Growth
+      "toxicglowstonem1v4": "Ядовитый нарост", // Toxic Growth
+      "toxicradorem0v0": "Радиоактивная руда", // Radioactive Ore
+      "toxicradorem0v1": "Радиоактивная руда", // Radioactive Ore
+      "toxicradorem0v2": "Радиоактивная руда", // Radioactive Ore
+      "toxicradorem0v3": "Радиоактивная руда", // Radioactive Ore
+      "toxicradorem0v4": "Радиоактивная руда", // Radioactive Ore
+      "toxicslimem0v0": "Ядовитая слизь", // Toxic Slime
+      "toxicslimem0v1": "Ядовитая слизь", // Toxic Slime
+      "toxicslimem0v2": "Ядовитая слизь", // Toxic Slime
+      "toxicslimem0v3": "Ядовитая слизь", // Toxic Slime
+      "toxicslimem0v4": "Ядовитая слизь", // Toxic Slime
+      "toxicsoilm0v0": "Ядовитая почва", // Toxic Soil
+      "toxicsoilm0v1": "Ядовитая почва", // Toxic Soil
+      "toxicsoilm0v2": "Ядовитая почва", // Toxic Soil
+      "toxicsoilm0v3": "Ядовитая почва", // Toxic Soil
+      "toxicsoilm0v4": "Ядовитая почва", // Toxic Soil
+      "toxicstonem0v0": "Ядовитый камень", // Toxic Stone
+      "toxicstonem0v1": "Ядовитый камень", // Toxic Stone
+      "toxicstonem0v2": "Ядовитый камень", // Toxic Stone
+      "toxicstonem0v3": "Ядовитый камень", // Toxic Stone
+      "toxicstonem0v4": "Ядовитый камень", // Toxic Stone
+      "tumorstonem0v0": "Опухолевый камень", // Tumorstone
+      "tumorstonem0v1": "Опухолевый камень", // Tumorstone
+      "tumorstonem0v2": "Опухолевый камень", // Tumorstone
+      "tumorstonem0v3": "Опухолевый камень", // Tumorstone
+      "tumorstonem0v4": "Опухолевый камень", // Tumorstone
+      "venousblood": "Кровь", // Blood
+      "venousblooddsc": "Густая и вязкая. Какой же странный цвет для крови...", // Viscous and thick. What a strange color for blood...
+      "visceraeenter1": "Как же здесь ОМЕРЗИТЕЛЬНО воняет!", // This layer smells AWFUL.
+      "visceraeenter2": "Ну замечательно. Теперь я внутри какой-то живой твари.", // Great, I'm now in some living thing.
+      "visceraeenter3": "Надеюсь, я этому месту не покажусь вкусным...", // Hopefully this place doesn't find me tasty...
+      "visceraeenter4": "Мне здесь как-то не по себе.", // This place is innerving.
+      "visceraeenter5": "Какая-то неправильная кровь...", // This blood looks unnatural...
+      "visceraeenter6": "Меня сейчас вырвет...", // I want to throw up...
+      "visceraeexit1": "Мне всё ещё не по себе.", // Still unnerving.
+      "visceraeexit2": "В голове до сих пор всё как в тумане...", // My mind's still so fuzzy...
+      "visceraeexit3": "Вытащите меня отсюда!", // Get me out of this place
+      "visceraeexit4": "Надо... Убираться... Отсюда.", // Need.. to.. leave.
+      "visceraeexit5": "Не сегодня, живой биом.", // Not today, living biome.
+      "viscerafleshm0v0": "Плоть Чрева", // Visceral Flesh
+      "viscerafleshm0v1": "Плоть Чрева", // Visceral Flesh
+      "viscerafleshm0v2": "Плоть Чрева", // Visceral Flesh
+      "viscerafleshm0v3": "Плоть Чрева", // Visceral Flesh
+      "viscerafleshm0v4": "Плоть Чрева" // Visceral Flesh
+    }
+  }
+}
